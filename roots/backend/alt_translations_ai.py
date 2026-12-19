@@ -6,7 +6,7 @@ adds to our own root-based translation (ai_translations config 10).
 Value tiers (drive the UI):
   3  show automatically under our translation
   2  "See translation by X" link, dark gray
-  1  same link, light gray
+  1  same link, light gray (a nuance, or the traditional wording ours departs from)
   0  hide (adds nothing, or only adds post-Qur'anic material)
 
 The judge sees the candidates blind (letters A-H, shuffled per verse with a
@@ -23,7 +23,13 @@ per verse) and deepseek-v4-pro at think=low still spends 8-13k. The two
 judges are combined by eval/alt_translations_pilot/ensemble.py; the plan
 and pilot results are in docs/alt-translations-plan.md.
 
-Needs OLLAMA_KEY_FILE (a file holding the ollama.com key; never printed).
+Needs OLLAMA_KEY_FILE (a file holding the ollama.com key; never printed), or
+OLLAMA_URL=http://localhost:11434/api/chat to go through the signed-in local
+Ollama app instead (no key; use <model>:cloud names).
+
+  python alt_translations_ai.py retier           # re-grade stored verdicts
+  python alt_translations_ai.py notes --out notes.jsonl
+  python alt_translations_ai.py apply-notes notes.jsonl
 """
 import argparse
 import concurrent.futures as cf
@@ -42,7 +48,7 @@ import urllib.request
 
 DB_PATH = os.environ.get(
     "QURAN_DB", os.path.join(os.path.dirname(__file__), "data", "quran.db"))
-OLLAMA_URL = "https://ollama.com/api/chat"
+OLLAMA_URL = os.environ.get("OLLAMA_URL", "https://ollama.com/api/chat")
 OUR_CONFIG_ID = 10
 PROMPT_VERSION = "alt-v7"
 
@@ -60,6 +66,21 @@ TRANSLATORS = {
 # Only these are republished on the site for now: the others are copyrighted
 # and quran.com serves them under its own agreements.
 PUBLIC_DOMAIN = (19, 22)
+
+
+def ollama_key():
+    """The ollama.com key, or "" when OLLAMA_URL points at the local app
+    (signed in to ollama.com itself, so it needs no key)."""
+    if OLLAMA_URL.startswith("https://ollama.com"):
+        return open(os.environ["OLLAMA_KEY_FILE"]).read().strip()
+    return ""
+
+
+def ollama_headers(key):
+    h = {"Content-Type": "application/json"}
+    if key:
+        h["Authorization"] = f"Bearer {key}"
+    return h
 
 
 # ---------------------------------------------------------------- sources
@@ -273,7 +294,7 @@ def call_model(model, user_msg, key, think=None, timeout=600):
         body["think"] = False if think == "false" else think
     req = urllib.request.Request(
         OLLAMA_URL, data=json.dumps(body).encode(),
-        headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+        headers=ollama_headers(key))
     last = None
     for attempt in range(3):
         try:
@@ -290,8 +311,11 @@ def call_model(model, user_msg, key, think=None, timeout=600):
 
 # Tier is computed from the typed differences, not asked for, so it is
 # auditable and can be re-tuned without re-running the model.
+# conventional_sense earns the light link: the traditional rendering ours
+# deliberately departs from ("the idolaters" for al-mushrikīn) is what a
+# reader most wants to compare against.
 TYPE_TIER = {"ours_omits": 3, "ours_mistranslates": 3, "alt_reading": 2,
-             "nuance": 1, "conventional_sense": 0, "wording": 0,
+             "nuance": 1, "conventional_sense": 1, "wording": 0,
              "alt_imports": 0, "alt_worse": 0}
 
 
@@ -342,7 +366,7 @@ def parse_refs(spec, conn=None):
 
 
 def judge(args):
-    key = open(os.environ["OLLAMA_KEY_FILE"]).read().strip()
+    key = ollama_key()
     conn = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True, check_same_thread=False)
     cands = load_candidates(args.cache_dir, conn,
                             tuple(int(x) for x in args.sources.split(",")))
@@ -433,7 +457,7 @@ def claim_key(job, model, idx):
 
 
 def verify(args):
-    key = open(os.environ["OLLAMA_KEY_FILE"]).read().strip()
+    key = ollama_key()
     conn = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True, check_same_thread=False)
     cands = load_candidates(args.cache_dir, conn, tuple(TRANSLATORS))
     claims = []
@@ -483,8 +507,7 @@ def verify(args):
                 body["think"] = False if args.think == "false" else args.think
             req = urllib.request.Request(
                 OLLAMA_URL, data=json.dumps(body).encode(),
-                headers={"Authorization": f"Bearer {key}",
-                         "Content-Type": "application/json"})
+                headers=ollama_headers(key))
             for attempt in range(6):  # shares the key's concurrency with any live run
                 try:
                     with urllib.request.urlopen(req, timeout=900) as resp:
@@ -631,8 +654,82 @@ def note_points(judges, translator):
     return points[:2]
 
 
+def _quote_in(quote, text):
+    """quote as it appears in text (its exact casing), or None."""
+    q = (quote or "").strip().strip('"“”')
+    i = text.lower().find(q.lower()) if q else -1
+    return text[i:i + len(q)] if i >= 0 else None
+
+
+def template_note(conn, ch, v, short, translator, alt_text, judges):
+    """The note for traditional-wording points, written from the judges'
+    stored quotes with no model: the NOTE_SYSTEM sentence pattern, filled in.
+    A point is used only if both quotes occur verbatim in the two
+    translations and its Arabic maps to consecutive words of the verse (one
+    point per word); returns "" when no point survives. Points from judges
+    that picked the shown translation come first."""
+    from translit import arabic_key
+    ours_text, _ = our_translation(conn, ch, v)
+    words = conn.execute(
+        "SELECT arabic_key, translit FROM word_translit WHERE chapter=? AND verse=? "
+        "ORDER BY word_pos", (ch, v)).fetchall()
+    keys = [w[0] for w in words]
+    parts, used = [], set()
+    ordered = sorted(judges, key=lambda j: j.get("best") != translator)
+    for p in (d for j in ordered for d in j.get("differences", [])):
+        if p.get("type") != "conventional_sense" or len(parts) == 2:
+            continue
+        best, ours = _quote_in(p.get("best"), alt_text), _quote_in(p.get("ours"), ours_text or "")
+        if not (best and ours) or any(best in b or b in best for b, _, _ in parts):
+            continue
+        # "ءَامَنُوا۟ / ءَامَنَ": judges sometimes list variants; take the first in the verse
+        for variant in re.split(r"\s*[/…]\s*", str(p.get("arabic", ""))):
+            want = [arabic_key(t) for t in variant.split()]
+            span = next((i for i in range(len(keys) - len(want) + 1)
+                         if want and keys[i:i + len(want)] == want), None)
+            if span is not None:
+                break
+        idx = set(range(span, span + len(want))) if span is not None else None
+        if not idx or idx & used:
+            continue
+        used |= idx
+        translit = " ".join(clean_translit(w[1]) for w in words[span:span + len(want)])
+        parts.append((best, translit, ours))
+    if not parts:
+        return ""
+    if len(parts) == 1:
+        (b, t, o), = parts
+        return (f'{short}\'s translation keeps the traditional wording "{b}" for {t}, '
+                f'while our translation renders it as "{o}".')
+    (b1, t1, o1), (b2, t2, o2) = parts[:2]
+    return (f'{short}\'s translation keeps the traditional wording "{b1}" for {t1} '
+            f'and "{b2}" for {t2}, while our translation renders them as '
+            f'"{o1}" and "{o2}".')
+
+
 def notes(args):
-    key = open(os.environ["OLLAMA_KEY_FILE"]).read().strip()
+    if args.template:
+        conn = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True)
+        only = set(parse_refs(args.verses, conn)) if args.verses else None
+        n = 0
+        with open(args.out, "a") as f:
+            for ch, v, rid, translator, alt_text, judges_json in conn.execute(
+                    "SELECT chapter, verse, resource_id, translator, text, judges_json "
+                    "FROM verse_alt_translations WHERE tier >= 1 AND review_status != 'hidden' "
+                    "ORDER BY chapter, verse").fetchall():
+                if only is not None and (ch, v) not in only:
+                    continue
+                judges = json.loads(judges_json or "[]")
+                points = note_points(judges, translator)
+                note = template_note(conn, ch, v, SHORT_NAMES.get(rid, translator),
+                                     translator, alt_text, judges)
+                f.write(json.dumps({"ref": f"{ch}:{v}", "translator": translator,
+                                    "points": points, "model": "template",
+                                    "note": note}, ensure_ascii=False) + "\n")
+                n += bool(note)
+        print(f"{n} template notes written")
+        return
+    key = ollama_key()
     conn = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True, check_same_thread=False)
     rows = conn.execute(
         "SELECT chapter, verse, resource_id, translator, text, judges_json "
@@ -675,8 +772,7 @@ def notes(args):
                         body.pop("think")
                     req = urllib.request.Request(
                         OLLAMA_URL, data=json.dumps(body).encode(),
-                        headers={"Authorization": f"Bearer {key}",
-                                 "Content-Type": "application/json"})
+                        headers=ollama_headers(key))
                     with urllib.request.urlopen(req, timeout=300) as resp:
                         out = json.load(resp)
                     m = re.search(r"\{.*\}", out["message"]["content"], re.S)
@@ -833,6 +929,89 @@ def load(args):
           f"kept reviewed {skipped_locked}; tiers {dist}; pending review {pending}")
 
 
+def retier(args):
+    """Re-grade every stored verse from the differences its judges typed, with
+    the current TYPE_TIER: no model calls, so the tier rule can be re-tuned at
+    will. The shown translation, text and notes stay as they are (rows newly
+    shown need `notes` + `apply-notes`); admin-reviewed rows are kept."""
+    conn = sqlite3.connect(args.db, timeout=60)
+    ensure_alt_table(conn)
+    rows = conn.execute(
+        "SELECT chapter, verse, tier, review_status, translator, judges_json "
+        "FROM verse_alt_translations ORDER BY chapter, verse").fetchall()
+    moves, newly_shown, changed = {}, [], []
+    kept = pick_differs = 0
+    for ch, v, old, status, translator, judges_json in rows:
+        if status in ("approved", "hidden") and not args.force:
+            kept += 1
+            continue
+        judges = json.loads(judges_json or "[]")
+        if len(judges) < 2:
+            continue
+        for j in judges:
+            j["tier"] = tier_of(j.get("differences", []))[0]
+        tiers = [j["tier"] for j in judges]
+        hi, lo = max(tiers), min(tiers)
+        tier = hi if hi >= 2 else lo
+        if tier == 3 and lo < 2:
+            tier = 2
+        if tier == old:
+            continue
+        moves[(old, tier)] = moves.get((old, tier), 0) + 1
+        if old == 0:
+            newly_shown.append(f"{ch}:{v}")
+        # ensemble() would show the higher-value judge's pick when the judges
+        # disagree; the stored text is kept, so just report how often that is
+        # a different translator.
+        if len(set(tiers)) > 1 and max(judges, key=lambda j: j["tier"]).get("best") != translator:
+            pick_differs += 1
+        changed.append((tier, json.dumps(judges, ensure_ascii=False), ch, v))
+    print(f"{len(changed)} rows change tier, {kept} reviewed rows kept; "
+          + ", ".join(f"{a}->{b}: {n}" for (a, b), n in sorted(moves.items())))
+    print(f"newly shown: {len(newly_shown)}; judges' top pick differs from the "
+          f"stored translator: {pick_differs}")
+    if args.dry_run:
+        print("dry run: nothing written")
+        return
+    conn.executemany(
+        "UPDATE verse_alt_translations SET tier = ?, judges_json = ? "
+        "WHERE chapter = ? AND verse = ?", changed)
+    conn.commit()
+    if args.newly_shown_out:
+        with open(args.newly_shown_out, "w") as f:
+            f.write(",".join(newly_shown))
+    dist = dict(conn.execute(
+        "SELECT tier, COUNT(*) FROM verse_alt_translations GROUP BY tier").fetchall())
+    print(f"written; tiers {dist}")
+
+
+def apply_notes(args):
+    """Store notes JSONL (from `notes`) as the reader notes of shown rows,
+    with transliterations marked for hover anchoring. Run
+    align_note_anchors.py afterwards to rebuild the 'alt_notes' anchors."""
+    from align_note_anchors import load_verse_words
+    written_notes = {}
+    for path in args.inputs:
+        for line in open(path):
+            n = json.loads(line)
+            if n.get("note"):
+                written_notes[(n["ref"], n["translator"])] = n["note"]
+    conn = sqlite3.connect(args.db, timeout=60)
+    verse_words = load_verse_words(conn)
+    updates = []
+    for ch, v, translator in conn.execute(
+            "SELECT chapter, verse, translator FROM verse_alt_translations "
+            "WHERE tier >= 1 AND review_status NOT IN ('approved', 'hidden')"):
+        note = written_notes.get((f"{ch}:{v}", translator))
+        if note:
+            updates.append((mark_translit(note, verse_words.get((ch, v), [])), ch, v))
+    conn.executemany(
+        "UPDATE verse_alt_translations SET reader_note = ? WHERE chapter = ? AND verse = ?",
+        updates)
+    conn.commit()
+    print(f"{len(updates)} reader notes written ({len(written_notes)} in the input)")
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -864,6 +1043,8 @@ def main():
     no.add_argument("--think", default="false")
     no.add_argument("--workers", type=int, default=8)
     no.add_argument("--verses", help="limit to refs, e.g. 18:13,2:255 (for spot checks)")
+    no.add_argument("--template", action="store_true",
+                    help="no model: fill the traditional-wording sentence from the judges' quotes")
     ve = sub.add_parser("verify", help="re-check claimed errors in OUR translation")
     ve.add_argument("--cache-dir", required=True)
     ve.add_argument("--db", default=DB_PATH)
@@ -872,11 +1053,23 @@ def main():
     ve.add_argument("--model", default="glm-5.3")
     ve.add_argument("--think", help="false|low|medium|high (default: model's own)")
     ve.add_argument("--workers", type=int, default=8)
+    rt = sub.add_parser("retier", help="re-grade stored verdicts with the current TYPE_TIER")
+    rt.add_argument("--db", default=DB_PATH)
+    rt.add_argument("--dry-run", action="store_true")
+    rt.add_argument("--force", action="store_true", help="re-grade reviewed rows too")
+    rt.add_argument("--newly-shown-out", help="write the refs that went from 0 to shown here")
+    an = sub.add_parser("apply-notes", help="store notes JSONL as reader notes")
+    an.add_argument("inputs", nargs="+")
+    an.add_argument("--db", default=DB_PATH)
     a = ap.parse_args()
     if a.cmd == "fetch":
         fetch(a.cache_dir)
     elif a.cmd == "load":
         load(a)
+    elif a.cmd == "retier":
+        retier(a)
+    elif a.cmd == "apply-notes":
+        apply_notes(a)
     elif a.cmd == "verify":
         verify(a)
     elif a.cmd == "notes":
