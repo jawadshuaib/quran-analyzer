@@ -29,7 +29,7 @@ PP = dict(give=("gave", "given"), take=("took", "taken"), make=("made", "made"),
           mislead=("misled", "misled"), understand=("understood", "understood"), withhold=("withheld", "withheld"), split=("split", "split"), cut=("cut", "cut"), burn=("burned", "burned"),
           overtake=("overtook", "overtaken"), begin=("began", "begun"), run=("ran", "run"), wear=("wore", "worn"), weep=("wept", "wept"), sell=("sold", "sold"), buy=("bought", "bought"),
           meet=("met", "met"), sit=("sat", "sat"), spread=("spread", "spread"), shake=("shook", "shaken"), show=("showed", "shown"), slay=("slew", "slain"), wake=("woke", "woken"),
-          repay=("repaid", "repaid"), overcome=("overcame", "overcome"), stray=("strayed", "strayed"), uphold=("upheld", "upheld"), belie=("belied", "belied"), lie=("lied", "lied"), bequeath=("bequeathed", "bequeathed"), have=("had", "had"))
+          repay=("repaid", "repaid"), forbid=("forbade", "forbidden"), hurt=("hurt", "hurt"), overcome=("overcame", "overcome"), stray=("strayed", "strayed"), uphold=("upheld", "upheld"), belie=("belied", "belied"), lie=("lied", "lied"), bequeath=("bequeathed", "bequeathed"), have=("had", "had"))
 PP["break"] = PP.pop("break_")
 w.IRR.update({f: v for v, x in PP.items() for f in x if f not in w.IRR and f not in ("found", "left", "felt", "lay", "saw", "wound", "born")})
 S3 = {"do": "does", "go": "goes", "be": "is", "have": "has"}
@@ -195,6 +195,21 @@ BROKEN = re.compile(r"\b(the|a|an|my|his|her|its|your|our|their) (the|a|an|those
 KEEP_FRONT = re.compile(r"^((?:(?:and|so|then|but|or|surely|truly|for|to|from|of|with|by|in|on|upon|among|against|about|like|as|is|are|be|were|was|not|do|over)\b ?)*)", re.I)
 
 
+# small repairs that came out of reading every distinct change (2026-12-26)
+CLEAN = [(re.compile(a, re.I), b) for a, b in [
+    (r"\s*\((?:past(?: tense)?|generic|dual|plural|state change|vocative|liabilities|and protective|of deeds|anything)\)", ""), (r"\b(\w+)/\1\b", r"\1"), (r"\btrust\[d\]", "trusted"),
+    (r"\btrusted/believed\b", "trusted"), (r"\b(have|has|had|be|been|being|is|are|was|were|have we|had he) gave\b", r"\1 given"), (r"\b(we|he|they) (have|has|had) gave\b", r"\1 \2 given"),
+    (r"^a news\b", "news"), (r"\ba some\b", "some"), (r"\ba plants\b", "as plants"), (r"^a possession$", "possession"), (r"dīn[‑/-]\w+", "dīn"), (r"\b(give|gives|gave) good news (you|her|him|them|us)\b", r"\1 \2 good news"),
+    (r"\bkept secret (it|them)\b", r"kept \1 secret"), (r"\b(threw|throw) away (it|them|him)\b", r"\1 \2 away"), (r"\bbe came to nothing\b", "come to nothing"), (r"\bmade to serve (them|it|you)\b", r"made \1 serve"),
+    (r"\b(rel(?:y|ies|ied)) (?:my|your|him|them)sel(?:f|ves)\b", r"\1"), (r"\bwhat is falsehood\b", "falsehood"), (r"\btrialing\b", "trial"), (r"\byou showing\b", "you show"), (r"\bshowing it out\b", "show it"),
+    (r"\bstandard that tells\b", "Standard"), (r"\bthe standard\b", "the Standard"), (r"\bgo in (them|it)\b", r"go into \1"), (r"\b(for|to) lie$", r"\1 lies"), (r"\bwith their others like\b", "with others like them"),
+    (r"\byour others like\b", "others like you"), (r"\bcorrect(?:ive|ional) punishment", "punishment"), (r"^clear, manifest$", "clear"), (r"^gave, bestowed$", "gave"), (r"^bestows, gives$", "gives"), (r"\boffense-sin\b", "offense"),
+    (r"\b(?:the ones who |those who |who )do wrongdoers\b", "wrongdoers"), (r"\bthe truth (?:of (?:the |\[)?truth\]?|\[it\] over|it|\[up\])$", "the truth"), (r"\bcovering over$", "covering over the truth"), (r"\bcall(ed)? them a liar\b", r"call\1 them liars"),
+    (r"^(so )?(do|does|did) think$", r"\1\2 they think"), (r"\bwary of protection\b", "wary"), (r"^will you are wary\b", "will you be wary"), (r"^then are wary$", "then be wary of"), (r"\bto secure trust\b", "to trust"),
+    (r"\bbe set up partners\b", "partners be set up"), (r"^is set up partners$", "partners are set up"), (r"\((the)\) way", r"\1 way"), (r"^the ally / protecting ally$", "the ally"), (r"\bforgives/frees\b", "forgives"), (r"\bcause hurt\b", "hurt"), (r"\bcause me hurt\b", "hurt me"),
+    (r"^with a going astray$", "astray"), (r"\s{2,}", " ")]]
+
+
 def run(c):
     conv, cur, lem, form, en = al.load(c); t = al.train(lem, en); R, one = rules()
     vs = {k: w.stems(x) for k, x in en.items()}
@@ -227,6 +242,10 @@ def run(c):
             sug = None if done or p < .12 else auto(g2, pos.get(k), x)
             if sug and l in ok_auto:
                 g2 = sug; done = True
+        if g2 != g:
+            for a_, b_ in CLEAN:
+                g2 = a_.sub(b_, g2)
+            g2 = g2.strip()
         if g2 != g:                     # a capital only where the verse has one (Protector / protector)
             for x_ in set(re.findall(r"\b[A-Z][a-z]{3,}", g2)) - set(re.findall(r"[A-Z][a-z]+", g)):
                 if not re.search(r"\b" + x_, en[k[:2]]) and re.search(r"\b" + x_.lower(), en[k[:2]]):

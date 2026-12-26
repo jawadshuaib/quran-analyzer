@@ -96,7 +96,7 @@ $adiyd | a severe / intense / mighty
 >afolaHa | v succeed
 Eaziyz | Almighty > Mighty ; r Mighty / mighty
 junaAH | a blame
-kaAfir | their|your > those who cover over the truth ; one who (?:denies|rejects|conceals) > one who covers over the truth ; a (?:denier|concealer|rejecter|disbeliever|coverer) > one who covers over the truth ; r those who cover over the truth
+kaAfir | your deniers > are those of you who cover over the truth ; their|your > those who cover over the truth ; one who (?:denies|rejects|conceals) > one who covers over the truth ; a (?:denier|concealer|rejecter|disbeliever|coverer) > one who covers over the truth ; r those who cover over the truth
 m~usam~FY | keep specified|named|appointed|fixed
 rajaEa | keep return|turn|turned|returned|returns
 xaraja | keep go|went|goes|gone|emerge|emerges|come|came
@@ -425,3 +425,21 @@ yuDa`Eifu | keep multiply|multiplies|multiplied|manifold
 yunqaSu | keep diminish|reduce|reduced|diminished|lessen|diminishing
 zak~aY` | {refine}* > purify* ; yuzakkīhim > purify them ; yuzakkī > purify ; keep purify|purifies
 {DoTur~a | compelled > forced ; drive him by necessity > force him ; drive them > force them
+// single words, from the read-through
+18:80:5 | two who trusted
+15:77:5 | those who trust
+7:132:12 | those who trust
+3:115:6 | be covered over
+3:72:14 | and cover it over
+8:29:5 | are wary of
+3:186:19 | are wary
+10:63:4 | wary
+2:83:19 | and uphold
+98:5:10 | and uphold
+2:229:20 | uphold
+75:36:1 | does he think
+5:40:12 | and He forgives
+40:10:14 | the trust
+12:67:26 | let them rely
+71:17:5 | as a plant
+41:18:5 | were wary
