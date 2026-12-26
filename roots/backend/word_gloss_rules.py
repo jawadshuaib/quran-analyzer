@@ -287,9 +287,16 @@ def main():
             if l in a[1:] or (a[1] == "ruled" and l in R0):
                 t = en[k[:2]]; i = t.find(x); print(f"{k[0]}:{k[1]}:{k[2]} {form[k]} | {g} | …{t[max(0, i - 45):i + 45]}…")
     elif a[0] == "stage":
+        import word_gloss_attach as att          # then the small attached words (and, so, to, we, them ...)
+        for k, (g, _) in att.run(c, {**cur, **new}, al.load(c)[0], lem, en, rules()[1]).items():
+            if g != cur.get(k, ""):
+                new[k] = g; keep.discard(k)
+            else:
+                new.pop(k, None)
+        print("with attached words:", len(new))
         c.execute("DELETE FROM word_gloss_revisions WHERE model='rules'")
         c.executemany("INSERT OR REPLACE INTO word_gloss_revisions(chapter,verse,word_pos,lemma,old_gloss,new_gloss,status,final_gloss,model,reviewed_at) VALUES(?,?,?,?,?,?,?,?,?,datetime('now'))",
-                      [(*k, lem[k][0], cur[k], g, "approved", g, "rules") for k, g in new.items()] + [(*k, lem[k][0], cur[k], cur[k], "kept", cur[k], "rules") for k in keep])
+                      [(*k, lem.get(k, ("",))[0], cur.get(k, ""), g, "approved", g, "rules") for k, g in new.items()] + [(*k, lem[k][0], cur[k], cur[k], "kept", cur[k], "rules") for k in keep])
         c.commit()
     if "--sample" in a:
         import random

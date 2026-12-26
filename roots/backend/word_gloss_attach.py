@@ -19,6 +19,8 @@ CONJ = re.compile(r"^(and|but|or|nor|while|when|so|then|though|although|yet|by|f
 PREP = re.compile(r"^(to|for|by|in|with|of|from|on|upon|at|about|against|over|through|as|like|into|unto)\b\s*", re.I)
 PART = r"(up|out|back|away|off|down|over|forth|aside|apart|along)"
 NAMES = set()
+GODV = set()
+GOD = {(6, 38), (6, 97), (6, 126), (6, 152), (7, 101), (28, 6), (36, 33), (44, 37), (56, 61), (57, 17), (70, 41), (72, 17)}     # "we" is God here, though the verse shows no capital We of its own
 
 
 def person(x):
@@ -43,7 +45,7 @@ def front(g, piece):
 
 
 HEAD = re.compile(r"^((?:(?:and|but|or|nor|so|then|yet|that|lest|if|when|while|until|because|surely|who|whom|which|what|as|did|do|does|will|would|shall|should|can|could|may|might|must)\s+)*)", re.I)
-AUXV = re.compile(r"^(?:(?:and|but|so|then|that|lest|if|when|while|surely|I|we|you|they|he|she|it|who|to|not|never|will|would|shall|should|can|could|may|might|must|do|does|did|have|has|had|be|been|is|are|was|were|being|also|indeed|already|let|used to|tried to|seek to|sought to|wants? to|cannot|did not|do not)\s+)*", re.I)
+AUXV = re.compile(r"^(?:(?:and|but|so|then|that|lest|if|when|while|surely|I|we|you|they|he|she|it|who|to|not|never|will|would|shall|should|can|could|may|might|must|do|does|did|have|has|had|be|been|is|are|was|were|being|also|indeed|already|fully|firmly|scarcely|let|used to|tried to|seek to|sought to|wants? to|cannot|did not|do not)\s+)*", re.I)
 ENDP = r"(on|to|from|with|upon|in|for|of|over|into|at|about|by|against|after|toward|towards|near)$"
 NEED = [(r"\b(come|comes|came|coming|convey\w*|speak\w*|spoke|spoken|prostrat\w*|respond\w*|belong\w*|recit\w* to|explain\w*|happen\w*)$", "to"), (r"\b(argu\w*|dispute\w*|contend\w*)$", "with"), (r"\b(wary|awe|afraid|take care|heedless)$", "of"),
         (r"\b(promise|support|good news|listen)$", "to"), (r"\b(look|looks|looked)$", "at")]
@@ -75,7 +77,7 @@ def with_subject(core, s):
     return a + s + " " + low(b)
 
 
-def compose(k, g, v, S, tag, verse, prev):
+def compose(k, g, v, S, before, verse, prev):
     """S = list of features of the word's segments"""
     why = []; v0 = re.sub(r"\[[^\]]*\]", "", v); v = re.sub(r"[\[\]()]", "", v).strip(); vl = v.lower(); core = g
     pre = [f.split("|")[1] for f in S if f.startswith("PREFIX")]; suf = [f.split(":", 1)[1] for f in S if f.startswith("SUFFIX|PRON:")]
@@ -108,14 +110,16 @@ def compose(k, g, v, S, tag, verse, prev):
     # subject inside the verb
     if verb and "IMPV" not in stem:
         q = person(sp)
-        if q in SUBJ and has(v, FORMS[q].split()[0]) and not has(g, FORMS[q].split()[0]):
+        if q in SUBJ and not (prev is None and has(before, FORMS[q].split()[0])) and has(v, FORMS[q].split()[0]) and not has(g, FORMS[q].split()[0]):
             s = SUBJ[q]
+            if s == "we" and (verse in GODV or re.match(r"(?:And |So |Then |But |Surely |And surely )?[Ww]e\b", verse)) and re.search(r"\bWe\b", v):
+                s = "We"          # the verse opens with God speaking (people's words open with a quotation mark)
             if s in ("we", "you") and re.search(r"(?<![.?!”:] )(?<!“)\b" + s.capitalize() + r"\b", verse[1:]) and re.search(r"\b" + s.capitalize() + r"\b", v):
                 s = s.capitalize()
             x = with_subject(core, s)
             if x != core:
                 core = x; why.append("subject")
-    if "Al+" in pre and noun and re.search(r"\bthe\b", v0, re.I) and not re.search(r"\b(the|a|an|any|all|some|every|each|and|what|at|mankind|humankind|al-\w+|that|this|those|these|his|her|its|their|my|our|your|who|whom|which)\b", g, re.I) and g[:1].islower():
+    if "Al+" in pre and noun and re.search(r"\bthe\b", v0, re.I) and not re.search(r"\b(the|a|an|any|all|some|every|each|and|what|at|mankind|humankind|al-\w+|that|this|those|these|his|her|its|their|my|our|your|who|whom|which)\b", g, re.I) and g[:1].islower() and re.search(r"\bthe " + re.escape(re.sub(r"^(?:and|of|to|for|by|with|in|like|over|at|from|on) ", "", g).split()[0].lower()) + r"\b", verse.lower()):
         core = front(core, "the") if not PREP.match(core) else PREP.sub(lambda m: m[1] + " the ", core, count=1); why.append("the")
     if "ya+" in pre and not re.search(r"\bo\b", g, re.I):
         core = "O " + re.sub(r"^(My|If|Alas)\b", lambda m: m[0].lower(), re.sub(r"\s*\([^)]*\)", "", core)); why.append("O")
@@ -135,10 +139,23 @@ def compose(k, g, v, S, tag, verse, prev):
     return re.sub(r"\s+", " ", core).strip(), why
 
 
-def fixes():
+NOTE = re.compile(r"(?<=\S)\s*\((?:proper (?:personal )?name|personal name|a male personal name|name of an idol|Egyptian ruler|eponymous ancestor|a specific people/region|comparative|superlative|numeral|dual|dual subjects|plural|plural imperative|genitive|genitive plural|infinitive|"
+                  r"passive|present|past|past knowledge|subject|vocative|state change|specific month|time duration|time unit|daytime|Scripture|Sustainer|Master|master|God|the skies|the land|earth|inner state|faculty|perceiving|organs of sight|animal|carcass|date-palm|water sources|watercourses|"
+                  r"clothing|body remains|angelic being|divine attribute|the prophetic office|Day of Judgment|formations|group|humankind|descendants|wives|partners|women|worshipers|devotedly|duration|endlessness|season of heat|event|heavily|favor|a favor|bestow|arbitrate|pressure|"
+                  r"accusations|by guesswork|as a collective|the act of praising|may die|would punish|hostility|unaware|directs|fashion|period|age|face|mounts|harm|glowing|removed|rear parts|as proper|in conduct|in security|of illness)\)", re.I)
+
+
+def tidy(g, F):
+    """drop grammar notes and either/or slashes from a gloss"""
+    n = F.get(g, g); n = g if n == "=" else n
+    n = re.sub(r"\s+", " ", NOTE.sub("", n)).strip()
+    return F.get(n, n) if F.get(n) != "=" else n
+
+
+def fixes(path=FIX):
     F = {}
-    if os.path.exists(FIX):
-        for ln in open(FIX, encoding="utf-8"):
+    if os.path.exists(path):
+        for ln in open(path, encoding="utf-8"):
             if " => " in ln and not ln.startswith("//"):
                 a, b = ln.rstrip("\n").split(" => "); F[a.strip()] = b.strip()
     return F
@@ -152,13 +169,15 @@ def run(c, final, conv, lem, en, skip=()):
     for t in en.values():
         for m in re.finditer(r"(?<=[a-z,;] )[^\W\d_]+", t):
             (cap if m[0][0].isupper() else lo)[m[0].lower()] += 1
-    NAMES.update(x.capitalize() for x in cap if cap[x] > lo[x]); NAMES.update(["We", "You", "He", "Him", "His", "Us", "Me", "My", "Our", "Your"])
-    F = fixes(); out = {}
+    NAMES.update(x.capitalize() for x in cap if cap[x] > lo[x]); NAMES.update(["We", "You", "He", "Him", "His", "Us", "Me", "My", "Our", "Your", "Haman", "Hāmān", "Thamud", "Thamūd", "Majuj", "Majūj", "Zechariah", "Zakariya"])
+    GODV.update(en[k] for k in GOD); F = fixes(); D = fixes(os.path.join(HERE, "word_gloss_tidy.txt")); at = {tuple(map(int, a.split(":"))): b for a, b in F.items() if re.fullmatch(r"\d+:\d+:\d+", a)}; out = {}
+    raw = final; final = {k: tidy(g, D) if k not in skip and g else g for k, g in raw.items()}
+    out.update({k: (g, ["tidy"]) for k, g in final.items() if g != raw[k]}); out.update({k: (g, ["one"]) for k, g in at.items()})
     for k, S in seg.items():
         g = final.get(k, "")
-        if not g or k in skip or not conv.get(k):
+        if not g or k in skip or k in at or not conv.get(k):
             continue
-        n, why = compose(k, g, conv[k], S, None, en[k[:2]], lem.get((k[0], k[1], k[2] - 1), ("",))[0])
+        n, why = compose(k, g, conv[k], S, final.get((k[0], k[1], k[2] - 1), ""), en[k[:2]], lem[k[0], k[1], k[2] - 1][0] if lem.get((k[0], k[1], k[2] - 1), ("", ""))[1] else None)
         if n != g:
             x = F.get(n)
             if x == "=" or x == g:
