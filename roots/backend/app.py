@@ -2133,7 +2133,7 @@ def _evaluate_insight(conversation_id: int, chapter: int, verse: int,
 
             # Fetch current AI translation for this verse
             trans_row = conn.execute(
-                "SELECT id, translation_text, departure_notes "
+                "SELECT id, COALESCE(NULLIF(revised_text, ''), translation_text) AS translation_text, departure_notes "
                 "FROM ai_translations WHERE chapter = ? AND verse = ? "
                 "ORDER BY created_at DESC LIMIT 1",
                 (chapter, verse),
@@ -11628,14 +11628,14 @@ def admin_vocab_revise_verse_translations(root_bw: str):
 @app.route("/api/admin/vocab/<root_bw>/revert-verse-translations", methods=["POST"])
 @admin_required
 def admin_vocab_revert_verse_translations(root_bw: str):
-    """Restore departure_notes from departure_notes_original and clear
-    revised_text for every ai_translations row whose verse contains this
-    root. translation_text was never touched, so revised_text=NULL puts
-    the original back via _best_translation's COALESCE."""
+    """Undo later changes to the verses that contain this root. Verses in
+    translation_release go back to the released wording (text and notes);
+    translation_text is the machine draft from before that release, so it
+    is only the fallback for a database that was never released."""
     conn = get_db()
     try:
         rows = conn.execute(
-            "SELECT DISTINCT t.chapter, t.verse "
+            "SELECT DISTINCT t.id, t.chapter, t.verse "
             "FROM ai_translations t "
             "JOIN morphology m ON m.chapter = t.chapter AND m.verse = t.verse "
             "WHERE m.root_buckwalter = ? "
@@ -11643,15 +11643,34 @@ def admin_vocab_revert_verse_translations(root_bw: str):
             "  AND t.departure_notes_original != ''",
             (root_bw,),
         ).fetchall()
+        released = {}
+        if conn.execute(
+            "SELECT 1 FROM sqlite_master WHERE type='table' AND name='translation_release'"
+        ).fetchone():
+            released = {
+                (r["chapter"], r["verse"]): r
+                for r in conn.execute(
+                    "SELECT chapter, verse, revised_text, departure_notes FROM translation_release")
+            }
         reverted = 0
         for r in rows:
+            rel = released.get((r["chapter"], r["verse"]))
+            if rel:
+                cur = conn.execute(
+                    "UPDATE ai_translations SET revised_text = ?, departure_notes = ? "
+                    "WHERE id = ? AND (revised_text IS NOT ? OR departure_notes IS NOT ?)",
+                    (rel["revised_text"], rel["departure_notes"], r["id"],
+                     rel["revised_text"], rel["departure_notes"]),
+                )
+                reverted += cur.rowcount
+                continue
             conn.execute(
                 "UPDATE ai_translations SET "
                 "  departure_notes = departure_notes_original, "
                 "  departure_notes_original = NULL, "
                 "  revised_text = NULL "
-                "WHERE chapter = ? AND verse = ?",
-                (r["chapter"], r["verse"]),
+                "WHERE id = ?",
+                (r["id"],),
             )
             reverted += 1
         conn.commit()
@@ -12273,7 +12292,8 @@ def admin_recitation_preview():
 
             # Get translation (latest AI preferred, conventional fallback with HTML stripped)
             trans_row = conn.execute(
-                "SELECT translation_text FROM ai_translations WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1", (s, a)
+                "SELECT REPLACE(COALESCE(NULLIF(revised_text, ''), translation_text), '*', '') AS translation_text "
+                "FROM ai_translations WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1", (s, a)
             ).fetchone()
             if trans_row:
                 translation = trans_row["translation_text"]
@@ -14678,7 +14698,8 @@ def admin_tts_cache_stale():
         stale = []
         for r in rows:
             latest = conn.execute(
-                "SELECT translation_text FROM ai_translations WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1",
+                "SELECT REPLACE(COALESCE(NULLIF(revised_text, ''), translation_text), '*', '') AS translation_text "
+                "FROM ai_translations WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1",
                 (r["chapter"], r["verse"]),
             ).fetchone()
             if not latest:
@@ -16771,7 +16792,8 @@ def admin_generate_description():
 
             # AI translation + departure notes (latest config)
             ai = conn.execute(
-                "SELECT translation_text, departure_notes FROM ai_translations "
+                "SELECT COALESCE(NULLIF(revised_text, ''), translation_text) AS translation_text, "
+                "departure_notes FROM ai_translations "
                 "WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1",
                 (ch, vs),
             ).fetchone()
@@ -16951,7 +16973,7 @@ def _fetch_surah_text_for_suggestion(conn, surah: int) -> str:
         arabic = _strip_bismillah(r["text_uthmani"], surah, r["verse"])
         # Prefer AI translation (latest config), fall back to conventional
         ai_row = conn.execute(
-            "SELECT translation_text FROM ai_translations "
+            "SELECT COALESCE(NULLIF(revised_text, ''), translation_text) AS translation_text FROM ai_translations "
             "WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1",
             (surah, r["verse"]),
         ).fetchone()
@@ -16971,7 +16993,7 @@ def _build_translation_snippet(conn, chapter: int, vs: int, ve: int) -> str:
     parts = []
     for v in range(vs, ve + 1):
         ai_row = conn.execute(
-            "SELECT translation_text FROM ai_translations "
+            "SELECT COALESCE(NULLIF(revised_text, ''), translation_text) AS translation_text FROM ai_translations "
             "WHERE chapter = ? AND verse = ? ORDER BY config_id DESC LIMIT 1",
             (chapter, v),
         ).fetchone()

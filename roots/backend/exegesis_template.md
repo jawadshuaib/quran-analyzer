@@ -1,3 +1,5 @@
+<!-- 2026-12-25: SECTIONS 2, 4 AND 5 BELOW ARE REPLACED by docs/exegesis-style.md (owner: the old voice was "too AI" and
+"too sensationalist"). Do not write new notes with "startling" openings, a saved-up last line, or "take the notes as given". -->
 <!-- Induced 2026-06-15 by analyzing 24 grade-3/4 "Ask the Quran" Q&A verses against two admin-approved gold exegeses (17:24 recut, 114:6). 6 analyst agents -> 48 principles + 51 anti-patterns -> synthesized. Used by the exegesis-generation agents. -->
 
 # EXEGESIS NOTE TEMPLATE — "Translation-Note Exegesis" from Q&A

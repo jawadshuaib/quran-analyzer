@@ -9,7 +9,7 @@ export default defineConfig({
     // 4000 for a plain `npm run dev`.
     port: Number(process.env.PORT) || 4000,
     proxy: {
-      '/api': 'http://localhost:5000',
+      '/api': 'http://127.0.0.1:5000',
     },
   },
 })

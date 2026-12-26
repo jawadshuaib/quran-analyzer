@@ -495,7 +495,7 @@ export default function AdminVocabularyStudio() {
     const count = state?.revisions?.verse_translations_revised ?? 0;
     const ok = await confirm({
       title: `Revert ${count} verse-translation revision${count === 1 ? '' : 's'}?`,
-      message: 'Restores both the main translation (revised_text → NULL, falling back to translation_text) and the Translation Notes (departure_notes ← departure_notes_original) for every revised verse, then clears the backup column.',
+      message: 'Puts the main translation and the Translation Notes of every verse with this root back to the wording of the last full release (translation_release). Verses that have not changed since then stay as they are.',
       confirmLabel: 'Revert all',
       tone: 'danger',
     });

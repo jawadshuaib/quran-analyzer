@@ -11,6 +11,7 @@ dist/
 
 # Data files (large / generated)
 roots/backend/data/quran.db
+roots/backend/data/quran-*.db*
 roots/backend/data/morphology.txt
 roots/backend/data/uthmani.txt
 roots/backend/data/translation.json

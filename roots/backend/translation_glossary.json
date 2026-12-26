@@ -1,0 +1,3129 @@
+{
+  "version": 2,
+  "updated": "2026-12-22",
+  "notes": "Per-word decisions for the main translation. status: owner = ruled or confirmed by the owner; existing = already live, keep; proposed = Claude's draft, awaiting owner sign-off. strict entries fail the gate when the required pattern is missing; soft entries only warn. Regexes are case-insensitive unless the pattern starts with (?-i).",
+  "entries": [
+    {
+      "key": "allah",
+      "root": "Alh",
+      "arabic": "ٱللَّه",
+      "lemmas": [
+        "{ll~ah"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "God",
+      "guidance": "Always 'God' (possessive 'God's'). Never 'Allah'. The word ilāh stays 'god' (lower case).",
+      "required": "(?-i)\\bGod\\b",
+      "forbidden": "\\bAllah\\b",
+      "evidence": "Allah in 1,701 verses, God in 198, both in 11.",
+      "why": "Owner ruling 2026-12-20."
+    },
+    {
+      "key": "amana",
+      "root": "Amn",
+      "arabic": "آمَنَ / مُؤْمِن / إِيمَان",
+      "lemmas": [
+        "'aAmana",
+        "mu&omin",
+        "<iyma`n",
+        "m~u&omina`t",
+        "m~u&ominap"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "trust",
+      "guidance": "Verb: 'trust (in)' / 'trusted'; 'those who have trusted'; vocative 'O you who have trusted'. muʾmin: 'one who trusts'; plural 'those who trust'. īmān: 'trust'. Never 'believe', 'believer', 'faith', 'attain faith'. Never 'the trusting' or 'trusting [people/women]' for al-muʾminūn / al-muʾmināt: write 'those who trust', 'women who trust'. For the paired masculine and feminine forms (al-muʾminūna wa-l-muʾmināt), write 'the men who trust and the women who trust'; never 'those who trust and women who trust'.",
+      "required": "\\btrust(s|ed|ing|ful)?\\b",
+      "forbidden": "\\b(believ\\w*|belief\\w*|faith\\w*)\\b|\\bthe trusting\\b|\\btrusting (?:women|men|people|females|ones)\\b",
+      "exceptions": {
+        "106:4": "Here āmana is causative with a person as object: 'made them secure (from fear)'. Not 'trust'.",
+        "59:23": "al-Muʾmin is a name of God: the One who gives security. Write 'the Giver of Security', not 'trust'."
+      },
+      "evidence": "ʾāmana 478 verses: believe 206, trust 199, attain faith 66. muʾmin 200: believers 160, trust 11.",
+      "why": "Owner ruling 2026-12-20. Root Sense: amn is safety; āmana is trusting oneself to God, entering His security (3:97).",
+      "note_reason": "The root is about being safe and secure; this form is to give one's trust, to rest secure in someone. “Trust” keeps that relation, where “believe” narrows it to holding an opinion.",
+      "note_source": "Ibn Fāris gives the root ʾ-m-n two senses that he calls close to each other: trustworthiness, the opposite of betrayal, and affirming that something is true."
+    },
+    {
+      "key": "kafara",
+      "root": "kfr",
+      "arabic": "كَفَرَ / كَافِر / كُفْر",
+      "lemmas": [
+        "kafara",
+        "ka`firuwn",
+        "kaAfir",
+        "kufor",
+        "kafuwr",
+        "kaf~aAr",
+        "kufuwr"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "cover over [the truth]",
+      "guidance": "Verb: 'cover over [the truth]' / 'covered over [the truth]'. When the verse names what is covered, drop '[the truth]' and name it: 'covered over Our signs', 'covered over God's favor'. kāfir / kāfirūn: 'one who covers over [the truth]' / 'those who cover over [the truth]'. kufr: 'covering over [the truth]'. kafūr / kaffār (intensive): 'given to covering over [the truth]' or 'ever covering over [it]'. Never 'disbelieve', 'unbeliever', 'denier', 'concealer', 'reject' for this root. When the verse sets covering over against gratitude (shakara) and names no object (14:7, 2:152, 27:40, 31:12, 39:7), the thing covered is the favor: 'cover over [it]' or 'cover over [My favor]', not '[the truth]'. When the object is God, a person (a messenger, 'their Lord') or the Hereafter, write 'cover over [the truth of] X' ('covered over [the truth of] their Lord', 'cover over [the truth of] the Hereafter'), never 'covered over God'. When the object is the thing just named in the verse, 'cover it over'. Of a person: 'while they were still covering over [it]', not 'ever covering over'.",
+      "required": "\\bcover(s|ed|ing|ers?)?\\b[^.;:!?]{0,30}?\\bover\\b",
+      "forbidden": "\\b(disbeliev\\w*|unbeliev\\w*|infidel\\w*|concealer\\w*)\\b",
+      "evidence": "kafara 269 verses: cover 182, deny 65, reject 11, ungrateful 6. kāfirūn 126: deniers ~70, concealers ~28, cover ~24.",
+      "why": "Owner ruling 2026-12-20. Root Sense: kufr is first covering a thing from sight (a garment over mail, soil over a seed). Gratitude contrast ('cover over [it]' / '[My favor]' where set against shakara) confirmed by the owner 2026-12-21.",
+      "note_reason": "The root's plain act is covering a thing from sight. “Cover over” keeps that act, and the brackets name what is covered when the Arabic leaves it unsaid. “Disbelieve” would lose the act.",
+      "note_source": "Ibn Fāris gives the root k-f-r one sense, covering and concealing: the sower is called kāfir because he covers the seed with soil.",
+      "exceptions": {
+        "14:22": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (Satan disowns having been made a partner). Write 'disown'.",
+        "19:82": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (the false gods and their worshippers disown the worship). Write 'disown'.",
+        "29:25": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (people disown one another on the Day). Write 'disown'.",
+        "30:13": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (they disown their partners). Write 'disown'.",
+        "35:14": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (the false gods disown having been set up as partners). Write 'disown'.",
+        "46:6": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (the false gods disown the worship). Write 'disown'.",
+        "60:4": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (Abraham's people disown their folk). Write 'disown'.",
+        "2:256": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (whoever disowns the rebellious powers). Write 'disown'.",
+        "4:60": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (commanded to disown the rebellious force). Write 'disown'.",
+        "40:84": "With people or worship as its object, kafara bi- is to disown: to cover over the tie and have nothing to do with it (they disown what they used to set up as partners). Write 'disown'.",
+        "57:20": "al-kuffār here are the farmers who cover the seed in the soil, the plain physical sense of the root. Write 'those who cover [the seed in the soil]', not 'cover over [the truth]'."
+      }
+    },
+    {
+      "key": "kaffara",
+      "root": "kfr",
+      "arabic": "كَفَّرَ / كَفَّارَة",
+      "lemmas": [
+        "kaf~ara",
+        "kaf~a`rap"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "cover over (misdeeds)",
+      "guidance": "kaffara ʿan … sayyiʾāt: 'cover over (their) misdeeds'. kaffārah: 'a covering (for it)'. Same root as kafara, so keep the covering image. Never 'expiate', 'atone', 'absolve', 'efface'.",
+      "required": "\\bcover\\w*",
+      "forbidden": "\\b(expiat\\w*|aton\\w*|absolv\\w*|effac\\w*)\\b",
+      "evidence": "kaffara 14 verses: cover 11, remove 1, efface 1, wipe away 1. kaffārah: 'covering-compensation' (dry).",
+      "why": "One root, one image: God covers over misdeeds; people cover over the truth. Confirmed by the owner 2026-12-20.",
+      "note_reason": "Same root as kafara: covering a thing over. Here God covers over misdeeds.",
+      "note_source": "Ibn Fāris gives the root k-f-r one sense, covering and concealing."
+    },
+    {
+      "key": "ghafara",
+      "root": "gfr",
+      "arabic": "غَفَرَ / غَفُور / مَغْفِرَة / ٱسْتَغْفَرَ",
+      "lemmas": [
+        "gafara",
+        "gafuwr",
+        "gaf~aAr",
+        "m~agofirap",
+        "{sotagofara",
+        "gaAfir"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "forgive",
+      "guidance": "ghafara: 'forgive'. maghfirah: 'forgiveness'. istaghfara: 'ask forgiveness'. ghāfir: 'Forgiver'. Divine names: al-Ghafūr 'the All-Forgiving'; al-Ghaffār 'the Ever-Forgiving'. Never 'cover' for this root and never coinages like 'covering-forgiveness' or 'All-Covering'. (The covering image, mighfar = helmet, belongs in the tooltip.)",
+      "required": "\\bforg[ia]v\\w*",
+      "forbidden": "\\b(covering-forgiv\\w*|all-covering\\w*|ever-covering\\w*|cover-forgiv\\w*)\\b",
+      "evidence": "ghafara 62 verses: cover 37, forgive 24. ghafūr 91: All-Covering 37, Forgiving 18, Ever-Covering 15, All-Forgiving 8, Covering-Forgiver 6, Ever-Forgiving 5. istaghfara 36: covering-forgiveness 21.",
+      "why": "Judgment call for the owner. kafara is now 'cover over [the truth]'; if ghafara is also 'cover', English readers cannot tell God's act from the act the Qur'an condemns. 'Forgive' is the Qur'an's own sense of ghafara dhanb, not a later import. Confirmed by the owner 2026-12-20.",
+      "note_reason": "The root also carries an image of covering; when God covers an offense, that is forgiving. “Forgive” also keeps God's act apart from kafara, “cover over [the truth]”, which the Qur'an condemns.",
+      "note_source": "Ibn Fāris builds the root gh-f-r around covering, as in the mighfar, the helmet that covers the head. Pre-Islamic poetry already uses the verb of a noble man who overlooks another's fault."
+    },
+    {
+      "key": "rahman_rahim",
+      "root": "rHm",
+      "arabic": "ٱلرَّحْمَٰن / ٱلرَّحِيم",
+      "lemmas": [
+        "r~aHoma`n",
+        "r~aHiym"
+      ],
+      "status": "owner",
+      "strict": false,
+      "rendering": "the All-Merciful / Ever-Merciful",
+      "guidance": "al-Raḥmān: 'the All-Merciful'. raḥīm of God: 'Ever-Merciful'. Of a person (9:128): 'merciful'.",
+      "required": "\\bmerciful\\b",
+      "forbidden": "\\b(compassionate|beneficent|most gracious)\\b",
+      "evidence": "raḥmān 56: All-Merciful 55. raḥīm 116: Ever-Merciful 68, Merciful 38, Compassionate 5, Most Merciful 4.",
+      "why": "Keeps the dominant forms. Confirmed by the owner 2026-12-20.",
+      "note_reason": "The two names share one root of mercy: al-Raḥmān is the All-Merciful and raḥīm the Ever-Merciful, so that they stay apart in English.",
+      "note_source": "Ibn Fāris gives the root r-ḥ-m one sense: tenderness and compassion."
+    },
+    {
+      "key": "divine_names",
+      "root": "-",
+      "arabic": "عَلِيم / حَكِيم / عَزِيز / سَمِيع / بَصِير / خَبِير",
+      "lemmas": [
+        "Ealiym",
+        "Hakiym",
+        "Eaziyz",
+        "samiyE",
+        "baSiyr",
+        "xabiyr"
+      ],
+      "status": "owner",
+      "strict": false,
+      "rendering": "All-Knowing / Wise / Mighty / All-Hearing / All-Seeing / All-Aware",
+      "guidance": "When the word names God: ʿalīm 'All-Knowing', ḥakīm 'Wise', ʿazīz 'Mighty', samīʿ 'All-Hearing', baṣīr 'All-Seeing', khabīr 'All-Aware'. Used of people or things they keep their ordinary sense (7:109 'a knowledgeable sorcerer'; 9:128 ʿazīz 'grievous'). In 59:23: al-Salām 'the Wholly Safe', al-Muʾmin 'the Grantor of Trust', al-Muhaymin 'the All-Watchful' (owner 2026-12-22).",
+      "required": "\\b(knowing|knowledgeable|wise|mighty|hearing|seeing|aware|grievous|dear|hard)\\b",
+      "forbidden": "\\b(overpowering\\w*|invincible)\\b",
+      "evidence": "ʿalīm 163: All-Knowing 88, Knowing 65. ḥakīm 97: Wise 69, All-Wise 28. ʿazīz 101: Mighty 79, others 'overpowering', 'Strong'.",
+      "why": "Keeps the dominant forms. Confirmed by the owner 2026-12-20.",
+      "exceptions": {
+        "12:30": "Here al-ʿazīz is the title of an Egyptian official, not God: keep 'the mighty one' in lowercase.",
+        "12:51": "Here al-ʿazīz is the title of an Egyptian official, not God: keep 'the mighty one' in lowercase.",
+        "12:78": "Here al-ʿazīz is the title of an Egyptian official, not God: keep 'the mighty one' in lowercase.",
+        "12:88": "Here al-ʿazīz is the title of an Egyptian official, not God: keep 'the mighty one' in lowercase.",
+        "35:17": "Here ʿazīz is said of the deed, not as the divine name, and keeps its sense of might: 'And that is not beyond God’s might.' Never 'difficult' (see this verse's translation note; 14:20 and 35:17 are the same sentence).",
+        "44:49": "Here ʿazīz is said mockingly to a man in the Fire: keep lowercase 'the mighty, the noble'.",
+        "41:41": "Here ʿazīz describes the Book ('a mighty / inviolable writ'), not God: lowercase.",
+        "11:91": "Here ʿazīz is said of Shuʿayb by his people ('you are not strong over us'): not the divine name.",
+        "14:20": "Here ʿazīz is said of the deed, not as the divine name, and keeps its sense of might: 'And that is not beyond God’s might.' Never 'difficult' (see this verse's translation note; 14:20 and 35:17 are the same sentence).",
+        "25:59": "said of the one to be asked, not a name in a closing formula: 'one who is fully informed'"
+      },
+      "note_reason": "The same divine name is given the same English form throughout."
+    },
+    {
+      "key": "ittaqa",
+      "root": "wqy",
+      "arabic": "ٱتَّقَىٰ / مُتَّقِين / تَقْوَىٰ",
+      "lemmas": [
+        "{t~aqaY`",
+        "mut~aqiyn",
+        "taqowaY",
+        "taqiy~",
+        "tuqaY`p"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "be wary (of)",
+      "guidance": "ittaqā: 'be wary (of)' / 'were wary'. muttaqūn: 'those who are wary'. taqwā: 'wariness'. taqī: 'wary'. Never 'fear God', 'God-conscious', 'mindful', 'pious', 'righteous' for this root. Where taqwā stands without an object, 'wariness [of God]'. Never 'conscientious wariness'.",
+      "required": "\\bwar(y|ier|iest|iness|ily)\\b",
+      "forbidden": "\\b(god-conscious\\w*|ever-conscious\\w*|ever-cautious|pious|piety|god-fearing|mindful\\w*|conscientious\\w*)\\b",
+      "evidence": "ittaqā 158 verses: wary 53, mindful 38, conscious 33, protect 11, ever-conscious 7, shield 5. muttaqīn 49: mindful 39, God-conscious 6.",
+      "why": "Not yet ruled by the owner. 'Wary' is the most frequent rendering and keeps the root's guarding sense (Root Sense: wiqāya, putting something between a body and danger). Alternative: 'guard yourselves'. Confirmed by the owner 2026-12-20.",
+      "note_reason": "The root is putting something between oneself and harm. “Be wary” keeps that alert, guarding stance, which “fear” and “piety” both miss.",
+      "note_source": "Ibn Fāris gives the root w-q-y one main sense: warding one thing off from another by something placed between them. Pre-Islamic poetry uses it of shielding the body and of guarding oneself against blame or a foe."
+    },
+    {
+      "key": "waqa",
+      "root": "wqy",
+      "arabic": "وَقَىٰ",
+      "lemmas": [
+        "waqaY`",
+        "waAq"
+      ],
+      "status": "owner",
+      "strict": false,
+      "rendering": "guard / protect",
+      "guidance": "waqā (transitive): 'guard (from)' / 'protect (from)'. wāq: 'protector'.",
+      "required": "\\b(guard|protect|shield)\\w*",
+      "forbidden": "",
+      "evidence": "16 verses.",
+      "why": "The plain transitive sense of the root. Confirmed by the owner 2026-12-20.",
+      "note_reason": "The plain sense of the root: guarding someone from harm.",
+      "note_source": "Ibn Fāris gives the root w-q-y one main sense: warding one thing off from another by something placed between them."
+    },
+    {
+      "key": "din",
+      "root": "dyn",
+      "arabic": "دِين",
+      "lemmas": [
+        "diyn"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "*dīn* (transliterated); yawm al-dīn = 'the Day of Judgment'",
+      "guidance": "Keep *dīn* in italics, untranslated (the site shows a tooltip). Where the Arabic has the article (al-dīn) write 'the *dīn*'; with a pronoun, 'your *dīn*', 'my *dīn*'. The one fixed phrase is yawm al-dīn = 'the Day of Judgment'. Never 'religion', 'judgment-way', 'judgment-order', 'judgment-system', 'way of life'.",
+      "required": "\\*dīn\\*|\\*dīnu?kum\\*|day of judgment",
+      "forbidden": "\\b(religion\\w*|judgment-(way|order|system))\\b|way of life",
+      "evidence": "dīn 82 verses: judgment 36 (mostly Day of Judgment), judgment-way 14, way of life 7, judgment-system 6, judgment-order 5, dīn 5, religion 4, system 2.",
+      "tooltip": "dīn: what is owed and the obligation it binds (from dayn, a debt). In the Qur'an, the binding way God prescribes and the obedience owed to Him alone (3:19, 109:6).",
+      "why": "Hard case under the owner's rule: the original translation could not settle on one English word (8 renderings).",
+      "note_reason": "The root's uses in the Qur'an cover judgment, requital and an ordered way one answers for. No single English word holds these together, so the word stays in Arabic. “Religion” would be too narrow.",
+      "note_source": "Ibn Fāris traces the root d-y-n to submission and compliance. In pre-Islamic poetry dīn is also the code a people is bound by."
+    },
+    {
+      "key": "hanif",
+      "root": "Hnf",
+      "arabic": "حَنِيف / حُنَفَاء",
+      "lemmas": [
+        "Haniyf"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "*ḥanīf* (transliterated); plural *ḥunafāʾ*",
+      "guidance": "Keep *ḥanīf* in italics (plural *ḥunafāʾ*), e.g. 'as a *ḥanīf*', 'as *ḥunafāʾ*'. Do not add a gloss in the verse; the site shows a tooltip.",
+      "required": "\\*ḥanīf\\*|\\*ḥunafāʾ\\*",
+      "forbidden": "deviant|incliner|pure devotee|monotheist",
+      "evidence": "12 verses, 10 different renderings.",
+      "tooltip": "ḥanīf: from a foot that bends off the straight line; one who leans away from all else to the one God, never among those who set up partners (3:67, 6:79).",
+      "why": "Hard case under the owner's rule.",
+      "note_reason": "The Qur'an explains the word by contrast: the ḥanīf is not one of those who set up partners with God. No single English word carries this, so it stays in Arabic.",
+      "note_source": "Ibn Fāris gives the root ḥ-n-f one sense, leaning or inclining, and starts from a foot that bends inward."
+    },
+    {
+      "key": "shirk",
+      "root": "$rk",
+      "arabic": "أَشْرَكَ / مُشْرِك / شِرْك / شَرِيك",
+      "lemmas": [
+        ">a$oraka",
+        "mu$orik",
+        "$irok",
+        "$ariyk",
+        "mu$orika`t"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "set up partners [with God]",
+      "guidance": "ashraka: 'set up partners'; with an object, 'set up X as a partner with Me'. mushrik / mushrikūn: 'one who sets up partners' / 'those who set up partners [with God]'. shirk: 'setting up partners'. sharīk / shurakāʾ: 'partner(s)'. When the Arabic itself says 'with Him / with Me / with God' (bihi, bī, billāh), write it plainly. When 'with God' is added only for sense, it goes in square brackets '[with God]', never parentheses, and never bare.",
+      "required": "\\bpartner\\w*",
+      "forbidden": "",
+      "evidence": "Currently mostly 'join [others with Him]' with the bracket placed differently in nearly every verse.",
+      "why": "Judgment call for the owner. The Qur'an itself names the shurakāʾ 'partners', so 'set up partners' ties the verb to the noun and avoids the floating '[others]' bracket. Alternative: keep 'join others with God' and fix only the bracket. Confirmed by the owner 2026-12-20.",
+      "exceptions": {
+        "20:32": "Moses asks that Aaron be made a partner in his task: human partnership, not shirk. 'make him a partner in my task'; never '[with God]'.",
+        "34:22": "Here shirk is a noun meaning 'a share' that the idols might own: 'they have no share in either of them'. Never 'partnership' or 'set up partners' (see the translation note).",
+        "35:40": "Here shirk is a noun meaning 'a share / partnership' that the idols might own in the heavens: 'do they have a share in the heavens?'. Never 'set up partners'.",
+        "46:4": "Here shirk is a noun meaning 'a share / partnership' that the idols might own in the heavens: 'do they have a share in the heavens?'. Never 'set up partners'."
+      },
+      "note_reason": "The root is sharing or having a part in something. The Qur'an calls the ones set beside God “partners”, so the verb is put the same way: to set up partners.",
+      "note_source": "Ibn Fāris gives partnership as the first of the sh-r-k root's two senses: a thing held between two people, so that ashraktu fulānan is “I made him my partner”."
+    },
+    {
+      "key": "islam",
+      "root": "slm",
+      "arabic": "أَسْلَمَ / مُسْلِم / إِسْلَام",
+      "lemmas": [
+        ">asolama",
+        "musolim",
+        "<isola`m"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "submit",
+      "guidance": "aslama: 'submit(ted)'; aslama wajhahu: 'submitted his face'. muslim: 'one who submits'; plural 'those who submit'. islām: 'submission'. Never 'Islam' or 'Muslim'.",
+      "required": "\\bsubmi(t|ts|tted|tting|ssion)\\b",
+      "forbidden": "\\b(islam\\w*|muslim\\w*)\\b",
+      "evidence": "muslim 39: submit 25, surrender 6, yield 2. aslama 19: yield 10, surrender 3, submit 3. islām 8: submission 5, surrender 3.",
+      "why": "Keeps the dominant form and one verb for the whole family. Root Sense: aslama is handing oneself over whole to God (2:112). Confirmed by the owner 2026-12-20.",
+      "note_reason": "The root is about being whole and safe; this form is to hand oneself over whole. “Submit” is used for the whole word family, as an act and not as the name of a group.",
+      "note_source": "Ibn Fāris builds the root s-l-m around soundness and safety, and explains islām as compliance, because the one who submits no longer refuses.",
+      "exceptions": {
+        "16:81": "'so that you may be at peace': the verses list shelter and garments that shield, so the root's sense of safety is meant here. Owner ruling 2026-12-22."
+      }
+    },
+    {
+      "key": "qiyamah",
+      "root": "qwm",
+      "arabic": "ٱلْقِيَامَة",
+      "lemmas": [
+        "qiya`map"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "the Day of Standing",
+      "guidance": "yawm al-qiyāmah: 'the Day of Standing'. Never 'Resurrection' or 'Rising'.",
+      "required": "\\bstanding\\b",
+      "forbidden": "\\bresurrection\\b",
+      "evidence": "70 verses: Day of Standing 55, Day of Resurrection 13, Day of Rising 2.",
+      "why": "Dominant form, and the Qur'an's own image: 'the Day people stand before the Lord of all realms' (83:6). Confirmed by the owner 2026-12-20.",
+      "note_reason": "The root is standing. The Day is named for people standing before the Lord of all realms (83:6).",
+      "note_source": "Ibn Fāris gives standing erect as one of the q-w-m root's two base senses."
+    },
+    {
+      "key": "fatara",
+      "root": "fTr",
+      "arabic": "فَطَرَ / فَاطِر / فِطْرَة",
+      "lemmas": [
+        "faTara",
+        "faATir",
+        "fiTorat"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "originate / Originator / original pattern",
+      "guidance": "faṭara: 'originated' ('the One who originated the heavens and the earth'). fāṭir: 'Originator'. fiṭrah: 'original pattern' (30:30 'the original pattern of God, on which He originated people'). Never 'split-originated', 'innate nature', 'natural disposition'. The splitting image goes in the tooltip.",
+      "required": "\\borigin\\w*",
+      "forbidden": "split-originat\\w*|\\binnate\\b|natural disposition",
+      "evidence": "faṭara 10: originate 7, split 2. fāṭir 6: originate 4, split 2.",
+      "why": "Root Sense: a shoot splitting the wood to come out; God as fāṭir split the heavens and earth open into being (6:14). The image stays in the tooltip; the verse says it plainly. Confirmed by the owner 2026-12-20.",
+      "exceptions": {
+        "19:90": "Here the verb is yatafaṭṭarna, the heavens splitting/bursting apart (the corpus files it under faṭara). Render it as splitting apart, not 'originate'; do not add 'originated'.",
+        "42:5": "Here the verb is yatafaṭṭarna, the heavens splitting/bursting apart (the corpus files it under faṭara). Render it as splitting apart, not 'originate'; do not add 'originated'."
+      },
+      "note_reason": "The root's image is a first splitting open, as a shoot splits the wood. “Originate” is that act seen as a beginning: the heavens and the earth opened into being.",
+      "note_source": "Ibn Fāris gives the root f-ṭ-r one sense, splitting a thing open and bringing it forth, and explains fiṭrah as the original make-up of a thing."
+    },
+    {
+      "key": "salah",
+      "root": "Slw",
+      "arabic": "صَلَاة",
+      "lemmas": [
+        "Salaw`p"
+      ],
+      "status": "existing",
+      "strict": true,
+      "rendering": "*ṣalāh* (transliterated)",
+      "guidance": "Keep *ṣalāh* in italics as it is. Never 'prayer'.",
+      "required": "\\*ṣalāh\\*|\\*ṣalāt\\w*\\*|\\*ṣalaw\\w*\\*",
+      "forbidden": "\\bprayers?\\b",
+      "evidence": "Live since 2026-10-20.",
+      "why": "Existing owner decision."
+    },
+    {
+      "key": "zakah",
+      "root": "zkw",
+      "arabic": "زَكَاة",
+      "lemmas": [
+        "zakaw`p"
+      ],
+      "status": "existing",
+      "strict": true,
+      "rendering": "*zakāh* (transliterated)",
+      "guidance": "Keep *zakāh* in italics as it is. Never 'alms', 'charity', 'poor-due'.",
+      "required": "\\*zakāh\\*",
+      "forbidden": "\\b(alms|(?<!gift of )(?<!gifts of )charity|poor-due)\\b",
+      "evidence": "Live since 2026-10-20.",
+      "why": "Existing owner decision.",
+      "exceptions": {
+        "18:81": "Here zakāh is personal purity (of a child / of John), not the ritual payment; keep 'purity'. The live text already had 'purity' when the zakāh decision was made.",
+        "19:13": "Here zakāh is personal purity (of a child / of John), not the ritual payment; keep 'purity'. The live text already had 'purity' when the zakāh decision was made.",
+        "58:13": "The verse has both ṣadaqāt (gifts of charity, given before speaking in private) and zakāh. 'charity' here renders ṣadaqāt; zakāh stays transliterated."
+      }
+    },
+    {
+      "key": "dhanb",
+      "root": "*nb",
+      "arabic": "ذَنْب / ذُنُوب",
+      "lemmas": [
+        "*anb"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "offense / offenses",
+      "guidance": "dhanb: 'offense'; dhunūb: 'offenses' ('God forgives all offenses' 39:53; 'Forgiver of offense' 40:3; 'ask forgiveness for your offense'). Never 'sin' (that word belongs to ithm), never 'misdeed' or 'bad deed' (those belong to sayyiʾah), never 'tail', 'tail-offense', 'liability' or 'consequence' for this word. The 'tail' image goes in the tooltip.",
+      "required": "\\boffen[cs]es?\\b",
+      "forbidden": "\\btail\\w*|\\bliabilit\\w*|\\bsins?\\b|\\bsinn\\w*|\\bmisdeeds?\\b",
+      "evidence": "36 verses. Current: 'tail' 23, 'consequence' 9, 'offense' 8, 'sin' 7, 'liability' 5. ithm is already 'sin' in 23 of 29 verses; sayyiʾah is 'bad deed'/'misdeed'.",
+      "tooltip": "dhanb: from dhanab, a tail; the offense whose consequence trails behind the one who did it.",
+      "why": "Keeps the three words for wrongdoing apart: ithm = sin, sayyiʾah = bad deed / misdeed, dhanb = offense. Confirmed by the owner 2026-12-21.",
+      "note_reason": "“Offense” keeps this word apart from ithm (“sin”) and sayyiʾah (“misdeed”). The root's image is the tail, what trails behind an act.",
+      "note_source": "Ibn Fāris gives offense as one of the dh-n-b root's three base senses, beside the tail and a share.",
+      "exceptions": {
+        "3:193": "the verse has both words: 'offenses' for dhunūb and 'misdeeds' for sayyiʾāt"
+      }
+    },
+    {
+      "key": "salih",
+      "root": "SlH",
+      "arabic": "صَالِح / صَالِحَات",
+      "lemmas": [
+        "Sa`liH",
+        "S~a`liHa`t"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "sound / what is sound / sound deeds",
+      "guidance": "ʿamila ṣāliḥan: 'does what is sound'. al-ṣāliḥāt: 'sound deeds' ('those who trust and do sound deeds'). Of people, al-ṣāliḥūn: 'those who are sound' ('among those who are sound'); singular 'one who is sound' or 'a sound [man]'. Drop slashes like 'sound/wholesome' and add-ons like 'set-right': just 'sound'. Never 'righteous' or 'good deeds' for this word. (The prophet Ṣāliḥ is a name and is not this entry.)",
+      "required": "\\bsound\\w*",
+      "forbidden": "\\brighteous\\w*|\\bgood deeds?\\b",
+      "evidence": "ṣāliḥāt 61 verses: 'sound' in ~58. ṣāliḥ 64: 'sound' 35, 'righteous' 20 (mostly 'the righteous' for people).",
+      "why": "'sound' is the translation's own majority word and keeps the root's sense of being whole and in order; 'righteous' is the traditional rendering. Confirmed by the owner 2026-12-21.",
+      "note_reason": "The root is being sound, whole and in good order, the opposite of corruption. “Sound” keeps that, where “righteous” is only a label.",
+      "note_source": "Ibn Fāris gives the root ṣ-l-ḥ one sense, the opposite of corruption."
+    },
+    {
+      "key": "tawakkul",
+      "root": "wkl",
+      "arabic": "تَوَكَّلَ / مُتَوَكِّل",
+      "lemmas": [
+        "tawak~alo",
+        "mutawak~iluwn"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "rely (on)",
+      "guidance": "Plain order: 'rely on God'. Where the Arabic puts 'upon God / upon Him' first: 'upon Him I have relied', 'and upon God let those who trust rely'. mutawakkilūn: 'those who rely'. Never 'trust', 'place trust', 'entrust oneself': trust is kept for āmana.",
+      "required": "\\b(rel(y|ies|ied|ying)|reliance)\\b",
+      "forbidden": "\\bplac(e|ed|es) (their|your|my|our|his) trust\\b|\\bentrusts? (himself|yourself|myself|yourselves)\\b",
+      "why": "Owner ruling 2026-12-22. Keeps tawakkala apart from āmana (trust), with which it often shares a verse.",
+      "note_reason": "The root is leaning on another in one's own affair. “Rely” keeps that, and keeps the word apart from āmana, “trust”, which often stands in the same verse.",
+      "note_source": "Ibn Fāris gives the root w-k-l one sense: relying on someone else in your own affair."
+    },
+    {
+      "key": "iqab",
+      "root": "Eqb",
+      "arabic": "عِقَاب / عَاقَبَ",
+      "lemmas": [
+        "EiqaAb",
+        "EaAqaba"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "requital / requite",
+      "guidance": "shadīd al-ʿiqāb: 'severe in requital'. sarīʿ al-ʿiqāb: 'swift in requital'. ʿāqaba: 'requite'. Never 'retribution', 'consequence', 'punishment' for this word. (jazāʾ stays 'recompense'.)",
+      "required": "\\brequit(al|e|es|ed)\\b",
+      "forbidden": "\\bretribution\\b|\\b(severe|swift|intense) in the consequence\\b",
+      "why": "Owner ruling 2026-12-22.",
+      "note_reason": "The root is following behind: ʿiqāb is what comes after a wrong and answers it. “Requital” keeps both the coming after and the answering.",
+      "note_source": "Ibn Fāris explains ʿuqūbah, from the same verb, as what comes after the offense, and pre-Islamic poetry uses ʿiqāb for paying back a wrong.",
+      "exceptions": {
+        "60:11": "ʿāqabtum is form III: 'you have your turn' (after wives have gone over). Not requital for a wrong."
+      }
+    },
+    {
+      "key": "jahiliyyah",
+      "root": "jhl",
+      "arabic": "جَٰهِلِيَّة",
+      "lemmas": [
+        "ja`hiliy~ap",
+        "ja`hiliy~ap2"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "ignorance",
+      "guidance": "'ignorance', as with the rest of the word family. Where the context sets it against God's calm (48:26): 'reckless ignorance'. Never 'Age of Ignorance', 'pagan', 'pre-Islamic': an era label is a later reading.",
+      "required": "\\bignorance\\b",
+      "forbidden": "\\bage of ignorance\\b|\\b(pagan|pre-?islamic)\\b",
+      "why": "Owner ruling 2026-12-22: \"Age of Ignorance\" is a post-Qur'anic interpretation. Word choice by context is ours.",
+      "note_reason": "The word names a way of thinking and acting, that of the jāhil, the ignorant one. The Qur'an does not use it as the name of an age, so the verse says “ignorance”.",
+      "note_source": "Ibn Fāris gives the root j-h-l two senses: the opposite of knowledge, and lightness, the opposite of settled steadiness. In pre-Islamic poetry jahl is above all rash folly, the opposite of forbearance."
+    },
+    {
+      "key": "bikr",
+      "root": "bkr",
+      "arabic": "بِكْر / أَبْكَار",
+      "lemmas": [
+        "bikor"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "untouched",
+      "guidance": "'untouched'. In 66:5 it stands against thayyibāt, 'previously married'.",
+      "required": "\\buntouched\\b",
+      "forbidden": "\\bever new\\b|\\bvirgins?\\b",
+      "why": "Owner ruling 2026-12-22: the root sense here is untouched.",
+      "note_reason": "The root is about what comes first, before anything else has reached it. “Untouched” is that sense said of a woman, or of a cow in 2:68.",
+      "note_source": "Ibn Fāris starts the root b-k-r from the beginning of a thing, and lists bikr for a woman who has not been touched."
+    },
+    {
+      "key": "maqalid",
+      "root": "qld",
+      "arabic": "مَقَالِيد",
+      "lemmas": [
+        "maqaAliyd"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "keys",
+      "guidance": "'the keys of the heavens and the earth' in both 39:63 and 42:12 (the same Arabic phrase). 63:7 has khazāʾin, 'treasuries'.",
+      "required": "\\bkeys\\b",
+      "forbidden": "\\bcontrols?\\b",
+      "why": "Owner ruling 2026-12-22: keys or storehouses, by context. 'Keys' chosen: 42:12 goes on to God spreading provision and measuring it out, what a holder of keys does, and it stays apart from khazāʾin in 63:7.",
+      "note_reason": "The word is used for keys, or for the storehouses they open. In 42:12 the verse goes on to God spreading provision and measuring it out, as one who holds the keys does.",
+      "note_source": "Ibn Fāris reports maqālīd as treasuries, so called because they guard and hold fast what is in them."
+    },
+    {
+      "key": "tawwab",
+      "root": "twb",
+      "arabic": "تَوَّاب",
+      "lemmas": [
+        "taw~aAb"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "Oft-Turning",
+      "guidance": "Of God: 'the Oft-Turning', or 'Oft-Turning' where the Arabic has no article. Never 'accepting of repentance'.",
+      "required": "\\bOft[-‑]Turning\\b",
+      "forbidden": "\\b(relenting|repentance|repeatedly turns|ever-returning)\\b",
+      "exceptions": {
+        "2:222": "said of people, not God: 'those who repeatedly turn back'."
+      },
+      "why": "The name keeps one wording everywhere. Owner ruling 2026-12-22.",
+      "note_reason": "The root is turning back. God turns back toward those who turn back to Him; the form says He does it again and again."
+    },
+    {
+      "key": "qahhar",
+      "root": "qhr",
+      "arabic": "قَهَّار",
+      "lemmas": [
+        "qah~aAr"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "the Subduer of all",
+      "guidance": "'the One, the Subduer of all'.",
+      "required": "\\bSubduer of all\\b",
+      "forbidden": "\\b(irresistible|prevailing|dominator)\\b",
+      "why": "The name keeps one wording everywhere. Owner ruling 2026-12-22.",
+      "note_reason": "The root is overpowering; the intensive form says that nothing stands outside it."
+    },
+    {
+      "key": "qahir",
+      "root": "qhr",
+      "arabic": "قَاهِر",
+      "lemmas": [
+        "qaAhir"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "the Overpowering One",
+      "guidance": "Of God: 'the Overpowering One above His servants'.",
+      "required": "\\bOverpowering One\\b",
+      "forbidden": "",
+      "exceptions": {
+        "7:127": "said by Pharaoh of his own people, not a name of God: 'overpowering'."
+      },
+      "why": "The name keeps one wording everywhere. Owner ruling 2026-12-22.",
+      "note_reason": "The root is overpowering."
+    },
+    {
+      "key": "muhaymin",
+      "root": "hmn",
+      "arabic": "مُهَيْمِن",
+      "lemmas": [
+        "muhayomin"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "the All-Watchful",
+      "guidance": "As God's name (59:23) 'the All-Watchful'.",
+      "required": "\\bAll-Watchful\\b",
+      "forbidden": "",
+      "exceptions": {
+        "5:48": "said of the Book, not a name of God: 'overseeing it'."
+      },
+      "why": "The name keeps one wording everywhere. Owner ruling 2026-12-22.",
+      "note_reason": "Watching over and guarding."
+    },
+    {
+      "key": "malak",
+      "root": "mlk",
+      "arabic": "مَلَك / مَلَٰٓئِكَة",
+      "lemmas": [
+        "malak"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "angel / angels",
+      "guidance": "'angel', with the site tooltip on the word's origin.",
+      "required": "\\bangels?\\b",
+      "forbidden": "\\bmessenger-being\\w*",
+      "why": "Owner ruling 2026-12-22 (53:26): keep 'angels' and explain the origin in a tooltip.",
+      "note_reason": "An envoy: “angel” is kept, and the tooltip explains the origin of the word.",
+      "note_source": "Most classical dictionaries derive malak from alūk, a message carried for someone; al-Rāghib also reports a minority view from milk, governance."
+    },
+    {
+      "key": "hady",
+      "root": "hdy",
+      "arabic": "هَدْي",
+      "lemmas": [
+        "hadoy"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "offering",
+      "guidance": "'offering': what is sent to the House.",
+      "required": "\\bofferings?\\b",
+      "forbidden": "\\b(guidance-offering|sacrific\\w*)\\b",
+      "why": "Used in all five verses. Confirmed by the owner 2026-12-22; evidence in docs/translation-calibration-1.md.",
+      "note_reason": "In each verse the hady is something sent to the House and meant to reach its place there (2:196, 5:95, 48:25).",
+      "note_source": "Ibn Fāris gives one of the root's two senses as sending a gift: hadiyyah is a present, and hady is livestock sent to the Sanctuary as a means of nearness to God."
+    },
+    {
+      "key": "qurban",
+      "root": "qrb",
+      "arabic": "قُرْبَان",
+      "lemmas": [
+        "qurobaAn"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "an offering of nearness",
+      "guidance": "'an offering of nearness'; plural 'offerings of nearness' (46:28). Never plain 'offering' (that word belongs to hady) and never 'sacrifice'.",
+      "required": "\\bofferings? of nearness\\b",
+      "forbidden": "\\bsacrific\\w*",
+      "why": "Owner ruling 2026-12-22 (4). Keeps qurbān apart from hady.",
+      "note_reason": "The word is built on nearness, so “of nearness” is kept, and it stays apart from hady, the “offering” sent to the House.",
+      "note_source": "Ibn Fāris explains qurbān as what is brought near to God, an animal or anything else."
+    },
+    {
+      "key": "ithm",
+      "root": "Avm",
+      "arabic": "إِثْم",
+      "lemmas": [
+        "<ivom"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "sin",
+      "guidance": "'sin' for ithm in every verse. Never 'offense' (dhanb) or 'misdeed' (sayyiʾah).",
+      "required": "\\bsins?\\b",
+      "forbidden": "",
+      "exceptions": {
+        "5:63": "'their sinful speech' (qawlihimu l-ithm)."
+      },
+      "why": "Owner ruling 2026-12-22 (4). Three words for wrongdoing, three English words: ithm sin, sayyiʾah misdeed, dhanb offense.",
+      "note_reason": "“Sin” is kept for this word, apart from dhanb (“offense”) and sayyiʾah (“misdeed”).",
+      "note_source": "Ibn Fāris builds the root on slowness and lagging behind: the one who has sin is slow toward the good."
+    },
+    {
+      "key": "alaa",
+      "root": "Alw",
+      "arabic": "ءَالَاء",
+      "lemmas": [
+        "'aAlaA^'"
+      ],
+      "status": "owner",
+      "strict": true,
+      "rendering": "bounties",
+      "guidance": "'bounties' in every verse. The refrain of Surah 55 is always 'So which of the bounties of your Lord will you both deny?'",
+      "required": "\\bbounties\\b",
+      "forbidden": "",
+      "why": "Owner ruling 2026-12-22 (4).",
+      "note_reason": "At 7:69 and 7:74 people are told to remember the ʾālāʾ of God, and what is listed is a place in the land, growth in stature and lofty dwellings.",
+      "note_source": "Lisān al-ʿArab explains ʾālāʾ as favors. (Do not cite al-Nābigha for this: the poem itself reads al-laʾwāʾ, hardship.)"
+    },
+    {
+      "key": "fasiq",
+      "root": "fsq",
+      "arabic": "فَاسِق / فِسْق / فَسَقَ",
+      "lemmas": [
+        "faAsiq",
+        "fasaqa",
+        "fisoq",
+        "fusuwq"
+      ],
+      "rendering": "break away [from God’s command]",
+      "guidance": "'those who break away [from God’s command]' ('[from His command]' where God has just been named); fisq, fusūq: 'a breaking away', 'breaking away'. Never 'defiantly deviant', 'deviate', 'disobedient'. 18:50 names the command itself, without a bracket.",
+      "required": "\\b(?:break|breaks|breaking|broke|broken) away\\b",
+      "forbidden": "\\bdefiantly\\b|\\bdevian\\w*|\\bdeviat\\w*",
+      "why": "Decided 2026-12-22 under the owner's delegation (root sense, readable, nothing post-Qur'anic). It had about a dozen wordings.",
+      "note_reason": "The root is coming out of what should contain one. 18:50 says what is left behind: Iblīs “broke away from his Lord’s command”, so the bracket supplies those words. The same wording is used in every verse.",
+      "note_source": "Ibn Fāris gives the root one sense, going out from obedience, and quotes the Arabs saying it of a ripe date that comes out of its skin.",
+      "status": "owner",
+      "strict": true
+    },
+    {
+      "key": "nimah",
+      "root": "nEm",
+      "arabic": "نِعْمَة",
+      "lemmas": [
+        "niEomap"
+      ],
+      "rendering": "favor",
+      "guidance": "'favor'; plural sense 'favors'. Not 'blessing' (kept for barakah), not 'bounty' (faḍl, ālāʾ). 'Pleasant' belongs in the note.",
+      "required": "\\bfavors?\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation (root sense, readable, nothing post-Qur'anic). It was split between favor, pleasant favor, blessing and benefit.",
+      "note_reason": "A niʿmah is something good that is given and that calls for gratitude (16:114). “Blessing” is kept for barakah. The same word is used in every verse.",
+      "note_source": "Ibn Fāris takes the whole root back to ease and pleasantness of life. In pre-Islamic poetry a niʿmah is a favor from a patron that leaves a debt of gratitude.",
+      "status": "owner",
+      "strict": true,
+      "forbidden": ""
+    },
+    {
+      "key": "wakil",
+      "root": "wkl",
+      "arabic": "وَكِيل",
+      "lemmas": [
+        "wakiyl"
+      ],
+      "rendering": "trustee",
+      "guidance": "'trustee', with a short gloss only where one is already there. Not 'entrusted manager', 'agent', 'disposer'.",
+      "required": "\\btrustee\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation (root sense, readable, nothing post-Qur'anic). 15 of 24 verses already had it.",
+      "note_reason": "The wakīl is the one a matter is left to. It shares its root with tawakkala, “rely on”, not with āmana, “trust”. The same word is used in every verse.",
+      "note_source": "Ibn Fāris: the root is relying on another in one’s own affair, and the wakīl is so called because the affair is left to him.",
+      "status": "owner",
+      "strict": true,
+      "forbidden": ""
+    },
+    {
+      "key": "khatiah",
+      "root": "xTA",
+      "arabic": "خَطِيئَة / خَاطِئ",
+      "lemmas": [
+        "xaTiy^_#ap",
+        "xaTiy^_#a`t",
+        "xa`Ti_#iyn",
+        "xaATi}ap",
+        "xiTo_#"
+      ],
+      "rendering": "fault",
+      "guidance": "khaṭīʾah 'fault', khāṭiʾīn 'at fault', khiṭʾ 'fault'. Not 'error' (ḍalāl), 'misdeed' (sayyiʾah), 'offense' (dhanb), 'sin' (ithm). The unintended kind (akhṭaʾa, khaṭaʾ) stays 'mistake' or 'erred': 33:5 separates it from what the heart intends.",
+      "required": "\\bfaults?\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation (root sense, readable, nothing post-Qur'anic). It had seven wordings, most of them borrowed from other words for wrongdoing.",
+      "note_reason": "“Fault” is kept for this word, apart from ithm (“sin”), dhanb (“offense”), sayyiʾah (“misdeed”) and ḍalāl (“error”). It is a wrong one is answerable for; what is done without intent is set apart at 33:5.",
+      "note_source": "The root is missing the mark: it is said of an archer whose arrow goes wide.",
+      "status": "owner",
+      "strict": true,
+      "forbidden": ""
+    },
+    {
+      "key": "sadaqah",
+      "root": "Sdq",
+      "arabic": "صَدَقَة",
+      "lemmas": [
+        "Sadaqap",
+        "Sadaqa`t"
+      ],
+      "rendering": "gift of charity",
+      "guidance": "'a gift of charity', plural 'gifts of charity'; 'charity' alone where no single gift is meant (2:196, 4:114).",
+      "required": "\\bcharity\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation (root sense, readable, nothing post-Qur'anic). 'Charities' reads as organizations.",
+      "note_reason": "“Gift” makes clear that it is the thing given. The root is being true, so it is giving that shows the giver to be true (compare 75:31).",
+      "note_source": "",
+      "status": "owner",
+      "strict": true,
+      "forbidden": ""
+    },
+    {
+      "key": "rabb_alamin",
+      "root": "Elm",
+      "arabic": "رَبّ ٱلْعَٰلَمِين",
+      "lemmas": [
+        "Ea`lamiyn"
+      ],
+      "rendering": "Lord of all realms",
+      "guidance": "rabb al-ʿālamīn is always 'Lord of all realms'.",
+      "required": "",
+      "why": "Decided 2026-12-22 under the owner's delegation (root sense, readable, nothing post-Qur'anic). The phrase was split between worlds, all realms and all the realms.",
+      "note_reason": "“All realms” takes in every order of beings: 26:24 answers the question “what is the Lord of the ʿālamīn?” with the heavens, the earth and what is between them. The phrase is worded the same way in every verse.",
+      "note_source": "",
+      "status": "owner",
+      "strict": false,
+      "forbidden": "",
+      "only": [
+        "1:2",
+        "2:131",
+        "5:28",
+        "6:45",
+        "6:71",
+        "6:162",
+        "7:54",
+        "7:61",
+        "7:67",
+        "7:104",
+        "7:121",
+        "10:10",
+        "10:37",
+        "26:16",
+        "26:23",
+        "26:47",
+        "26:77",
+        "26:98",
+        "26:109",
+        "26:127",
+        "26:145",
+        "26:164",
+        "26:180",
+        "26:192",
+        "27:8",
+        "27:44",
+        "28:30",
+        "32:2",
+        "37:87",
+        "37:182",
+        "39:75",
+        "40:64",
+        "40:65",
+        "40:66",
+        "41:9",
+        "43:46",
+        "45:36",
+        "56:80",
+        "59:16",
+        "69:43",
+        "81:29",
+        "83:6"
+      ]
+    },
+    {
+      "key": "muhsanat",
+      "root": "HSn",
+      "arabic": "مُحْصَنَات",
+      "lemmas": [
+        "muHoSana`t"
+      ],
+      "status": "owner",
+      "strict": false,
+      "rendering": "protected women",
+      "guidance": "'the protected women' in every verse; the root is a fortress. Not 'chaste', 'married', 'guarded', 'fortified'.",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation: it was protected in three verses, guarded in one and fortified in one.",
+      "note_reason": "The root is a fortress whose inside cannot be reached. “Protected” keeps that, and leaves open whether the protection is marriage or the woman’s own restraint. The same word is used in every verse.",
+      "note_source": ""
+    },
+    {
+      "key": "dunya",
+      "root": "dnw",
+      "arabic": "ٱلْحَيَوٰة ٱلدُّنْيَا",
+      "lemmas": [
+        "d~unoyaA",
+        ">adonaY`"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "this nearer life",
+      "guidance": "",
+      "required": "\\b(near\\w*|low\\w*|less\\w*|closer|worldly|fewer)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is nearness. “The nearer life” is the one close at hand, set against “the later life”, and the pair keeps the contrast the Arabic makes between near and later.",
+      "note_source": ""
+    },
+    {
+      "key": "akhirah",
+      "root": "Axr",
+      "arabic": "ٱلْـَٔاخِرَة",
+      "lemmas": [
+        "A^xir"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the later life",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the opposite of coming first: what comes after. “The later life” answers “the nearer life” with a word of time, as the Arabic does.",
+      "note_source": ""
+    },
+    {
+      "key": "shaytan",
+      "root": "$Tn",
+      "arabic": "شَيْطَٰن",
+      "lemmas": [
+        "$ayoTa`n"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "Satan; plural satans",
+      "guidance": "",
+      "required": "\\b[Ss]atans?\\b",
+      "forbidden": "\\bdevils?\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is distance, so the word names one who is far off and draws others far. It is kept as the name “Satan”, and as “satans” in the plural, so that the reader sees it is one word.",
+      "note_source": ""
+    },
+    {
+      "key": "ghayb",
+      "root": "gyb",
+      "arabic": "غَيْب",
+      "lemmas": [
+        "gayob"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the unseen",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\babsent\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what is hidden from the eyes. “The unseen” says that in one plain word.",
+      "note_source": ""
+    },
+    {
+      "key": "sihr",
+      "root": "sHr",
+      "arabic": "سِحْر",
+      "lemmas": [
+        "siHor",
+        "sa`Hir"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "sorcery / sorcerer",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The same word is “sorcery” in every verse, whether it is said of Pharaoh’s men or thrown at a messenger, so that the charge is recognizable each time.",
+      "note_source": ""
+    },
+    {
+      "key": "adhab",
+      "root": "E*b",
+      "arabic": "عَذَاب",
+      "lemmas": [
+        "Ea*aAb",
+        "Ea*~aba"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "punishment",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\b(correction|repayment)\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word is what comes upon people for what they did, and “punishment” says so. Where people inflict it on others, as Pharaoh did, it is “torment”.",
+      "note_source": ""
+    },
+    {
+      "key": "zalim",
+      "root": "Zlm",
+      "arabic": "ظَالِم",
+      "lemmas": [
+        "ZaAlim",
+        "Zalama",
+        "Zulom"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "wrongdoer / do wrong",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is putting a thing where it does not belong. In English that is doing wrong, and the one who does it is a wrongdoer.",
+      "note_source": ""
+    },
+    {
+      "key": "fitnah",
+      "root": "ftn",
+      "arabic": "فِتْنَة",
+      "lemmas": [
+        "fitonap",
+        "fatanu"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "trial",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\btemptation\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is testing, as gold is tried in fire. “Trial” keeps the test and the hardship together, and “test” is left for the root of balāʾ.",
+      "note_source": ""
+    },
+    {
+      "key": "bala",
+      "root": "blw",
+      "arabic": "بَلَاء",
+      "lemmas": [
+        "balaA^'",
+        "balawo",
+        "{botalaY`^"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "test",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is putting something to the test. “Test” is kept for this word, and “trial” for fitnah, so that the two can be told apart.",
+      "note_source": ""
+    },
+    {
+      "key": "dalal",
+      "root": "Dll",
+      "arabic": "ضَلَٰل",
+      "lemmas": [
+        "Dala`l"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "astray",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a thing lost, going where it should not go. “Astray” is that picture.",
+      "note_source": ""
+    },
+    {
+      "key": "aflaha",
+      "root": "flH",
+      "arabic": "أَفْلَحَ",
+      "lemmas": [
+        ">afolaHa",
+        "mufoliHuwn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "succeed",
+      "guidance": "",
+      "required": "\\bsucceed\\w*",
+      "forbidden": "\\bprosper\\w*",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is cleaving the ground, and winning through. “Succeed” is the outcome both senses point to.",
+      "note_source": ""
+    },
+    {
+      "key": "batil",
+      "root": "bTl",
+      "arabic": "بَٰطِل",
+      "lemmas": [
+        "ba`Til"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "falsehood",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\b(nullity|vanity)\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what passes away and does not last. Set against the truth, that is “falsehood”.",
+      "note_source": ""
+    },
+    {
+      "key": "rasul",
+      "root": "rsl",
+      "arabic": "مُرْسَل",
+      "lemmas": [
+        "m~urosal"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "envoy",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is sending. The one sent is an “envoy” here, and rasūl, from the same root, is “messenger”, so the two forms can be told apart.",
+      "note_source": ""
+    },
+    {
+      "key": "ajr",
+      "root": "Ajr",
+      "arabic": "أَجْر",
+      "lemmas": [
+        ">ajor"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "reward",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the pay for work done. From God it is “reward”; between people it is “payment”.",
+      "note_source": ""
+    },
+    {
+      "key": "jaza",
+      "root": "jzy",
+      "arabic": "جَزَاء",
+      "lemmas": [
+        "jazaY`",
+        "jazaA^'"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "recompense",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is one thing standing in the place of another. “Recompense” is what a deed is answered with, good or bad.",
+      "note_source": ""
+    },
+    {
+      "key": "mubin",
+      "root": "byn",
+      "arabic": "مُبِين",
+      "lemmas": [
+        "m~ubiyn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "clear",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\b(manifest|evident)\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a thing standing apart so that it can be seen. “Clear” is the plain word for it, used in every verse.",
+      "note_source": ""
+    },
+    {
+      "key": "bayyinah",
+      "root": "byn",
+      "arabic": "بَيِّنَة",
+      "lemmas": [
+        "bay~inap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "clear proof",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a thing standing apart so that it can be seen. A bayyinah is something that makes the matter clear, hence “clear proof”.",
+      "note_source": ""
+    },
+    {
+      "key": "wali",
+      "root": "wly",
+      "arabic": "وَلِىّ",
+      "lemmas": [
+        "waliY~"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "ally",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\b(patrons?|guardians?)\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is nearness. A walī is one who stands next to you and on your side, and “ally” says this of God, of Satan and of people alike.",
+      "note_source": "",
+      "exceptions": {
+        "2:282": "the legal guardian of someone who cannot dictate a contract: 'guardian'"
+      }
+    },
+    {
+      "key": "mawla",
+      "root": "wly",
+      "arabic": "مَوْلَىٰ",
+      "lemmas": [
+        "mawolaY`"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "protector",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is nearness. The mawlā is the one close by who takes charge of you, hence “protector”.",
+      "note_source": ""
+    },
+    {
+      "key": "mithaq",
+      "root": "wvq",
+      "arabic": "مِيثَٰق",
+      "lemmas": [
+        "m~iyva`q"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "firm pledge",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is binding tight and making firm. “Firm pledge” keeps the firmness, and “covenant” is left for ʿahd.",
+      "note_source": ""
+    },
+    {
+      "key": "ahd",
+      "root": "Ehd",
+      "arabic": "عَهْد",
+      "lemmas": [
+        "Eahod"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "covenant",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is keeping something entrusted and returning to it. “Covenant” is used for this word, and “firm pledge” for mīthāq.",
+      "note_source": ""
+    },
+    {
+      "key": "kayd",
+      "root": "kyd",
+      "arabic": "كَيْد",
+      "lemmas": [
+        "kayod"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "plot",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is working at something with effort, and so a plot. “Plot” is used for this word, and “scheme” for makr.",
+      "note_source": ""
+    },
+    {
+      "key": "makr",
+      "root": "mkr",
+      "arabic": "مَكْر",
+      "lemmas": [
+        "makor",
+        "makara"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "scheme",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word is contriving something by a way that is not seen. “Scheme” is used for this word, and “plot” for kayd.",
+      "note_source": ""
+    },
+    {
+      "key": "idhn",
+      "root": "A*n",
+      "arabic": "إِذْن",
+      "lemmas": [
+        "<i*on"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "permission",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\bleave of\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is hearing and allowing. What happens by God’s idhn happens because He permits it.",
+      "note_source": ""
+    },
+    {
+      "key": "naha",
+      "root": "nhy",
+      "arabic": "نَهَىٰ",
+      "lemmas": [
+        "nahaY`"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "forbid",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is an end point beyond which one does not go. To forbid is to set that end.",
+      "note_source": ""
+    },
+    {
+      "key": "maruf",
+      "root": "Erf",
+      "arabic": "مَعْرُوف",
+      "lemmas": [
+        "m~aEoruwf"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "what is recognized [as right]",
+      "guidance": "",
+      "required": "\\brecogni[sz]\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is recognizing. The word points to what people know and accept as right, and it is paired with munkar, what they do not accept.",
+      "note_source": ""
+    },
+    {
+      "key": "munkar",
+      "root": "nkr",
+      "arabic": "مُنكَر",
+      "lemmas": [
+        "munkar"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "what is disapproved [as wrong]",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the opposite of recognition: the heart does not accept the thing. So it is “what is disapproved”, the counterpart of “what is recognized”.",
+      "note_source": ""
+    },
+    {
+      "key": "taghut",
+      "root": "Tgy",
+      "arabic": "طَٰغُوت",
+      "lemmas": [
+        "T~a`guwt"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the powers that exceed all bounds",
+      "guidance": "",
+      "required": "\\bpowers that exceed all bounds\\b",
+      "forbidden": "\\b(idols?|tyrants?|rebellious)\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word is built on the root of a flood going over its banks. It names whatever claims an authority it has no right to, and the Qur’an uses it for one and for many, so it is “the powers that exceed all bounds”.",
+      "note_source": ""
+    },
+    {
+      "key": "tagha",
+      "root": "Tgy",
+      "arabic": "طَغَىٰ",
+      "lemmas": [
+        "TagaY`",
+        "Tugoya`n"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "exceed all bounds",
+      "guidance": "",
+      "required": "\\bexceed\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a flood going over its banks: the Qur’an says it of water (69:11) and of Pharaoh (20:24). “Exceed all bounds” fits both.",
+      "note_source": ""
+    },
+    {
+      "key": "itada",
+      "root": "Edw",
+      "arabic": "ٱعْتَدَىٰ",
+      "lemmas": [
+        "{EotadaY`",
+        "muEotad"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "transgress",
+      "guidance": "",
+      "required": "\\btransgress\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is going past the limit at which one should stop. “Transgress” is used for this word in every verse.",
+      "note_source": ""
+    },
+    {
+      "key": "israf",
+      "root": "srf",
+      "arabic": "إِسْرَاف",
+      "lemmas": [
+        "musorif",
+        ">asorafa"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "go to excess",
+      "guidance": "",
+      "required": "\\bexcess\\b",
+      "forbidden": "\\bextravagan\\w*",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is passing the due measure. “Go to excess” covers food and spending as well as killing and Pharaoh’s rule, which “extravagant” does not.",
+      "note_source": ""
+    },
+    {
+      "key": "tadhakkara",
+      "root": "*kr",
+      "arabic": "تَذَكَّرَ",
+      "lemmas": [
+        "ta*ak~ara"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "remember",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is keeping something in mind. The Qur’an calls itself a reminder, and the answer it asks for is to remember.",
+      "note_source": ""
+    },
+    {
+      "key": "radiya",
+      "root": "rDw",
+      "arabic": "رَضِىَ",
+      "lemmas": [
+        "r~aDiYa"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "be pleased with",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the opposite of displeasure. “Pleased” can be said of God and of people alike, so 5:119 reads the same in both directions.",
+      "note_source": ""
+    },
+    {
+      "key": "mata",
+      "root": "mtE",
+      "arabic": "مَتَٰع",
+      "lemmas": [
+        "mata`E"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "enjoyment",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the use one gets from a thing for a time. Said of this life it is “enjoyment” that ends; said of goods it is a “provision”.",
+      "note_source": ""
+    },
+    {
+      "key": "jadala",
+      "root": "jdl",
+      "arabic": "جَٰدَلَ",
+      "lemmas": [
+        "ja`dalu",
+        "jidaAl"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "argue",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is twisting a rope tight, and so holding on in an argument.",
+      "note_source": ""
+    },
+    {
+      "key": "bushra",
+      "root": "b$r",
+      "arabic": "بُشْرَىٰ",
+      "lemmas": [
+        "bu$oraY`",
+        "bu$~ira"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "good news",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\btidings\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is news that shows on the face. “Good news” is the everyday word. Where a punishment is announced with this verb, the irony is in the Arabic too.",
+      "note_source": ""
+    },
+    {
+      "key": "muhsin",
+      "root": "Hsn",
+      "arabic": "مُحْسِن",
+      "lemmas": [
+        "muHosin",
+        "muHosina`t"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "those who do good",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\bexcel\\w*",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what is good and beautiful. The one who does good is described by the deed itself, in the simplest English.",
+      "note_source": ""
+    },
+    {
+      "key": "lanah",
+      "root": "lEn",
+      "arabic": "لَعْنَة",
+      "lemmas": [
+        "laEonap",
+        "laEana"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "banish / banishment [from His mercy]",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is driving away to a distance. When God does it, it is banishment from His mercy; when people say it of each other, it is a curse.",
+      "note_source": ""
+    },
+    {
+      "key": "fasad",
+      "root": "fsd",
+      "arabic": "فَسَاد",
+      "lemmas": [
+        "fasaAd",
+        ">afosadu",
+        "mufosid"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "corruption",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\bruin\\w*",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a thing going bad. “Corruption” is used in every verse, for what people do to the land and to one another.",
+      "note_source": ""
+    },
+    {
+      "key": "istakbara",
+      "root": "kbr",
+      "arabic": "ٱسْتَكْبَرَ",
+      "lemmas": [
+        "{sotakobara"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "be arrogant",
+      "guidance": "",
+      "required": "\\barrogan\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is greatness, and this form is seeking it for oneself. That is arrogance.",
+      "note_source": ""
+    },
+    {
+      "key": "zuyyina",
+      "root": "zyn",
+      "arabic": "زُيِّنَ",
+      "lemmas": [
+        "zay~ana"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "made to seem appealing",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is making a thing look beautiful. Said of deeds, it means that they were made to seem appealing.",
+      "note_source": ""
+    },
+    {
+      "key": "fadl",
+      "root": "fDl",
+      "arabic": "فَضْل",
+      "lemmas": [
+        "faDol"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "bounty",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what goes beyond the measure. God’s faḍl is what He gives over and above, hence “bounty”, and “favor” is left for niʿmah.",
+      "note_source": ""
+    },
+    {
+      "key": "hizb",
+      "root": "Hzb",
+      "arabic": "حِزْب",
+      "lemmas": [
+        "Hizob"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "party",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\bconfederates\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a gathering into one mass. “Party” is used for every such group, God’s and Satan’s alike.",
+      "note_source": ""
+    },
+    {
+      "key": "nasr",
+      "root": "nSr",
+      "arabic": "نَصْر",
+      "lemmas": [
+        "naSara",
+        "naSor"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "help",
+      "guidance": "",
+      "required": "",
+      "forbidden": "\\bvictor\\w*",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is bringing good to someone. “Help” reads the same when God helps people and when people help God (47:7).",
+      "note_source": ""
+    },
+    {
+      "key": "sunnah",
+      "root": "snn",
+      "arabic": "سُنَّة",
+      "lemmas": [
+        "sun~ap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "pattern",
+      "guidance": "",
+      "required": "\\bpattern\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is flowing on evenly. God’s sunnah is the way things have run before and will run again, a pattern that does not change (35:43).",
+      "note_source": ""
+    },
+    {
+      "key": "mathal",
+      "root": "mvl",
+      "arabic": "مَثَل",
+      "lemmas": [
+        "maval"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "likeness",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is one thing matching another. “Likeness” is what the Qur’an sets forth for people to look at.",
+      "note_source": ""
+    },
+    {
+      "key": "albab",
+      "root": "lbb",
+      "arabic": "أُو۟لُوا۟ ٱلْأَلْبَٰب",
+      "lemmas": [
+        ">aloba`b"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "those with understanding at their core",
+      "guidance": "",
+      "required": "\\bat (?:their|your) core\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The lubb is the innermost part of a thing, the kernel inside the shell. English needs a few more words to say it: people whose understanding is at their very core.",
+      "note_source": ""
+    },
+    {
+      "key": "tabaraka",
+      "root": "brk",
+      "arabic": "تَبَارَكَ",
+      "lemmas": [
+        "tabaAraka"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "exalted in blessing",
+      "guidance": "",
+      "required": "\\bexalted in blessing\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is blessing that settles and stays, and this form raises it to the highest. “Exalted in blessing” says both.",
+      "note_source": ""
+    },
+    {
+      "key": "malik_king",
+      "root": "mlk",
+      "arabic": "مَلِك",
+      "lemmas": [
+        "malik"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "king",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is strength and holding firm. God is called King with the same word that is used for an earthly king.",
+      "note_source": ""
+    },
+    {
+      "key": "adl",
+      "root": "Edl",
+      "arabic": "عَدْل",
+      "lemmas": [
+        "Eadol"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "justice",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is evenness. “Justice” is used for this word, and “equity” for qisṭ.",
+      "note_source": ""
+    },
+    {
+      "key": "qist",
+      "root": "qsT",
+      "arabic": "قِسْط",
+      "lemmas": [
+        "qisoT"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "equity",
+      "guidance": "",
+      "required": "\\bequit\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a fair share. “Equity” is used for this word, and “justice” for ʿadl.",
+      "note_source": ""
+    },
+    {
+      "key": "tawaffa",
+      "root": "wfy",
+      "arabic": "تَوَفَّىٰ",
+      "lemmas": [
+        "tawaf~aY`",
+        "mutawaf~iy"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "take back [in full]",
+      "guidance": "",
+      "required": "\\btak\\w*\\b",
+      "forbidden": "\\b(die|dies|dead|death to)\\b",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is completing a thing and receiving it whole. God, or the angel, takes the self back in full. The same verb is used of sleep, when the self is taken and sent back (39:42, 6:60), so it is not simply “cause to die”.",
+      "note_source": ""
+    },
+    {
+      "key": "baghy",
+      "root": "bgy",
+      "arabic": "بَغْى",
+      "lemmas": [
+        "bagoy",
+        "bagaY`",
+        "baAg"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "aggression; overstep",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is seeking, and with it reaching for more than one has a right to. Against people that is aggression; as a simple verb it is seeking.",
+      "note_source": ""
+    },
+    {
+      "key": "ibtagha",
+      "root": "bgy",
+      "arabic": "ٱبْتَغَىٰ",
+      "lemmas": [
+        "{botagaY`",
+        "{botigaA^'"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "seek",
+      "guidance": "",
+      "required": "\\b(seek\\w*|sought|look\\w*|want\\w*)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is seeking. The verb keeps that sense in every verse.",
+      "note_source": ""
+    },
+    {
+      "key": "nasara",
+      "root": "nSr",
+      "arabic": "نَصَٰرَىٰ",
+      "lemmas": [
+        "naSoraAniy~"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "Christians",
+      "guidance": "",
+      "required": "\\b(Christian\\w*|naṣārā)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The Qur’an ties the name to naṣr, help: Jesus asks “Who will be my helpers toward God?” and is answered with the same root (3:52, 61:14). The word stands for the people known in English as Christians, and where a verse turns on the name itself the Arabic is kept beside it.",
+      "note_source": ""
+    },
+    {
+      "key": "hadu",
+      "root": "hwd",
+      "arabic": "هَادُوا۟",
+      "lemmas": [
+        "haAdu"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "become Jews",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The verb is hāda, and 7:156 uses it for turning back to God: “We have turned (hudnā) to You.” It is said of those who became Jews, so the wording keeps the verb.",
+      "note_source": ""
+    },
+    {
+      "key": "nakir",
+      "root": "nkr",
+      "arabic": "نَكِير",
+      "lemmas": [
+        "nakiyr"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "rejection",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is not recognizing a thing, and so refusing it. God’s nakīr is His rejection of them, and the verses point to what came upon them.",
+      "note_source": ""
+    },
+    {
+      "key": "junah",
+      "root": "jnH",
+      "arabic": "جُنَاح",
+      "lemmas": [
+        "junaAH"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "blame",
+      "guidance": "",
+      "required": "\\bblame\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is leaning to one side. Junāḥ is what leans toward wrong, and “there is no junāḥ on you” says no blame falls on the person.",
+      "note_source": ""
+    },
+    {
+      "key": "khalid",
+      "root": "xld",
+      "arabic": "خَٰلِد",
+      "lemmas": [
+        "xa`lid",
+        "xulod",
+        "yaxoludo"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "remain; forever",
+      "guidance": "",
+      "required": "\\b(remain\\w*|stay\\w*|forever)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is staying on, and holding to a place without leaving it. “Remain” keeps that sense, and where the verse adds abadan, “forever” is added with it.",
+      "note_source": ""
+    },
+    {
+      "key": "balagh",
+      "root": "blg",
+      "arabic": "بَلَٰغ",
+      "lemmas": [
+        "bala`g"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "convey the message",
+      "guidance": "",
+      "required": "\\b(convey\\w*|message)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is reaching. Balāgh is making the message reach people: the messenger’s task ends when it has arrived.",
+      "note_source": ""
+    },
+    {
+      "key": "ishtara",
+      "root": "$ry",
+      "arabic": "ٱشْتَرَىٰ",
+      "lemmas": [
+        "{$otaraY`",
+        "$ara"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "trade; buy",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is an exchange, giving one thing and taking another. That is why the same verb can be said of buying and of selling: the verse names what is given up and what is taken.",
+      "note_source": ""
+    },
+    {
+      "key": "ibn_sabil",
+      "root": "sbl",
+      "arabic": "ٱبْن ٱلسَّبِيل",
+      "lemmas": [
+        "sabiyl"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "traveler",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The Arabic says “son of the road”: the one whose home, for now, is the road. In English that is a traveler.",
+      "note_source": "",
+      "only": [
+        "2:177",
+        "2:215",
+        "4:36",
+        "8:41",
+        "9:60",
+        "17:26",
+        "30:38",
+        "59:7"
+      ]
+    },
+    {
+      "key": "hurum",
+      "root": "Hrm",
+      "arabic": "حَرَام",
+      "lemmas": [
+        "HaraAm",
+        "Huruma`t",
+        "Har~ama",
+        "muHar~am"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "forbidden; inviolable",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what is fenced off, not to be touched. Said of an act it is “forbidden”; said of a place or a month it is “inviolable”, because no one may violate it.",
+      "note_source": ""
+    },
+    {
+      "key": "junub",
+      "root": "jnb",
+      "arabic": "جُنُب",
+      "lemmas": [
+        "junub"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "in a state that calls for full washing (junub)",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the side, and distance. A junub is one who stands apart from the ṣalāh until they have washed. The verse itself says what is to be done, so the word is explained by it.",
+      "note_source": ""
+    },
+    {
+      "key": "intiqam",
+      "root": "nqm",
+      "arabic": "ٱنتِقَام",
+      "lemmas": [
+        "{ntiqaAm",
+        "{ntaqamo",
+        "muntaqimuwn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "vengeance; take vengeance",
+      "guidance": "",
+      "required": "\\b(veng\\w*|aveng\\w*|retribution|retaliat\\w*)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is refusing to accept a wrong, and answering it. When God does this, it is the answer to what people did, and the verses name the deed that is answered.",
+      "note_source": ""
+    },
+    {
+      "key": "haqq",
+      "root": "Hqq",
+      "arabic": "حَقّ",
+      "lemmas": [
+        "Haq~"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the truth; right",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what is firm and sound, and so what is true and what is due. Against falsehood it is “the truth”; of what someone is owed it is “right” or “due”.",
+      "note_source": ""
+    },
+    {
+      "key": "kadhdhaba",
+      "root": "k*b",
+      "arabic": "كَذَّبَ",
+      "lemmas": [
+        "ka*~aba",
+        "m~uka*~ibiyn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "deny; call a liar",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is falsehood, and this form is calling a thing false. Of signs or of the Day it is “deny”; of a messenger it is “call a liar”.",
+      "note_source": ""
+    },
+    {
+      "key": "zina",
+      "root": "zny",
+      "arabic": "زِنَىٰ",
+      "lemmas": [
+        "z~inaY`^",
+        "zaAniyap",
+        "zaAn",
+        "yazonu"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "unlawful sex (zinā)",
+      "guidance": "",
+      "required": "\\bzinā\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word covers sex outside what is lawful. “Adultery” would be narrower than the Arabic, since it is said only of the married, so the verse says “unlawful sex” and keeps the word beside it.",
+      "note_source": ""
+    },
+    {
+      "key": "furqan",
+      "root": "frq",
+      "arabic": "فُرْقَان",
+      "lemmas": [
+        "furoqaAn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the Standard [that tells truth from falsehood]",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is separating two things so that they can be told apart. The furqān is what does this for truth and falsehood.",
+      "note_source": ""
+    },
+    {
+      "key": "zabur",
+      "root": "zbr",
+      "arabic": "زَبُور",
+      "lemmas": [
+        "zabuwr"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "written scripture (zabūr)",
+      "guidance": "",
+      "required": "\\bzabūr\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is making firm, and writing. Zubur is the plural for written scriptures of the earlier messengers (3:184, 35:25), and zabūr is the singular, given to David (4:163, 17:55).",
+      "note_source": ""
+    },
+    {
+      "key": "aziz",
+      "root": "Ezz",
+      "arabic": "عَزِيز",
+      "lemmas": [
+        "Eaziyz"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "Mighty",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is being strong, and hard to overcome. Of God it is “Mighty”: no one can prevail against Him.",
+      "note_source": ""
+    },
+    {
+      "key": "izzah",
+      "root": "Ezz",
+      "arabic": "عِزَّة",
+      "lemmas": [
+        "Eiz~ap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "might; honor",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is strength that cannot be overcome. It is “might” of God, and “honor” or “pride” where people claim it for themselves.",
+      "note_source": ""
+    },
+    {
+      "key": "tawil",
+      "root": "Awl",
+      "arabic": "تَأْوِيل",
+      "lemmas": [
+        "ta>owiyl"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "outcome; what it comes to",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is returning to an end. Taʾwīl is what a thing comes to: how a dream turns out, or where a saying leads. Joseph uses it when his dream has come true (12:100).",
+      "note_source": ""
+    },
+    {
+      "key": "sayhah",
+      "root": "SyH",
+      "arabic": "صَيْحَة",
+      "lemmas": [
+        "SayoHap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "blast",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a loud cry. It is the sound that overtakes a people, and “blast” keeps both the noise and the force.",
+      "note_source": ""
+    },
+    {
+      "key": "siyam",
+      "root": "Swm",
+      "arabic": "صِيَام",
+      "lemmas": [
+        "SiyaAm",
+        "yaSumo",
+        "S~a`^}imiyn",
+        "S~a`^}ima`t",
+        "Sawom"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "fast; hold back (ṣawm)",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is holding back. Mostly it is from food and drink, which English calls fasting; in 19:26 it is from speech, as the verse itself says.",
+      "note_source": ""
+    },
+    {
+      "key": "fatil",
+      "root": "ftl",
+      "arabic": "فَتِيل",
+      "lemmas": [
+        "fatiyl"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the thread in a date stone (fatīl)",
+      "guidance": "",
+      "required": "\\bfatīl\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is twisting. The fatīl is the thin thread in the groove of a date stone, and it stands for the smallest thing there is.",
+      "note_source": ""
+    },
+    {
+      "key": "naqir",
+      "root": "nqr",
+      "arabic": "نَقِير",
+      "lemmas": [
+        "naqiyr"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the speck on a date stone (naqīr)",
+      "guidance": "",
+      "required": "\\bnaqīr\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is pecking, and the small hollow it leaves. The naqīr is the tiny pit on the back of a date stone, and it stands for next to nothing.",
+      "note_source": ""
+    },
+    {
+      "key": "qitmir",
+      "root": "qTmr",
+      "arabic": "قِطْمِير",
+      "lemmas": [
+        "qiTomiyr"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the skin of a date stone (qiṭmīr)",
+      "guidance": "",
+      "required": "\\bqiṭmīr\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The qiṭmīr is the thin skin around a date stone. It is named as the least thing a person could own.",
+      "note_source": ""
+    },
+    {
+      "key": "zulumat",
+      "root": "Zlm",
+      "arabic": "ظُلُمَٰت",
+      "lemmas": [
+        "Zuluma`t"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "darkness; layers of darkness",
+      "guidance": "",
+      "required": "\\bdark\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root has two senses, doing wrong and the absence of light. Here it is set against light (nūr), so it is darkness. The Arabic is plural while light is singular: there are many ways to be in the dark.",
+      "note_source": ""
+    },
+    {
+      "key": "istawa",
+      "root": "swy",
+      "arabic": "ٱسْتَوَىٰ",
+      "lemmas": [
+        "{sotawaY`^"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "establish Himself; be level",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is evenness, and being set upright and steady. Of God over the Throne it is taking His place there, firm in command: the verses that say it go on at once to what He directs. Between two things it is being equal.",
+      "note_source": ""
+    },
+    {
+      "key": "mukhlis",
+      "root": "xlS",
+      "arabic": "مُخْلِص",
+      "lemmas": [
+        "muxoliS",
+        "xaAliS"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "devote to Him alone; keep pure",
+      "guidance": "",
+      "required": "\\b(devot\\w*|pure\\w*)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a thing made pure, with nothing mixed in. The one who does this with the dīn keeps it for God alone.",
+      "note_source": ""
+    },
+    {
+      "key": "mukhlas",
+      "root": "xlS",
+      "arabic": "مُخْلَص",
+      "lemmas": [
+        "muxolaS"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "purified",
+      "guidance": "",
+      "required": "\\bpurified\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a thing made pure, with nothing mixed in. This form is passive: they are the ones God has made pure for Himself.",
+      "note_source": ""
+    },
+    {
+      "key": "fath",
+      "root": "ftH",
+      "arabic": "فَتْح",
+      "lemmas": [
+        "fatoH"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "opening; victory",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is opening what was shut. It is the opening God gives, and it can also be a decision between two sides, which opens a matter that was closed.",
+      "note_source": ""
+    },
+    {
+      "key": "muqtasid",
+      "root": "qSd",
+      "arabic": "مُّقْتَصِد",
+      "lemmas": [
+        "m~uqotaSid",
+        "m~uqotaSidap",
+        "qaSod"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "keep to a middle course",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is making straight for a thing, and keeping to the middle without going to either side.",
+      "note_source": ""
+    },
+    {
+      "key": "andad",
+      "root": "ndd",
+      "arabic": "أَندَاد",
+      "lemmas": [
+        ">andaAd"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "rivals",
+      "guidance": "",
+      "required": "\\brivals?\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The nidd is the one who stands against another as an equal. To set up andād is to give God rivals who are loved or served as He is (2:165).",
+      "note_source": ""
+    },
+    {
+      "key": "riba",
+      "root": "rbw",
+      "arabic": "رِبَوٰا۟",
+      "lemmas": [
+        "r~ibaw`A"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "ribā",
+      "guidance": "",
+      "required": "\\bribā\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is growing and rising. Ribā is the increase taken on what others owe, and 3:130 speaks of it “doubled and doubled again”. The word is kept, because no English word has the same range, and the verses set it against charity (2:276, 30:39).",
+      "note_source": ""
+    },
+    {
+      "key": "istataba",
+      "root": "Etb",
+      "arabic": "ٱسْتَعْتَبَ",
+      "lemmas": [
+        "yasotaEotibu",
+        "muEotabiyn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "make amends",
+      "guidance": "",
+      "required": "\\bamends\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the reproach of one who has been wronged. To seek ʿutbā is to ask for the chance to satisfy the one who reproaches you, and so to make amends.",
+      "note_source": ""
+    },
+    {
+      "key": "birr",
+      "root": "brr",
+      "arabic": "بِرّ",
+      "lemmas": [
+        "bir~"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "true goodness",
+      "guidance": "",
+      "required": "\\bgood\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is being true, in word and in deed. The verses spell out what it is (2:177) and what it is not (2:189), and “true goodness” keeps both the truth and the good.",
+      "note_source": ""
+    },
+    {
+      "key": "qisas",
+      "root": "qSS",
+      "arabic": "قِصَاص",
+      "lemmas": [
+        "qiSaAS"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "fair retribution (qiṣāṣ)",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is following a track step by step. Qiṣāṣ follows the deed exactly: like for like, and no more. “Fair” carries that limit.",
+      "note_source": ""
+    },
+    {
+      "key": "sakinah",
+      "root": "skn",
+      "arabic": "سَكِينَة",
+      "lemmas": [
+        "sakiynap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "calm (sakīnah)",
+      "guidance": "",
+      "required": "\\b(calm|sakīnah)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is stillness after movement. It is the calm God sends down into hearts, and it comes in the verses at times of fear.",
+      "note_source": ""
+    },
+    {
+      "key": "nushuz",
+      "root": "n$z",
+      "arabic": "نُشُوز",
+      "lemmas": [
+        "nu$uwz"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "rise against",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is rising, as ground rises above what is around it (58:11 uses it for getting up). Between husband and wife it is one rising against the other. The Qur’an says it of both, of women in 4:34 and of a husband in 4:128, and the same words are used in both verses.",
+      "note_source": ""
+    },
+    {
+      "key": "zakka",
+      "root": "zkw",
+      "arabic": "زَكَّىٰ",
+      "lemmas": [
+        "zak~aY`",
+        "tazak~aY`",
+        ">azokaY`",
+        "zakiy~ap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "purify; pure",
+      "guidance": "",
+      "required": "\\bpur\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is growing and being clean. To do this to a person is to make them pure, so that they can grow.",
+      "note_source": ""
+    },
+    {
+      "key": "mihrab",
+      "root": "Hrb",
+      "arabic": "مِحْرَاب",
+      "lemmas": [
+        "miHoraAb"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "sanctuary",
+      "guidance": "",
+      "required": "\\bsanctuar\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "It is the place where Zechariah finds Mary, and where he stands in ṣalāh (3:37–39), and where people climb a wall to reach David (38:21): a room set apart. “Sanctuary” says that.",
+      "note_source": ""
+    },
+    {
+      "key": "shariah",
+      "root": "$rE",
+      "arabic": "شَرِيعَة",
+      "lemmas": [
+        "$ariyEap",
+        "$iroEap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "open road",
+      "guidance": "",
+      "required": "\\bopen road\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is a way opened down to water, where people and animals can go and drink. So the word is an open road, and in 45:18 people are told to follow it.",
+      "note_source": ""
+    },
+    {
+      "key": "kalalah",
+      "root": "kll",
+      "arabic": "كَلَٰلَة",
+      "lemmas": [
+        "kala`lap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "no parent or child (kalālah)",
+      "guidance": "",
+      "required": "\\bkalālah\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root has the sense of surrounding. The one who leaves neither parent nor child is surrounded only by the relatives at the side, and 4:176 explains it in this way: “a man dies who has no child”.",
+      "note_source": ""
+    },
+    {
+      "key": "diyah",
+      "root": "wdy",
+      "arabic": "دِيَة",
+      "lemmas": [
+        "diyap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "compensation (diyah)",
+      "guidance": "",
+      "required": "\\bcompensation\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "It is what is handed over to the family of someone who was killed by mistake.",
+      "note_source": ""
+    },
+    {
+      "key": "kursi",
+      "root": "krs",
+      "arabic": "كُرْسِىّ",
+      "lemmas": [
+        "kurosiy~"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "seat (kursī)",
+      "guidance": "",
+      "required": "\\b(seat|throne|kursī)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The kursī is a seat. In 38:34 it is the seat of Solomon the king. In 2:255 it takes in the heavens and the earth, so it speaks of how far God’s rule reaches.",
+      "note_source": ""
+    },
+    {
+      "key": "rabbani",
+      "root": "rbb",
+      "arabic": "رَبَّٰنِيُّون",
+      "lemmas": [
+        "rab~a`niy~in"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "people of the Lord",
+      "guidance": "",
+      "required": "\\bof the Lord\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word is made from rabb, Lord. They are the ones who belong to the Lord, and 3:79 says how: by teaching the Book and studying it.",
+      "note_source": ""
+    },
+    {
+      "key": "qutila",
+      "root": "qtl",
+      "arabic": "قُتِلَ",
+      "lemmas": [
+        "qatala"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "may … be ruined!",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The Arabic is “may he be killed”, a cry against someone and not a report. In these verses no one is being put to death, so “ruined” carries the cry.",
+      "note_source": "",
+      "only": [
+        "51:10",
+        "74:19",
+        "74:20",
+        "80:17",
+        "85:4"
+      ]
+    },
+    {
+      "key": "insan",
+      "root": "Ans",
+      "arabic": "إِنسَٰن",
+      "lemmas": [
+        "<insa`n"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "human beings; people",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The Arabic is singular and stands for the whole kind. English says this with the plural, “human beings” or “people”.",
+      "note_source": ""
+    },
+    {
+      "key": "zihar",
+      "root": "Zhr",
+      "arabic": "ظِهَار",
+      "lemmas": [
+        "Za`haru"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "say this to a wife (ẓihār)",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word comes from ẓahr, the back. A man said that his wife was to him like his mother’s back, and so shut her out. 58:2 answers in plain words: “They are not their mothers.”",
+      "note_source": ""
+    },
+    {
+      "key": "aqba",
+      "root": "Eqb",
+      "arabic": "عَٰقِبَة",
+      "lemmas": [
+        "Ea`qibap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "outcome; how it ended",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what comes at the heel of something. The ʿāqibah is how a thing ends.",
+      "note_source": ""
+    },
+    {
+      "key": "ghani",
+      "root": "gny",
+      "arabic": "غَنِىّ",
+      "lemmas": [
+        "ganiY~"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "has no needs",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is having enough and needing no one. Of God it is that He has no needs at all; of people it is being rich.",
+      "note_source": ""
+    },
+    {
+      "key": "bari",
+      "root": "brA",
+      "arabic": "بَرِىٓء",
+      "lemmas": [
+        "bariY^'",
+        "tabar~a>a",
+        "baraA^'ap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "have nothing to do with; clear of",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is being clear of a thing, as one is clear of an illness or a debt. Said of what others worship, it is having no part in it.",
+      "note_source": ""
+    },
+    {
+      "key": "samad",
+      "root": "Smd",
+      "arabic": "صَمَد",
+      "lemmas": [
+        "S~amad"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "on whom all depend (ṣamad)",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is turning to someone with a need, and also being solid. The ṣamad is the one to whom all turn, while He turns to no one.",
+      "note_source": ""
+    },
+    {
+      "key": "qadr",
+      "root": "qdr",
+      "arabic": "قَدْر",
+      "lemmas": [
+        "qador"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "determination; measure",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is the measure of a thing, and setting it. The Night of Qadr is the night when matters are determined: 44:4 says of such a night, “in it every wise matter is made distinct”.",
+      "note_source": ""
+    },
+    {
+      "key": "kawthar",
+      "root": "kvr",
+      "arabic": "كَوْثَر",
+      "lemmas": [
+        "kawovar"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "abundance (kawthar)",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is being many. This form makes it stronger: abundance upon abundance.",
+      "note_source": ""
+    },
+    {
+      "key": "haqqah",
+      "root": "Hqq",
+      "arabic": "حَآقَّة",
+      "lemmas": [
+        "HaA^q~ap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the Inevitable Truth",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what is firm and true. The ḥāqqah is the thing that is bound to come true, and in which the truth comes out.",
+      "note_source": ""
+    },
+    {
+      "key": "qariah",
+      "root": "qrE",
+      "arabic": "قَارِعَة",
+      "lemmas": [
+        "qaAriEap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "the Striker; a striking disaster",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is striking one thing on another. The Day is named by what it does: it strikes.",
+      "note_source": ""
+    },
+    {
+      "key": "siddiq",
+      "root": "Sdq",
+      "arabic": "صِدِّيق",
+      "lemmas": [
+        "Sid~iyq",
+        "Sid~iyqap"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "man of truth; woman of truth",
+      "guidance": "",
+      "required": "\\btru\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is truth. This form is one who is truthful through and through.",
+      "note_source": ""
+    },
+    {
+      "key": "muhajir",
+      "root": "hjr",
+      "arabic": "هَاجَرَ",
+      "lemmas": [
+        "haAjara",
+        "muhaAjir"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "emigrate",
+      "guidance": "",
+      "required": "\\b(emigra\\w*|left|leave)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is cutting off and leaving behind. To do hijrah is to leave one’s home, and the verses add that it was for God.",
+      "note_source": ""
+    },
+    {
+      "key": "fahishah",
+      "root": "fH$",
+      "arabic": "فَٰحِشَة",
+      "lemmas": [
+        "fa`Hi$ap",
+        "faHo$aA^'"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "shameful act; indecency",
+      "guidance": "",
+      "required": "\\b(shameful\\w*|indecen\\w*)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is what is ugly and goes past all bounds.",
+      "note_source": ""
+    },
+    {
+      "key": "haniq_nafs",
+      "root": "nfs",
+      "arabic": "نَفْس",
+      "lemmas": [
+        "nafos"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "self; soul",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The word is the self, the person as such. “Self” keeps that, and it is the ordinary Arabic for “himself” and “themselves” as well.",
+      "note_source": ""
+    },
+    {
+      "key": "jabbar",
+      "root": "jbr",
+      "arabic": "جَبَّار",
+      "lemmas": [
+        "jab~aAr"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "tyrant; the Compeller",
+      "guidance": "",
+      "required": "\\b(tyran\\w*|force\\w*|compel\\w*)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is greatness, and forcing things into place. Of a person it is a tyrant, one who forces others. Of God (59:23) it is the One who sets things right by His power.",
+      "note_source": ""
+    },
+    {
+      "key": "fawz",
+      "root": "fwz",
+      "arabic": "فَوْز",
+      "lemmas": [
+        "fawoz",
+        "faA^}izuwn",
+        "faAza"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "triumph",
+      "guidance": "",
+      "required": "\\btriumph\\w*",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is getting away safe and winning what one hoped for. 3:185 says it: to be moved away from the Fire and brought into the Garden is to have triumphed.",
+      "note_source": ""
+    },
+    {
+      "key": "hur",
+      "root": "Hwr",
+      "arabic": "حُور",
+      "lemmas": [
+        "Huwr"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "companions with bright eyes",
+      "guidance": "",
+      "required": "\\bbright\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root has the sense of whiteness, and is used of an eye whose white and black stand out sharply. The word names companions by the brightness of their eyes.",
+      "note_source": ""
+    },
+    {
+      "key": "rijs",
+      "root": "rjs",
+      "arabic": "رِجْس",
+      "lemmas": [
+        "rijos"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "filth",
+      "guidance": "",
+      "required": "\\b(filth\\w*|foul\\w*)\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, so that one Arabic word has one English wording.",
+      "note_reason": "The root is mixing, a thing made impure by what gets into it.",
+      "note_source": ""
+    },
+    {
+      "key": "alamin_scope",
+      "root": "Elm",
+      "arabic": "ٱلْعَٰلَمِين",
+      "lemmas": [
+        "Ea`lamiyn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "all realms",
+      "guidance": "",
+      "required": "\\brealms?\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The word takes in every order of beings, as 26:24 explains it: the heavens, the earth and what is between them. Where the verse speaks of the reach of God’s mercy, sign, warning or reminder, nothing in it narrows that reach, so it is “all realms”, as in “Lord of all realms”.",
+      "note_source": "",
+      "only": [
+        "2:251",
+        "3:96",
+        "3:97",
+        "3:108",
+        "6:90",
+        "12:104",
+        "21:71",
+        "21:91",
+        "21:107",
+        "25:1",
+        "29:6",
+        "29:10",
+        "29:15",
+        "37:79",
+        "38:87",
+        "68:52",
+        "81:27"
+      ]
+    },
+    {
+      "key": "alamin_compare",
+      "root": "Elm",
+      "arabic": "ٱلْعَٰلَمِين",
+      "lemmas": [
+        "Ea`lamiyn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "all communities",
+      "guidance": "",
+      "required": "\\bcommunit",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The word takes in every order of beings. Where the verse compares one people with others, those others are peoples like them, so it is “all communities” here.",
+      "note_source": "",
+      "only": [
+        "2:47",
+        "2:122",
+        "3:33",
+        "3:42",
+        "5:20",
+        "5:115",
+        "6:86",
+        "7:80",
+        "7:140",
+        "29:28",
+        "44:32",
+        "45:16"
+      ]
+    },
+    {
+      "key": "mustadaf",
+      "root": "DEf",
+      "arabic": "مُسْتَضْعَف",
+      "lemmas": [
+        "m~usotaDoEafuwn",
+        "{sotaDoEafu"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "kept weak",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The form is treating someone as weak and making them so. 28:4 shows what it means: Pharaoh kept one group weak by killing their sons. So these are people others have kept weak, and not people who are weak by nature.",
+      "note_source": ""
+    },
+    {
+      "key": "masbuq",
+      "root": "sbq",
+      "arabic": "مَسْبُوقِين",
+      "lemmas": [
+        "masobuwqiyn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "no one can get ahead of Us",
+      "guidance": "",
+      "required": "\\bget ahead of Us\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The root is getting ahead of another in a race. The Arabic says God is not one who can be outrun, and the English turns it around: no one can get ahead of Him to prevent what He wills.",
+      "note_source": ""
+    },
+    {
+      "key": "mahrum",
+      "root": "Hrm",
+      "arabic": "مَحْرُوم",
+      "lemmas": [
+        "maHoruwm"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "deprived",
+      "guidance": "",
+      "required": "\\bdeprived\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The root is fencing a thing off. The maḥrūm is a person kept out from what they would have had.",
+      "note_source": ""
+    },
+    {
+      "key": "adalla_amal",
+      "root": "Dll",
+      "arabic": "أَضَلَّ أَعْمَٰلَهُمْ",
+      "lemmas": [
+        ">aDal~a"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "make their deeds go astray",
+      "guidance": "",
+      "required": "\\bastray\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The root is losing the way. The same verb is used of people going astray, and here it is said of deeds: they do not arrive anywhere. It is kept apart from ḥabiṭa in 47:9, “made worthless”.",
+      "note_source": "",
+      "only": [
+        "47:1",
+        "47:4",
+        "47:8"
+      ]
+    },
+    {
+      "key": "lisan_sidq",
+      "root": "lsn",
+      "arabic": "لِسَان صِدْق",
+      "lemmas": [
+        "lisaAn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "a renown on tongues that speak the truth",
+      "guidance": "",
+      "required": "\\btongues\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The Arabic says “a tongue of truth”. The tongue is what people say about someone, and truth is what makes their words worth having. The English keeps the tongue and the truth, and says plainly that this is how they are spoken of.",
+      "note_source": "",
+      "only": [
+        "19:50",
+        "26:84"
+      ]
+    },
+    {
+      "key": "min_dun",
+      "root": "dwn",
+      "arabic": "مِن دُون",
+      "lemmas": [
+        "duwn"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "apart from; short of",
+      "guidance": "",
+      "required": "",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "Dūn is what falls short of a thing, or is other than it. It does not say “before” in time, so the verse is not given an order of events the Arabic does not state.",
+      "note_source": "",
+      "only": [
+        "48:27",
+        "52:47",
+        "55:62"
+      ]
+    },
+    {
+      "key": "zahara_ala",
+      "root": "Zhr",
+      "arabic": "ظَهَرَ عَلَىٰ",
+      "lemmas": [
+        "Zahara"
+      ],
+      "status": "delegated",
+      "strict": false,
+      "rendering": "gain the upper hand over",
+      "guidance": "",
+      "required": "\\bupper hand\\b",
+      "forbidden": "",
+      "why": "Decided 2026-12-22 under the owner's delegation, after the verses were checked against the Arabic.",
+      "note_reason": "The root is the back, and being on top or in open view. With ʿalā, over someone, it is having the upper hand. 9:8 has the same phrase, “if they gain the upper hand over you”.",
+      "note_source": "",
+      "only": [
+        "9:8",
+        "18:20"
+      ]
+    }
+  ],
+  "global_forbidden": {
+    "hard": "\\b(allah|islam\\w*|muslim\\w*|halal|haram|hadith\\w*|sunnah|infidel\\w*|disbeliev\\w*|unbeliev\\w*|believ\\w*|faith\\w*|religion\\w*|prayer\\w*|innate)\\b",
+    "note": "Fails the gate anywhere in the verse."
+  },
+  "standard_compounds": "^(al-kifl|close-packed|low-hanging|fine-sounding|bright-eyed|face-down|far-fetched|back-breaking|rose-red|all-(knowing|wise|aware|seeing|hearing|powerful|encompassing|merciful|forgiving|embracing|able|mighty|praised|knower|watchful|rewarding)|ever-(merciful|forgiving|living|ready|returning|lasting)|self-\\w+|well-\\w+|date-palms?|she-camels?|far-(reaching|off|fetched|gone|distant)|two-thirds|one-third|right-hand|left-hand|pre-dawn|face-to-face|wide-eyed|grey-haired|worn-out|non-arabic|sperm-drop|desert-dwellers|tight-fisted|oft-\\w+|most-\\w+|god-given|first-born|half-way|so-called|so-and-so|two-horned|mid-(day|morning|air)|one-sixth|one-fifth|one-fourth|one-eighth|(twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)-(one|two|three|four|five|six|seven|eight|nine))$"
+}

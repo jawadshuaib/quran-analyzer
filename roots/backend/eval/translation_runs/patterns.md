@@ -1,0 +1,61 @@
+# Recurring patterns seen in review (batch 1)
+
+- **la'allakum tattaqūn**: model varies between "be wary", "be wary of [Him]". Standardise on "so that you may be wary" (2:21, 2:63).
+- **kafara bi-llāh** ("How can you cover over [the truth] toward God", 2:28) reads badly. Use "cover over [the truth of] God".
+- **al-Tawwāb**: renderings vary (oft-turning, ever-turning-back, oft-returning, turning-back). The model's fallback is a lowercase paraphrase. Use "the Oft-Turning", the majority rendering. Candidate for glossary batch 2.
+- **niʿmah** (49 verses): favor / pleasant gift / blessing / "pleasant good-granting". The model leaves "pleasant … made pleasant" doubled. Use "favor", the majority rendering. Candidate for glossary batch 2. Spelling is American throughout (favor, offense).
+- **Proper names are inconsistent** (pre-existing): Gabriel in 2:97 vs Jibreel / Meekaal in 2:98. Candidate for a names pass.
+- **kufr bi-** + a pronoun or God ("covering over Him", 2:217). Use "covering over [the truth of] Him", as in 2:28.
+- **The model drops PRE's parentheses** around added words ("trust (in God)" becomes "trust in God", 2:221). Restore the parentheses.
+- **mashriq / maghrib** comes out variously as "rising-place", "place of sunrise" and "east". Standardise on "the east and the west".
+- **fitnah** varies: trial/persecution, testing-oppression, oppressive testing. Candidate for glossary batch 2.
+- **sakīnah**: the coinage "stilling-calm" became "tranquility" (2:248). Candidate for glossary batch 2.
+- **hady**: the coinage "guidance-offering" became "offering". That is correct; the root sense is a gift, not guidance.
+- **wa-hum kuffār** ("while they were …") comes out as "ever covering over [it]". Use "still covering over [it]" (2:161, 3:91).
+- **shadīd al-ʿiqāb** comes out as "severe in requital", "severe in the consequence" or "severe in retribution". Standardise on "severe in retribution". Candidate for glossary batch 2.
+- **kafara with an implied object** that is the thing just named: the model writes "[the truth]", but "cover it over" reads better (3:72, 2:89).
+- **The model strips PRE's parentheses** from supplied words ("unable (to obtain)"). Restore them (2:264).
+- **OWNER QUESTION: tawakkala collides with ʾāmana.** Both come out as "trust". *tawakkala* is "trust" in all 24 of its verses ("let those who trust place their trust", 3:122). Suggest *tawakkala* = "rely [on]", so that "trust" belongs to ʾāmana alone.
+- **in taṣbirū wa-tattaqū**: the model writes "if you endure and be wary". Use "are wary" (3:120, 3:125).
+- **khālidūn**: the model sometimes adds "forever". Keep PRE's "remain in it". Candidate for glossary batch 2.
+- **al-muʾminūn** sometimes comes out as "the trusting" (3:160, 3:166). Use "those who trust".
+- **Hyphen-only coinages** ("resting-place"). The model may swap the word instead of dropping the hyphen ("places of death", 3:154). Fix by dropping the hyphen. "resting place" and "turning back" are fine.
+- **jāhiliyyah** is "the Age of Ignorance" in 3:154, 5:50, 33:33 and 48:26. I had cut it to "ignorance" in 3:154 and 48:26 as a later name for an era; the notes argue for it, so it is restored in both (2026-12-22). OWNER QUESTION: one wording for all four.
+- **al-ṭāghūt**: the model now writes italic *ṭāghūt* (4:51), but PRE has "the rebellious one" (2:256). Candidate for glossary batch 2: transliterate with a tooltip, or pick one English word.
+- **hady** keeps slipping back to "guided offering(s)". Use "offering(s)" (2:196, 5:2). Candidate for glossary batch 2.
+- **fāsiq**: the model swaps in "defiantly disobedient" (5:108). PRE has "defiantly deviating" (5:25) and "the ones who break out [of His bounds]" (2:26). Candidate for glossary batch 2.
+- **"the trusting" for al-muʾminūn** was caused by our own amana guidance, which allowed it. Removed and forbidden on 2026-12-21 at 8:74; the run was restarted from there. Earlier "the trusting" drafts were all edited in review.
+- **ṣadaqāt**: the coinage "truth-dues" became "charities" (9:58). Candidate for glossary batch 2.
+- **tawbah** comes out as "repentance" (traditional, 9:104). Keep "turning back", as in 2:37. Candidate for glossary batch 2, together with al-Tawwāb.
+- **kafara + rabbahum** ("covered over their Lord", 11:60, 11:68). Use "covered over (the truth of) their Lord". This is the most frequent kafara fix. Proposal for glossary batch 2: add it to the kafara guidance, so that the model writes "[the truth of]" whenever the object is God, a person or the Hereafter.
+- **kafūr after a favor is withdrawn** (11:9): "given to covering over [the favor]", a contextual bracket.
+- **kafara guidance amended** on 2026-12-21 at 11:91: "[the truth of] X" for God, persons and the Hereafter; "cover it over" for an object just named; "still covering over". Run restarted. This is wording only; the meaning is unchanged.
+- **al-Qahhār / al-Qāhir** come out as "All-subduing", "Subduer of all", "the Irresistible" (traditional) and "the Overpowering One". Within batch 1, al-Qahhār is set to "the Subduer of all" (12:39, 13:16). Candidate for glossary batch 2 as a divine name.
+- **The model sometimes drops quotation marks** around a whole-verse quotation (12:29). The gates do not check for this yet. Proposed gate: the count of “ and ” must match PRE.
+- **ʿazīz used as an adjective** (14:20, 35:17) or of a human (11:91). The divine_names entry pushes "Mighty" here, so these need exceptions. The draft "beyond the Mighty God" (14:20) was wrong.
+  - CORRECTION 2026-12-22: my fix "not difficult for God" was wrong too. Both notes argue against "difficult". Both verses now read "And that is not beyond God’s might.", and the exceptions say so.
+- **Applied** on 2026-12-21 at 14:28: divine_names exceptions (12:30, 12:51, 12:78, 12:88, 35:17, 41:41, 44:49, 11:91) and a quotation-mark gate (fail). Run restarted.
+- **kafūr / kufūr of a person rescued** (17:67, 17:69) uses "[the favor]", as 11:9. It is the same ingratitude context as your approved 14:7 rule. Batch-2 proposal: extend that rule to "rescue, then turning away" passages (10:12-type, 17:67, 29:65, 31:32, 39:8).
+- **zakāh lemma meaning personal purity** (18:81, 19:13): the strict entry forced *zakāh* in both. Exceptions added, so these keep "purity", as the live text already had.
+- **wakīl** comes out as "guardian", "trustee" and "trustee-in-charge". Batch-2 candidate.
+- **The coinage gate rejected "mid-morning"**, which is standard English. I added mid-(day|morning|air) to standard_compounds.
+- **Gendered pairs** (al-muʾminūn / al-muʾmināt in 24:12, and 24:30 paired with 24:31): write "the men who trust" / "the women who trust". A plain "those who trust" loses the contrast.
+- **"were not those who trust"** for mā kāna aktharuhum muʾminīn (a refrain in Sura 26) is awkward. Use "most of them did not trust". **26:19** (Pharaoh to Moses, "you were among the kāfirīn", right after "did we not raise you", 26:18) is left as "[the truth]". It could be read as ingratitude for his upbringing. Owner question for batch 2.
+- **kafara bi- in the sense of DISOWNING persons or worship** (14:22, 19:82, 29:25, 30:13; also 35:14, 60:4 in later batches): "[the truth of]" is wrong here. For now, "cover over [your ties to] one another". OWNER QUESTION for batch 2: allow an exception that uses plain "disown" in these few verses (with a tooltip on the kafara root), or keep the bracket form?
+- **baʿth** comes out as "resurrection" (31:28), which is the traditional word. The house renderings are "raising again" (22:5) and "being raised again". Batch-2 candidate. **maḍājiʿ** comes out as "beds" or "places of death". Use "resting places".
+- **shirk as a NOUN meaning "share" or "partnership"** (34:22 "they have no share in them", also 35:40, 46:4) was garbled into "no setting up partners [with God]". Batch-2 fix: add exceptions in the shirk entry for the noun used of the idols owning a share.
+  - CORRECTION: my first check misread the refs file. 35:40 was in batch 1 and was approved with "a share". 46:4 WAS garbled ("do they set up partners [with God] in the heavens?"); it was fixed in review. Exceptions were added for 34:22, 35:40 and 46:4.
+- **tanzīl** comes out as "revelation" or "descent" (36:5, 26:192). Keep "sending down". Batch-2 candidate.
+- **The ghafara gate rejected "forgave"**, its own past tense (38:25). That pushes the model to write "forgive" where the Arabic is past (38:25 draft: "So We forgive that"). The required regex is widened. The running process still uses the old regex until its next restart; the reviewer catches the tense.
+- **Run restarted** at 42:37 (2026-12-21) to load the glossary fixes: the ghafara past tense, compound numbers, so-and-so and mid-morning, and the zakāh, shirk and divine_names exceptions. **tanzīl** "revelation sent down" was seen again at 41:42.
+- **The gendered pair keeps coming out as "those who trust and women who trust"** (24:12, 33:35, 47:19, 48:5). I added this to the amana guidance; it takes effect at the next restart.
+- **The length gate is too strict for very short verses** (50:24: 7 -> 10 words is natural). It now fails only when the ratio is out of range AND the difference is more than 3 words; otherwise it warns. **jāhiliyyah** appeared again as "Age of Ignorance" (48:26) because that wording was already in PRE (the flagger does not catch it). For batch 2: add "Age of Ignorance" to the global forbidden list.
+- **Passive kufira (54:14)** was read as active ("for one who had covered over [the truth]"), which reverses the meaning: Noah was the one rejected. It now reads "for the one whose [message] had been covered over". Watch for passive forms of the kafara root.
+- **al-Muʾmin (59:23)** is now "the Grantor of Trust", because the amana entry applies to the divine name. Defensible, and consistent with the root. Flag it to the owner with the other divine-name choices (al-Salām "the Source of Peace", al-Muhaymin "the Watchful Guardian", al-Qahhār, al-Qāhir).
+
+## 2026-12-22: the translation notes were not used in review
+
+- The drafter saw the note cut at 1,800 characters (397 of the 1,270 drafted verses with a note were cut). The review never showed it.
+- 38 verses were restored; see `note-corrections-batch1.md`.
+- Fixed in the tool: the whole note goes to the drafter (prompt v3), and `queue` prints the note's paragraph for every changed word it discusses.
+- One Arabic phrase, several renderings (batch 2): *shadīd al-ʿiqāb* (14 verses: retribution / consequence / requital), *malakūt* (6:75, 7:185, 23:88, 36:83), *shakūr* of God (35:30, 35:34, 42:23, 64:17).

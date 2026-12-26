@@ -4,6 +4,10 @@ import { fetchQuranVocabulary, fetchWordMeanings } from '../api/quran';
 import type { QuranVocabularyTerm } from '../api/quran';
 import { wrapArabicRuns } from '../utils/arabic-runs';
 import { viewportSize } from '../utils/viewport';
+import { verseUrl } from '../utils/urls';
+import { segmentRootSense } from '../utils/root-sense-links';
+import { KEPT_TERMS, TRANSLATION_TERMS } from '../content/translation-terms';
+import type { TranslationTerm } from '../content/translation-terms';
 
 /**
  * Parses translation text containing markdown italic markers (*term*)
@@ -159,29 +163,16 @@ export interface WordContext {
   has_detail?: boolean;
 }
 
-function TermChip({
-  transliteration,
-  term,
-  wordContext,
-  lazy,
-}: {
-  transliteration: string;
-  term: QuranVocabularyTerm;
-  wordContext?: WordContext | null;
-  /** Where the chip's word sits when no wordContext is passed: its verse and
-   *  which occurrence of the root it is. Its meaning is fetched on first hover. */
-  lazy?: { surah: number; ayah: number; index: number };
-}) {
+const TIP_WIDTH = 320;
+const TIP_GAP = 8;
+
+/** Open/close and viewport-clamped placement shared by the chips. */
+function useChipTooltip() {
   const [open, setOpen] = useState(false);
-  const [pos, setPos] = useState<{ left: number; top: number; above: boolean } | null>(null);
-  // undefined until the lazily fetched meaning arrives; null when there is none
-  const [lazyContext, setLazyContext] = useState<WordContext | null | undefined>(undefined);
-  const chipRef = useRef<HTMLSpanElement | null>(null);
+  const [pos, setPos] = useState<{ left: number; top: number } | null>(null);
+  const chipRef = useRef<HTMLElement | null>(null);
   const tipRef = useRef<HTMLDivElement | null>(null);
   const closeTimer = useRef<number | null>(null);
-  const requested = useRef(false);
-  const TIP_WIDTH = 320;
-  const GAP = 8;
 
   useEffect(() => {
     if (!open) return;
@@ -191,12 +182,11 @@ function TermChip({
       const rect = chip.getBoundingClientRect();
       const tipH = tipRef.current?.getBoundingClientRect().height ?? 200;
       const { width: vw, height: vh } = viewportSize();
-      const above = rect.top >= tipH + GAP || rect.top >= vh - rect.bottom;
+      const above = rect.top >= tipH + TIP_GAP || rect.top >= vh - rect.bottom;
       const center = rect.left + rect.width / 2;
-      let left = center - TIP_WIDTH / 2;
-      left = Math.max(GAP, Math.min(left, vw - TIP_WIDTH - GAP));
-      const top = above ? rect.top - tipH - GAP : rect.bottom + GAP;
-      setPos({ left, top, above });
+      const left = Math.max(TIP_GAP, Math.min(center - TIP_WIDTH / 2, vw - TIP_WIDTH - TIP_GAP));
+      const top = above ? rect.top - tipH - TIP_GAP : rect.bottom + TIP_GAP;
+      setPos({ left, top });
     }
     place();
     window.addEventListener('scroll', place, true);
@@ -213,15 +203,118 @@ function TermChip({
       closeTimer.current = null;
     }
     setOpen(true);
+  }
+  function hide() {
+    closeTimer.current = window.setTimeout(() => setOpen(false), 120);
+  }
+
+  return { open, pos, chipRef, tipRef, show, hide };
+}
+
+/** Rendered hidden until placed, so placement measures the tooltip's real height. */
+function tipStyle(pos: { left: number; top: number } | null): React.CSSProperties {
+  return { left: pos?.left ?? 0, top: pos?.top ?? 0, width: TIP_WIDTH, visibility: pos ? 'visible' : 'hidden' };
+}
+
+const TIP_CLASS =
+  'fixed z-[1000] rounded-xl border border-stone-200 bg-white shadow-xl p-4 text-left not-italic font-normal pointer-events-auto';
+const CHIP_CLASS =
+  'cursor-help underline decoration-amber-500 decoration-wavy underline-offset-[3px] decoration-1 outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded-sm';
+
+/** A word whose tooltip explains where its Arabic word comes from
+ *  (content/translation-terms.ts). */
+function TermNoteChip({ word, entry, italic }: { word: string; entry: TranslationTerm; italic?: boolean }) {
+  const { open, pos, chipRef, tipRef, show, hide } = useChipTooltip();
+
+  const tooltip = open ? (
+    <div
+      ref={tipRef}
+      role="tooltip"
+      onMouseEnter={show}
+      onMouseLeave={hide}
+      onClick={(e) => e.stopPropagation()}
+      style={tipStyle(pos)}
+      className={TIP_CLASS}
+    >
+      <div className="mb-2 flex items-baseline justify-between gap-3">
+        <span className="text-xs text-stone-600">{entry.transliteration}</span>
+        <span className="font-arabic text-lg leading-none text-stone-800" lang="ar" dir="rtl">{entry.arabic}</span>
+      </div>
+      <div className="text-xs text-stone-700 leading-relaxed">
+        {segmentRootSense(entry.note).map((s, i) =>
+          s.kind === 'verse' ? (
+            <a
+              key={i}
+              href={verseUrl(s.surah, s.ayah)}
+              className="text-amber-700 underline decoration-amber-300 underline-offset-2 hover:text-amber-800"
+            >
+              {s.text}
+            </a>
+          ) : (
+            <span key={i}>{s.text}</span>
+          ),
+        )}
+      </div>
+      {entry.rootBuckwalter && (
+        <div className="mt-3 pt-3 border-t border-stone-100 text-[11px] font-medium">
+          <a href={`/root/${encodeURIComponent(entry.rootBuckwalter)}`} className="text-amber-700 hover:text-amber-800">
+            About this root
+          </a>
+        </div>
+      )}
+    </div>
+  ) : null;
+
+  return (
+    <>
+      <span
+        ref={chipRef}
+        onMouseEnter={show}
+        onMouseLeave={hide}
+        onFocus={show}
+        onBlur={hide}
+        onClick={(e) => {
+          // As for TermChip: a tap opens the tooltip and nothing behind it.
+          e.preventDefault();
+          e.stopPropagation();
+          show();
+        }}
+        tabIndex={0}
+        className={italic ? `${CHIP_CLASS} italic font-medium` : CHIP_CLASS}
+      >
+        {word}
+      </span>
+      {tooltip && createPortal(tooltip, document.body)}
+    </>
+  );
+}
+
+function TermChip({
+  transliteration,
+  term,
+  wordContext,
+  lazy,
+}: {
+  transliteration: string;
+  term: QuranVocabularyTerm;
+  wordContext?: WordContext | null;
+  /** Where the chip's word sits when no wordContext is passed: its verse and
+   *  which occurrence of the root it is. Its meaning is fetched on first hover. */
+  lazy?: { surah: number; ayah: number; index: number };
+}) {
+  const { open, pos, chipRef, tipRef, show: openTip, hide } = useChipTooltip();
+  // undefined until the lazily fetched meaning arrives; null when there is none
+  const [lazyContext, setLazyContext] = useState<WordContext | null | undefined>(undefined);
+  const requested = useRef(false);
+
+  function show() {
+    openTip();
     if (!wordContext && lazy && !requested.current) {
       requested.current = true;
       loadVerseContext(lazy.surah, lazy.ayah).then((map) =>
         setLazyContext(map.get(term.root_buckwalter)?.[lazy.index] ?? null),
       );
     }
-  }
-  function hide() {
-    closeTimer.current = window.setTimeout(() => setOpen(false), 120);
   }
 
   const context = wordContext ?? lazyContext ?? null;
@@ -234,14 +327,14 @@ function TermChip({
   // The tooltip is portaled, but React still bubbles its events up the tree:
   // stop them here so a click on its links never also reaches a card or link
   // the chip sits inside (a search result, a verse preview).
-  const tooltip = open && pos ? (
+  const tooltip = open ? (
     <div
       ref={tipRef}
       onMouseEnter={show}
       onMouseLeave={hide}
       onClick={(e) => e.stopPropagation()}
-      style={{ left: pos.left, top: pos.top, width: TIP_WIDTH }}
-      className="fixed z-[1000] rounded-xl border border-stone-200 bg-white shadow-xl p-4 text-left not-italic font-normal pointer-events-auto"
+      style={tipStyle(pos)}
+      className={TIP_CLASS}
     >
       {/* Primary content: verse-specific context-derived meaning when
           available; otherwise the generic root translation_note. */}
@@ -320,7 +413,7 @@ function TermChip({
           show();
         }}
         tabIndex={0}
-        className="cursor-help underline decoration-amber-500 decoration-wavy underline-offset-[3px] decoration-1 outline-none focus-visible:ring-2 focus-visible:ring-amber-400 rounded-sm font-medium"
+        className={`${CHIP_CLASS} font-medium`}
       >
         {transliteration}
       </em>
@@ -344,6 +437,29 @@ interface ChipMatch {
   term: QuranVocabularyTerm;
   /** "italic" for *xxx* markers; "word" for word-family matches. */
   kind: 'italic' | 'word';
+}
+
+interface NoteMatch {
+  start: number;
+  end: number;
+  matchedText: string;
+  entry: TranslationTerm;
+  kind: 'note';
+  /** The word stands in *italics* in the text: Arabic kept in the translation. */
+  italic?: boolean;
+}
+
+const keptByWord = new Map(KEPT_TERMS.flatMap((e) => e.words.map((w) => [normalize(w), e] as const)));
+
+/** Whole-word matches of the words listed in content/translation-terms.ts. */
+function findNoteMatches(text: string): NoteMatch[] {
+  const out: NoteMatch[] = [];
+  for (const entry of TRANSLATION_TERMS) {
+    for (const m of text.matchAll(new RegExp(`\\b(?:${entry.words.join('|')})\\b`, 'gi'))) {
+      out.push({ start: m.index, end: m.index + m[0].length, matchedText: m[0], entry, kind: 'note' });
+    }
+  }
+  return out;
 }
 
 function findWordFamilyMatches(
@@ -401,15 +517,18 @@ function findWordFamilyMatches(
 function findItalicMatches(
   text: string,
   lookup: Map<string, TransliterationEntry>,
-): ChipMatch[] {
-  const out: ChipMatch[] = [];
+): Array<ChipMatch | NoteMatch> {
+  const out: Array<ChipMatch | NoteMatch> = [];
   const regex = /\*([^\s*][^*]*?[^\s*]|[^\s*])\*/g;
   let m: RegExpExecArray | null;
   while ((m = regex.exec(text)) !== null) {
     const inner = m[1];
     const norm = normalize(inner);
     const entry = lookup.get(norm);
-    if (entry) {
+    const kept = entry ? undefined : keptByWord.get(norm);
+    if (kept) {
+      out.push({ start: m.index, end: m.index + m[0].length, matchedText: inner, entry: kept, kind: 'note', italic: true });
+    } else if (entry) {
       out.push({
         start: m.index,
         end: m.index + m[0].length,
@@ -500,10 +619,11 @@ export function TranslationWithChips({
 
     // 3. Combine matches, sorted by start index, dropping word matches
     //    that fall inside an italic match (italic wins).
-    const all: ChipMatch[] = [...italicMatches, ...wordMatches]
+    const noteMatches = roots ? findNoteMatches(text) : [];
+    const all: Array<ChipMatch | NoteMatch> = [...italicMatches, ...wordMatches, ...noteMatches]
       .sort((a, b) => a.start - b.start);
 
-    const filtered: ChipMatch[] = [];
+    const filtered: Array<ChipMatch | NoteMatch> = [];
     let cursor = 0;
     for (const m of all) {
       if (m.start < cursor) continue; // overlap, skip
@@ -523,7 +643,9 @@ export function TranslationWithChips({
       if (m.start > last) {
         out.push(<span key={key++}>{render(text.slice(last, m.start))}</span>);
       }
-      if (m.kind === 'italic' && !m.term) {
+      if (m.kind === 'note') {
+        out.push(<TermNoteChip key={key++} word={m.matchedText} entry={m.entry} italic={m.italic} />);
+      } else if (m.kind === 'italic' && !m.term) {
         out.push(<em key={key++}>{wrapArabicRuns(m.matchedText)}</em>);
       } else {
         const root = m.term.root_buckwalter;

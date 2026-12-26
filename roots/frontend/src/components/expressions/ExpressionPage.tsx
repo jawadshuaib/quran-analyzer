@@ -3,12 +3,18 @@ import type { ExpressionDetail } from '../../types';
 import { fetchExpression } from '../../api/quran';
 import { useSEO } from '../../hooks/useSEO';
 import FormattedText from '../FormattedText';
+import { TranslationWithChips } from '../TermChip';
 
 const TASHKEEL = /[ؐ-ًؚ-ٰٟۖ-ۭـ]/g;
 const bare = (s: string) => s.replace(TASHKEEL, '').replace(/[ٱأإآ]/g, 'ا').replace(/[^ء-ي]/g, '');
 
 // Particles that would light up all over a verse if marked wherever they occur.
 const PARTICLES = new Set(['على', 'علي', 'من', 'في', 'فى', 'ما', 'لا', 'ان', 'او', 'ثم', 'الى', 'الي', 'عن', 'لم', 'لن', 'قد', 'هو', 'هم', 'الا', 'ولا', 'وما', 'به', 'له', 'لهم']);
+
+const verseOf = (ref: string) => {
+  const [surah, ayah] = ref.split(':').map(Number);
+  return { surah, ayah };
+};
 
 /** A verse's words, with those of the expression marked (vowel marks ignored). */
 function MarkedVerse({ text, expression }: { text: string; expression: string }) {
@@ -109,7 +115,9 @@ export default function ExpressionPage({ slug }: { slug: string }) {
                 {v.surah_name} {v.ref}
               </a>
               <MarkedVerse text={v.arabic} expression={data.expression_ar} />
-              <p className="mt-1 text-sm italic leading-relaxed text-stone-500">{v.translation}</p>
+              <p className="mt-1 text-sm italic leading-relaxed text-stone-500">
+                <TranslationWithChips text={v.translation} verse={verseOf(v.ref)} />
+              </p>
               {roles.get(v.ref) && (
                 <p className="mt-2 border-t border-stone-100 pt-2 text-sm leading-relaxed text-stone-700">
                   {roles.get(v.ref)}
