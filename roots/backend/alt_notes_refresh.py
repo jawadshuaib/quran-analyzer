@@ -122,6 +122,7 @@ def refreshed(note, alt, old, new, answers):
     out = " ".join(kept).strip()
     out = re.sub(r"[;,]$", ".", out)
     out = re.sub(r',([”"])(?=\.(?:\s|$))', r"\1", out)
+    out = re.sub(r',([”"])(?=\s+(?:It|For|Pickthall|Yusuf Ali)\b)', r".\1", out)
     if not re.match(r"(Pickthall|Yusuf Ali)", out):
         who = re.match(r"(Pickthall|Yusuf Ali)", note)
         if not who:

@@ -1,0 +1,13 @@
+# Word-by-word glosses: bring them in line with the verse (owner, 2026-12-26)
+
+Owner: 57:7 showed "believe" under a verse that says "Trust". "Process the verses in a scheduled loop and fix these discrepancies. In some cases it might be okay for the word to be off a little … so be careful." The word definition pages (/word/57:7/1) may need the same.
+
+Tools (roots/backend, QURAN_DB = the main checkout's DB): `word_gloss_align.py` finds the verse's own word for each Arabic word; `word_gloss_rules.py list|words|auto|stage`; rules in `word_gloss_rules.txt`; `word_gloss_revise.py apply --go` writes the LOCAL site (restores the old glosses first, so it can be rerun; backups `word_gloss_before`, `word_glosses_before`). Muse is no use for the glosses (thinks aloud, copies the example). NOT on the live site: ask the owner first.
+
+## Steps
+1. DONE 2026-12-26 12:00: rules for the ~420 most frequent forms; about 7,600 glosses changed (2,700 of them only Allah -> God), 2,400 kept on purpose. About 450 changes read in samples; early samples had ~8% broken grammar, fixed since; not every change has been read.
+2. READ every distinct change once (about 2,300, grouped by lemma; skip Allah). Fix through the rules file. Look for: broken grammar, lost "and/so/the/his", wrong number or tense, singular nouns given "those who".
+3. TAIL: `list 0 300`, about 4,400 open words in 2,500 lemmas. A synonym or a more literal form is FINE (`keep all`); change only another idea, an odd coinage, a neighbour's meaning, a traditional word we dropped.
+4. NEIGHBOUR ERRORS: glosses that belong to the next word (57:7:8 fihi "of what", 10:23:16 mata' "your own selves", 17:111:9 yakun "taken"). They come from preferred_source align_fix*. For words without a root compare with `word_glosses` and with the usual gloss of the same form (about 2,500 rare ones); for rooted words about 1,000 (see susp.py logic: gloss shares nothing with word_glosses nor with the usual glosses of the lemma).
+5. DEFINITIONS (`ai_word_meanings.meaning_detailed` and the note fields): they argue for the old word ("the intended meaning is 'believe'"), say Allah, and are long. When the alt-notes run is over, let Muse rewrite 10-12 in the plain style from the verse, the new gloss and the root sense; check by hand; SHOW THE OWNER before/after before running it over the rest.
+6. Report, and ask before syncing to the live site.

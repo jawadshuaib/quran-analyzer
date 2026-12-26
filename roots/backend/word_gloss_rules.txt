@@ -1,0 +1,427 @@
+// reviewed 2026-12-26
+'aAmana | attain* faith > trust* ; have* faith > trust* ; put* faith > trust* ; believe* > trust*
+mu&omin | the believers > those who trust ; true believers > those who truly trust ; the believer > the one who trusts ; a believer > one who trusts ; believers > those who trust ; believer > one who trusts ; secure in faith > those who trust / trusting ; believing > trusting ; those who have faith > those who trust ; those who believe > those who trust
+m~u&omina`t | the believing women > the women who trust ; believing women > women who trust ; the believers > the women who trust ; believers > women who trust
+<iyma`n | faith > trust ; belief > trust ; believing > trusting ; believe* > trust*
+qawom | standing (?:group|ones|one|community|people|folk) > people ; community > people ; nation > people ; folk > people ; standers > people ; those standing > people
+$aYo' | keep thing|anything|at all|bit|nothing|something|in any way|way
+kul~ | keep every|each|all|everyone
+kafara | {deny,reject,conceal,disbelieve,hide}* (?:the )?truth > cover* over the truth ; {deny,reject,conceal,disbelieve,hide}* > cover* over the truth ; covered up|covered over|covered > covered over the truth ; cover up|cover over|cover > cover over the truth ; covers up|covers over|covers > covers over the truth ; covering up|covering over|covering|denying > covering over the truth ; keep ungrateful|remove|absolve
+ka`firuwn | (?:the )?concealers \(of the truth\) > those who cover over the truth ; those who (?:deny|reject|conceal|disbelieve) > those who cover over the truth ; (?:the )?(?:deniers|concealers|rejecters|rejectors|disbelievers|coverers|ingrates) > those who cover over the truth
+kaAna | keep all
+{t~aqaY` | (?:god-|ever-|ever‑)?(?:mindful|conscious|careful|guarded|on guard|vigilant|cautious) > wary ; {protect,guard,shield}* (?:yourselves|themselves|himself|yourself|against) > are wary / be wary ; {protect,guard,shield}* (?:yourselves|themselves|himself|yourself) from > are wary of ; {protect,guard,shield,fear}* > are wary of
+mut~aqiyn | (?:the )?(?:ones|those) who are (?:mindful|conscious|careful|guarded)(?: \(of protection\)| \[of god\]| of god)? > those who are wary ; (?:the )?(?:god-conscious|mindful|conscious|guarded|careful|god-fearing|pious|righteous)(?: ones)?(?: \(of protection\)| \[of god\]| of god)? > those who are wary ; those who guard themselves > those who are wary ; those who protect themselves > those who are wary
+jaEala | keep all
+nafos | living self > soul / self ; living selves > souls / selves ; their own selves > themselves / their own souls / their souls / their own ; your own selves > yourselves / your own souls / your souls / your own ; our own selves > ourselves / our own ; their selves > themselves / their souls / their own ; your selves > yourselves / your souls / your own ; the selves > the souls / the people ; selves > souls ; self > soul ; keep themselves|yourselves|himself|ourselves|itself|myself|yourself|herself
+kita`b | the scriptures? > the book ; scriptures? > book / books ; a written text > a book ; written text > book ; writings > book / books ; a writing > a book ; the writing > the book ; writing > book ; a writ > a book ; writ > book ; written record > book ; written decree > book ; keep decree|prescribed|written|record|letter|term
+m~ubiyn | self-evident > clear / clearly ; evident|manifest|obvious|clarifying|visible|plain|open|making clear|unmistakable > clear / clearly
+baEoD | keep some|other|others|any|one|each other|one another|part
+ka*~aba | {deny,belie,reject}* (?P<o>me|him|you|them|us) > call* \g<o> a liar / deny* \g<o> ; cry lies|cried lies > called a lie ; treat* as (?:a lie|lies|false) > call* a lie / deny* ; declare* (?:to be |as |it )?(?:lies|a lie|false) > call* a lie / deny* ; {belie,reject,deny}* > deny* / call* a lie
+A^taY | grant* > give* ; bestow* > give* ; was brought > was given ; were brought > were given ; brought > gave / given ; keep bring|brought
+*ikor | (?:a )?(?:remembering|mention) > a reminder / remembrance ; remembrance > reminder / remembrance ; keep remembering|remembrance|mention
+diyn | (?:the )?(?:judgment|judgement)(?:-| )(?:way|order|system|path) > dīn ; the religion > the dīn ; religion > dīn ; way of life > dīn ; system of judgment > dīn ; way of judgment > dīn ; the judgment > the dīn / the judgment ; judgment > dīn / judgment ; way > dīn
+d~unoyaA | (?:of |in )?(?:the )?(?:this world|lower world|present world) > nearer ; the (?:lowly|lower|lowest|low|present|worldly|immediate) > the nearer / the nearest ; lowly|lower|lowest|low|present|worldly|immediate|near > nearer / nearest
+Eamila | keep do|does|did|done|doing|work|worked|works|act
+>araAda | intend* > want* ; desire* > want* ; wish* > want* ; will* > want*
+>a$oraka | join* in partnership > set* up partners ; join* \[?(?:others|anything|partners)\]? > set* up partners ; associate* partners > set* up partners ; associate* > set* up partners ; joined partners > set up partners ; join* with him > set* up partners with Him ; make* him share in > set* up partners with Him ; join* > set* up partners
+>awoHaY`^ | communicated by inspiration|communicated by revelation > revealed ; communicate* by inspiration > reveal* ; transmit* inspiration > reveal* ; inspire* > reveal* ; communicate* > reveal* ; transmit* > reveal*
+Ea*aAb | (?:correction|torment|chastisement|suffering|penalty|affliction|corrective punishment) > punishment
+A^xir | (?:the )?hereafter > the later life / the last ; the last ones > the later people / the later ; keep last
+qawol | keep speech|statement|saying|word|words|say|speaking|utterance
+>aw~al | the former ones|the earliest|the first ones > those of old / the earlier people / the first ; the former > the earlier / the first ; former ones > earlier people / of old ; keep first|earlier|earliest|former
+>aqaAma | {establish,stand}* (?:up)? ?(?:upright)? > uphold* / set* ; {establish,stand}* > uphold* / set* ; keep stand|stood|establish|established
+nab~a>a | inform* > tell*
+Hasiba | reckon* > think* ; suppose* > think* ; assume* > think* ; consider* > think* ; deem* > think*
+n~aZara | keep look|looked|looking|looks|observe|watch|wait
+>uwliY | keep possessors|those endowed|those in charge|owners|people of|those with|endowed
+waliY~ | (?:close )?(?:guardian|protector|protecting|protective)-ally > ally ; (?:guardian|protecting)-allies > allies ; (?:close )?protectors > allies ; (?:close )?guardians > allies ; (?:close )?(?:protector|guardian|patron) > ally ; patrons > allies ; close friends > allies ; close friend > ally ; friends > allies ; friend > ally
+bayon | keep between|among|before|in front
+Ea`lamiyn | the worlds > all realms / the realms ; worlds > realms
+Dala`l | loss of the way|state of misguidance|loss/straying|straying|misguidance|error|loss > going astray
+zaAda | keep increase|increased|increases|increasing|add|added|more
+zawoj | partners|mates|pairs > spouses / wives / kinds ; partner|mate|pair > spouse / wife / kind ; spouses > wives / spouses ; spouse > wife ; keep pair|pairs|spouse|spouses|partners
+Haq~ | reality > truth / true ; keep true|truth|right|due|rightfully|truly|just
+jaA^'a | keep come|came|comes|coming|brought|bring|brings
+gafara | cover* over > forgive* ; cover* \(?(?:faults|sins)?\)? > forgive* ; cover* > forgive* ; pardon* > forgive*
+>aSaAba | reach* > strike* / come* to / befall* ; touch* > strike* ; afflict* > strike* ; keep strike|struck|strikes|befall|befell|befallen|befalls|reach|reached|reaches|smite|smites
+*anb | (?:tail-ends|tails|sins|misdeeds|faults)(?: \(of deeds\))? > offenses ; (?:tail|sin|fault|misdeed) > offense
+gafuwr | r All-Forgiving / forgiving
+{sotagofara | v ask forgiveness / ask
+m~usotaqiym | a straight
+$ayoTa`n | malicious instigators|rebellious ones|devils|shayāṭīn|satans > satans ; r Satan / satans
+mu$orik | r those who set up partners / those who set up
+naba> | n news,news / story
+suw^' | keep evil|bad|harm ; a evil / worst / harm
+>ahol | keep people ; a family / people
+>amor | n matter / command
+ZaAlim | darkener > wrongdoer / one who does wrong ; r wrongdoers / those who do wrong
+bayot | n home / house
+malakato | hold* any power > have power ; keep possess|possesses|possessed|control|controls|own|owns
+$akara | v be grateful / thank
+'aAlaA^' | n bounty / favor
+*akara | keep mention|remember|remembered|remembers|mentioned
+Eind | keep all
+qaDaY`^ | keep all
+>agonato | v be of use / help / avail
+faAsiq | r those who break away / one who breaks away
+fariyq | keep group ; a group / some
+gayob | r the unseen
+gayor | keep all
+kufor | (?:denial|disbelief|rejection|ingratitude|concealment|concealing|unbelief) > covering over ; covering$ > covering over
+r~aDiYa | has approved > is pleased ; approved of > was pleased with ; be satisfied > be pleased ; been content > been pleased ; satisfied|content > pleased ; approve* of > be* pleased with ; approve* > be* pleased with
+ya$oEuru | is aware > realizes ; are aware > realize ; aware > realize ; v realize
+Ea`qibap | keep outcome|end
+Zan~a | {suppose,assume,reckon,conjecture,imagine}* > think* ; are convinced > are certain ; were convinced > were certain ; was convinced > was certain ; have supposed > have thought ; regard you > think you
+kafaY` | keep suffice|suffices|sufficient
+kayof | keep how
+{sotaTaAEa | keep able|unable
+*ur~iy~ap | r descendants
+Sa`liH | keep good ; righteousness > what is sound ; the ones who have set things right > those who are sound ; righteous > sound
+daAr | n home
+jazaY` | v recompense
+n~aAs | is human beings > is people ; r people
+quro'aAn | n Qur’an,Qur’an
+{sotajaAba | v answer
+>aloqaY`^ | (?P<o>is|are|be|was|were|been) cast > \g<o> thrown ; (?P<o>will|did|lest you|to|shall) cast > \g<o> throw ; cast (?P<o>him|it|them|her) > throw \g<o> / threw \g<o> ; cast > threw / throw / thrown
+>amara | v command
+Hadiyv | keep discourse|account|talk|speech|story|report|word|words|statement
+katama | v hide
+*ikoraY` | a reminder
+>ajor | a reward
+>ataY | keep all
+sabiyl | pathways > paths ; n way / path
+sax~ara | v make to serve / subject
+$adiyd | a severe / intense / mighty
+<i*on | by (?:his|god's|the) leave > by His permission ; a permission
+>afolaHa | v succeed
+Eaziyz | Almighty > Mighty ; r Mighty / mighty
+junaAH | a blame
+kaAfir | their|your > those who cover over the truth ; one who (?:denies|rejects|conceals) > one who covers over the truth ; a (?:denier|concealer|rejecter|disbeliever|coverer) > one who covers over the truth ; r those who cover over the truth
+m~usam~FY | keep specified|named|appointed|fixed
+rajaEa | keep return|turn|turned|returned|returns
+xaraja | keep go|went|goes|gone|emerge|emerges|come|came
+yad | keep hand|hands
+>asolama | v submit
+ba`Til | n falsehood
+bu$~ira | v give good news
+fawoz | a triumph
+labiva | v stay
+maSiyr | n destination
+qaS~a | v tell
+sa`Hir | n sorcerer
+>aholaka | v destroy
+Ea*~aba | v punish
+ganiY~ | r free of need
+tawak~alo | placed my trust > relied ; v rely
+{$otaraY` | v trade / buy
+*uk~ira | v remind
+>aboSara | v see
+>aroD | keep land|earth|ground
+Daraba | keep strike|struck|set
+Haq~a | keep binding|due
+daxala | v enter / go in ; keep enter|entered|enters
+maval | similar to|similar > like ; n likeness
+m~urosal | messenger > envoy ; r the envoys
+naSara | v help
+quw~ap | keep power|strength|force|might
+sab~aHa | {declare,exalt,proclaim,celebrate}* (?:his |the |your )?(?:glory|transcendence|praise|perfection)(?: of)? > glorify* ; v glorify
+suboHa`n | .*\byou\b.* > glory be to You ; .*\bhe\b.* > glory be to Him ; .*(?:far above|exalted|transcendent|glory|perfect).* > glory be to
+taqowaY | r wariness
+waqaY` | v protect
+>aZolam | keep unjust ; r more unjust
+>uxofiYa | v hide
+Dal~a | (?:strayed|vanished|sunk|lost) (?:away|from sight) > gone astray ; lose the way|loses the way > goes astray ; strayed|sunk|vanished|lost > gone astray ; v go astray
+EaSaA | v disobey
+EiqaAb | r the requital
+Sad~a | keep bar|block|bars|blocks|blocked|barred|turn
+fitonap | testing-oppression|testing-persecution|test-result|test|tests|testing|temptation > trial ; keep persecution
+musolim | (?:at peace )?in (?:willing )?submission|in willing surrender > submitting ; surrendered > submitted ; r those who submit
+musorif | r those who go to excess
+m~agofirap | a forgiveness
+m~uka*~ibiyn | for the (?:falsifiers|deniers|liars) > to those who deny ; r those who deny
+waEod | a promise
+wahaba | v give
+xa$iYa | apprehensive > afraid / in awe ; keep fear|feared|fears|awe ; v fear / be in awe of
+xaloq | (?:bringing-into-being|bringing-into-formation|formation|making) > creation / creating / created ; keep creation
+<ins | r humans
+>aSoHa`b | keep companions|people|inhabitants
+Hizob | n party
+bagaY` | keep seek|sought|seeks|transgressed|overstep|oppressed|seeking|desire
+faDol | n bounty
+kayod | n plot
+mawolaY` | (?:guardian|protecting|patron)-?ally > protector ; r Protector / protector
+muHosin | r those who do good
+niEomap | n favor
+samaA^' | heavens?|skies > sky / heavens / skies
+yafoqahu | v understand
+yarojuwA@ | keep all
+{hotadaY` | keep guided|guidance
+>abadFA | keep ever|at all|endlessly|forever ; a ever
+>anoEama | v favor / bless
+>udoxila | v admit
+EafaA | v pardon
+bad~ala | v change
+kariha | v hate
+mufoliHuwn | r those who succeed
+nahaY` | v forbid / hold back
+nasiYa | v forget
+sawaA^' | keep equal|equally|even|alike|same
+vawaAb | n reward
+waDaEa | keep all
+xaAfa | keep fear|afraid|feared|fears|fearing
+>asar~a | keep secret ; v hide / keep secret
+>ax~ara | keep delay|defer|postpone|postpones|respite|delayed|deferring|delays|defers
+A^xar | keep other|another|others|later
+Eabada | v serve
+Halalo | permitted > lawful ; keep due|alight|unlawful|restriction
+Haniyf | r a ḥanīf
+HisaAb | keep reckoning|account|calculation
+Hiyn | keep time|while
+SayoHap | n blast
+Zulom | keep wrongdoing|injustice ; a wrongdoing / injustice
+basaTa | keep spread|spreads|extends|extend|stretch ; v spread out
+haAjara | v emigrate
+jamiyE | keep altogether|together|entirely|all
+kaAda | keep almost|nearly|scarcely|close|hardly|about
+kafuwr | keep ungrateful ; r covering over the truth / ungrateful
+kaviyr | keep abundantly|abundant|much|many
+ra'aA | v see
+riDowa`n | a pleasure
+taEa`laY` | exalted is He > far above is He ; exalted|high > far above
+xa`lid | keep abiding|abide|enduring ; a remaining
+yaSolaY | be exposed to it > burn in it ; be exposed to > burn in ; roast in it > burn in it ; roast > burn ; be scorched > burn ; enter > burn in ; keep burn
+$ariyk | n partner
+<iHosa`n | keep good ; excellence > doing good / good
+>aHaATa | v surround / encompass
+>aHad | keep any|one|anyone|none
+>aSobaHa | keep became|become|becomes
+>agonaY` | keep benefit|avail|enrich|enriched|sufficed ; dwelt|settled|been affluent > lived
+EaAda | keep return|returns|returned|again|back
+HabiTa | (?P<o>has|have) been (?:nullified|rendered vain|rendered void|voided|made void) > \g<o> come to nothing ; were nullified|was nullified|nullified|rendered void|voided > came to nothing / come to nothing ; will be nullified > will come to nothing ; be nullified > come to nothing
+Sal~aY` | yuṣallī > praying the ṣalāh ; ṣalli > pray the ṣalāh ; ṣallā > prayed the ṣalāh ; yuṣallū > pray the ṣalāh ; tuṣalli > pray the ṣalāh ; yuṣallūna > pray the ṣalāh
+baEod | keep after|afterward|afterwards
+bariY^' | keep clear|innocent|free ; r clear
+faEala | keep all
+fatanu | subject me to a test > put me to trial ; subjected to a test > put to trial ; are being tried > are put to trial ; test* them > put* them to trial ; test* us > put* us to trial ; test* > put* to trial ; tempt* > put* to trial
+ja`dalu | v argue
+jarayo | keep run|runs|running|flow|flows|ran
+kasaba | v earn
+mata`E | n enjoyment / provision
+muEojiz | (?:ones )?(?:to|who can|who) frustrate > able to escape ; r escaping / able to escape
+m~iyva`q | n pledge
+m~uhiyn | a humiliating
+naj~aY` | v save / deliver
+ra'uwf | r most compassionate
+saAjid | keep prostrating|prostrate ; the prostrators > those who prostrate ; sujjadan > prostrating
+siHor | n sorcery,sorcery
+$ahida | keep witness|witnessing|witnessed|testified|testify|present
+'aAl | keep house|family|household|people
+>awolaY` | nearer > closer ; more entitled > closer / worthier ; strongest claim > closest claim
+>axa*a | keep take|took|taken|takes|seize|seized|seizes|hold|taking
+Eadol | n justice ; keep equivalent|fairness
+EasaY | keep perhaps|may|likely|expected|near
+Ha`fiZ | keep guardian|guardians|guard|keeper|keepers|protectors ; openings > those who guard
+Haraj | n blame / tightness ; keep constraint|constricted
+baSar | vision > sight / eyes ; keep sight|sights
+bagoy | overstepping in defiance > aggression ; n aggression,aggression
+baxila | v hold back / be stingy
+duwn | keep all
+faD~ala | give* you advantage > favor* you ; given preference > favored ; given you preference > favored you ; have given advantage > have favored ; gave advantage > favored ; keep preferred
+ga`fil | a unaware
+galabu | keep overcome|overcomes|overcame
+huzuw | as an object of mockery|as mockery > as a joke ; a joke
+laEana | {curse}* > banish* ; drove away > banished
+makor | n scheming,scheming
+mala> | n chiefs,chiefs
+masokan | n home
+mufosid | r those who spread corruption
+m~uxotalif | a different / differing
+naEiym | n bliss,bliss
+sakana | keep settle|dwell|live ; become still > find rest
+say~i}ap | keep bad|evil
+yubodiYa | v show / bring out ; keep disclose|reveal|bring
+{EotadaY` | {overstep}* > transgress* ; commit aggression > transgress
+{jotabaY` | v choose
+{ntahaY` | v stop
+{sotawaY`^ | rose in perfect control|rose perfectly > established Himself ; keep equal ; rose straight|rose > established Himself / became level
+*ahaba | keep go|went|gone|goes|remove|take|took
+>aEojaba | v please ; keep amaze|amazes
+>aEotadato | v prepare
+>akala | v eat
+>amosaka | keep hold|holds|restrain|restrains|retain|keep|held|withhold
+>avar | traces|track|tracks|trace > footsteps / traces
+>aworava | keep inherit|inherited
+>uw*iYa | cause* harm to > hurt* ; caused harm to > hurt ; to harm|harm > hurt ; harmed > hurt ; cause me harm > hurt me ; cause harm > hurt
+Eamal | keep work|works|deed|deeds
+EaraDa | keep present|presented|lay bare
+EibaAdat | worship|servitude|devotion > service ; keep service
+SanaEu | keep all
+TaA^}ifap | keep group ; n group / some
+TabaEa | v seal
+Tugoya`n | r going beyond all bounds / exceeding all bounds
+baEava | keep raise|raised|raising|send|sent ; dispatch > send ; brought forth > raised ; resurrect* > raise*
+ja`hada | exerts effort > strives ; keep strive|strives|strove|striven
+kataba | keep written|write|record|prescribe|prescribed|decreed
+m~uSiybap | n disaster
+qurobaY` | kinship|close kin|near of kin|near kinship|kin > relatives
+sa>ala | v ask ; keep ask|asked
+sabaqa | keep precede|preceded|outstrip|outstrips|passed|ahead
+saw~aY` | {fashion,proportion}* > shape* ; made well-proportioned > shaped ; made it well-leveled > shaped it ; keep equalize|level
+ta*okirap | a reminder
+xaADu | {plunge}* into discussion > plunge* into talk ; {plunge}* on > plunge* into talk ; {plunge}* > plunge* into talk
+{sotaqa`mu | keep stand|stood|straight
+<ivom | n sin
+>a$ad~ | more intense > more severe / stronger ; keep stronger|severe|intense|strongly
+>amiyn | keep trustworthy|secure
+>ay~ada | v support / strengthen
+A^baA' | keep forefathers|fathers|father
+HaA^j~a | v argue
+HaAqa | {encompass,encircle,surround}* > close* in on ; will surround > will close in on
+Hakama | {decide,rule}* > judge*
+Huson | fine manner > good way ; finest > best ; fine|fair > good
+HusonaY` | most excellent|finest outcome|finest|excellent > best
+T~a`guwt | r the powers that exceed all bounds
+Zan~ | n thought / conjecture ; keep assumption|supposition|conjecture
+gar~a | v deceive
+kabiyr | tremendous|immense|big > great ; keep great
+l~adun | keep presence|from
+miyzaAn | keep balance|balances|scales|measures|weight
+mu$ofiquwn | a fearful / afraid ; keep apprehensive|anxious
+m~uqiym | standing > lasting ; keep stand|stands
+nuzul | n welcome
+qariyb | keep near|close|soon
+rasuwl | keep envoy|envoys|messenger|messengers
+saEaY` | keep hasten|hastens|move|hurrying|striven|strive|racing|running
+sabab | means > way / means ; connections > ties / connections ; keep means|connections
+say~i_#aAt | bad outcomes > evil results ; misdeeds > evil deeds ; keep evil|bad
+waraA^' | keep behind|beyond|ahead|after
+xaTiy^_#ap | (?:misdeeds|offenses|offences|missteps) > faults ; (?:misdeed|offense|offence|misstep) > fault
+xayor | keep better|best|good ; excellent ones > best
+xazaA^}in | (?:treasuries|treasures) > storehouses
+yu&aAxi*u | keep task|account
+zaAlat | keep cease|ceased|continue|remained
+{SoTafaY` | specially {select}* > choose* ; {select}* > choose* ; specially selected > chosen
+$aA^q~u | keep opposition|split
+$ar~ | keep harm|worse|worst|evil|bad
+'aAminiyn | in security > in safety ; keep secure|security
+<ifok | (?:fabrication|perversion|falsehood) > lie ; fabrications > lies
+>aHosan | most excellent|finest > best ; more excellent > better ; keep better|best
+>adonaY` | keep nearer|less|lower|nearest|closer
+>afosadu | cause* ruin > cause* corruption ; ruin things|bring ruin > spread corruption ; keep ruin|corrupt
+>amad~a | keep extend|extended|extending|aided|help|support
+>amolaY` | grant* respite > give* time ; granted time > gave time ; grant* time > give* time
+>aqorab | near ones|nearest ones > close ones ; nearer > closer ; nearest > closest
+>araAda | {seek}* > want* ; keep will|wills|willed
+>axoraja | keep out|brought|bring|expelled|forth|drive|drove
+Dala`lap | misguidance|error > straying / going astray
+EaAbid | r those who serve
+Eahod | عهد > covenant ; pledge|commitment > covenant ; keep term
+Ealiy~ | exalted > Most High / high
+Harov | tillage|tilth|cultivation|cultivated land > field / harvest / fields
+Har~ama | {prohibit}* > forbid* ; declare forbidden > forbid ; keep forbidden|unlawful|forbade
+Hasan | fine|excellent > good
+Hukom | discernment|ruling|decision > judgment
+TaAfa | keep around|circulate|encircled|carried
+Zal~a | keep remain|remains|remained|kept|persist|stay
+ba`Til | what is null and vain|what is null and void > what is false ; the falsity > what is false ; keep vain|false|void
+bi}osa | keep wretched|bad|evil
+fariHa | {exult}* > rejoice*
+furoqaAn | r the Standard / the Standard that tells
+jaHadu | {repudiate,deny}* > reject*
+jab~aAr | overbearing|a tyrannical overpowered-one|compeller > tyrant ; keep overbearing|domineering
+kariym | honou?rable|generous > noble / generous
+makara | devised \(plots\) > schemed ; {devise,plot,plan}* > scheme*
+muHiyT | all-encompassing|encompassing > surrounding
+m~uHoDar | made present|present > brought forward
+naba*a | {discard}* > throw* away ; {fling,cast,hurl,throw}* (?P<o>it|them|him)(?: away)? > throw* \g<o> away
+nabaAt | growth|vegetation > plants
+nafaxa | keep blow|blew|blown|breathe|breathed
+qaAma | keep stand|stands|stood|rise|rose
+rad~a | turned back|returned|brought back > returned / turned back ; keep return|returned|turned|back
+raqabap | keep neck|necks|person|slave
+saA^'a | keep all
+sajada | yasjudāni|yasjudu > prostrate ; {fall}* down in prostration > prostrate* ; fell down in prostration > prostrated ; keep prostrate|prostrated
+tawal~aY` | keep all
+waS~aY` | {enjoin,entrust,instruct}* > charge* ; keep bequeath
+xaA$iE | keep humbled|humble|downcast|lowered
+xabiyv | corrupt|foul|vile|impure > bad
+xasafa | cause to cave in|caused to cave in|cause to sink down|cause to sink > make swallow ; keep cave|caved|sink|sunk
+ya*ara | keep leave|let|abandon|left
+yaziru | {bear}* > carry*
+yunZaru | keep delay|respite|wait|time
+ziynap | adornments?|ornaments?|beauty > finery
+{Toma>an~a | grow inwardly settled|have settled down|settle > find rest ; keep reassured|rest|settled
+{xotalafa | keep all
+$aA^'a | keep all
+$iyEap | factions|sects > groups / others like ; faction|sect > group
+*il~ap | abasement|lowness|lowliness|disgrace > humiliation
+>aDal~a | (?:strayed|vanished|sunk|lost) (?:away|from sight) > gone astray ; {cause}* (?P<o>them|you|him|me|us)? ?to stray > lead* \g<o> astray ; caused to stray > led astray ; make stray > lead astray ; made us stray > led us astray ; keep astray|mislead|misled
+>aEad~a | made ready|readied > prepared
+>aHal~a | permitted|made permissible|permissible|made lawful > made lawful ; keep permit|loosen
+>aSiyl | late in the day|late times of the day|late times|late afternoons|late afternoon > evening / evenings
+>aTaAEa | {comply}* with > obey* ; {comply,follow}* > obey* ; respond in obedience > obey
+>anfaqa | {expend}* > spend*
+>anjaY` | {rescue}* > save* / deliver* ; keep save|saved
+>asorafa | keep extravagant|excess|excessive
+>ukul | produce|yield > fruit
+>um~iY~ | r those without scripture ; keep mother
+DaAqa | keep tight|tightens|constrained|narrow
+Ea*aAb | constraining repayment|retribution|repair|requital|correction|torment > punishment
+Eahida | keep all
+Earafa | know > recognize ; keep know|knew|recognize|recognized
+Eiwaj | keep crooked|crookedness
+Eudowa`n | overstepping|aggression|hostility > transgression / hostility
+HaDara | keep present|attended|presence|come|came
+Hamiym | boiling (?:hot|heat|liquid) > scalding water / scalding ; intimate|most-intimate > close ; keep friend
+Sabor | keep endurance|patience|steadfastness
+SuHuf | scriptures|scrolls|writings > pages
+TaEaAm | keep food
+Tay~ib | wholesome|pure > good ; keep good
+Zahara | keep all
+baA^'a | keep all
+bada>a | {initiate,originate}* > begin* ; keep begin|began|start|bring
+bayoE | sale > trade / trading
+buhota`n | blatant fabrication|fabrication|calumny > slander
+daEaA | {invite}* > call*
+dal~a | {direct,guide}* (?P<o>you|them|me|us) to > show* \g<o> ; informed them > showed them ; {direct,guide}* > show*
+dam~ara | {annihilate,demolish,devastate}* > destroy*
+faraDa | keep all
+ga$iya | {envelop,enshroud,overwhelm}* > cover*
+ham~a | keep all
+jamaEa | {accumulate,amass}* > gather* ; keep gather|gathered
+jamoE | accumulation > gathering ; keep gathering|assembly|host
+jin~ap | madness|hidden affliction|hidden condition|concealment > madness / possession ; concealed beings > jinn ; keep madness|jinn
+ka*ib | a falsehood > a lie ; falsehood > lie / lies ; keep lying|lie|lies
+laEonap | curse > banishment
+lahow | diversion|pastime > distraction ; keep diverting
+laqu | {encounter}* > meet*
+liqaA^' | encounter > meeting
+majonuwn | insane|deranged|mad > possessed ; madman > possessed man
+mudobir | keep back|backs|retreating|turning
+muriyb | that causes disturbance|stirs contention|stirs suspicion|arouses suspicion|causes disturbance|disquieting > causing suspicion ; keep suspicion|doubt
+m~aEoduwdap | keep counted|numbered|few
+m~akaAn | keep place|position|standing
+m~anaEa | keep all
+m~at~aEo | keep enjoyment|enjoy
+m~u&ominap | a believing > a trusting ; believing woman|believing women > woman who trusts ; believing > trusting
+naSor | support|supporting|victory|giving them victory > help
+nakaHa | contract* a? ?marriage > marry* ; contracts marriage > marries ; contracted marriage > married ; enters into a marriage > marries
+qaAEid | keep sit|remain|sitting|stay
+qaAdir | keep able|capable ; empowered > able
+qaSaS | recountings > stories ; relating|account > story ; accounts > stories
+qad~ama | keep all
+qad~ara | keep all
+ramaY` | keep throw|hurl|hurls|threw|throws|accuse|cast
+r~aHiym | merciful, compassionate|compassionate > merciful / Ever-Merciful
+sala`m | soundness|well-being|wholeness|the whole-safe > peace
+suwrap | (?:a )?(?:sūrah|chapter|surah) > a surah ; chapters|sūrahs > surahs
+viyaAb | garments|robes > clothes
+waHoY | inspiration|communication > revelation
+wad~a | keep wish|wished|like|love
+wakiyl | r a trustee / trustee
+xar~a | {collapse}* > fall*
+yaHo*aru | keep guard|wary|beware|fear
+yuDa`Eifu | keep multiply|multiplies|multiplied|manifold
+yunqaSu | keep diminish|reduce|reduced|diminished|lessen|diminishing
+zak~aY` | {refine}* > purify* ; yuzakkīhim > purify them ; yuzakkī > purify ; keep purify|purifies
+{DoTur~a | compelled > forced ; drive him by necessity > force him ; drive them > force them
