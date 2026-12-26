@@ -25,6 +25,9 @@ def form_line(c, k):
         return kind + {'P': ', plural', 'D': ', two of them'}.get(g[-1:], '')
     return 'Particle'
 
+PARTS = [("quran", "In the Qur’an"), ("languages", "In related languages"), ("poetry", "In pre-Islamic poetry"), ("dictionaries", "In the classical dictionaries")]
+
+
 def md(t):
     return re.sub(r'\*([^*]+)\*', r'<i>\1</i>', html.escape(t, quote=False)).replace('\n', '<br>')
 
@@ -38,11 +41,11 @@ def sample():
         v = c.execute("select coalesce(nullif(revised_text,''),translation_text) from ai_translations where config_id=10 and chapter=? and verse=?", (a, b)).fetchone()[0]
         r = c.execute("select coalesce(preferred_translation,meaning_short),meaning_detailed,cross_ref_notes,cognate_notes,morphology_notes,departure_notes,id from ai_word_meanings where chapter=? and verse=? and word_pos=? order by config_id desc limit 1", k).fetchone()
         old = c.execute("select old_gloss from word_gloss_revisions where chapter=? and verse=? and word_pos=?", k).fetchone()
-        og = (old and old[0]) or r[0]; more = sum(len(x or '') for x in r[2:6]); tb += len(r[1]) + more; ta += len(s['text'])
+        og = (old and old[0]) or r[0]; more = sum(len(x or '') for x in r[2:6]); tb += len(r[1]) + more; ta += len(s['text']) + sum(len(s.get(x, '')) for x, _ in PARTS)
         i = f"w{a}-{b}-{p}"; nav.append(f'<a href="#{i}">{a}:{b}</a>')
-        out.append(f'<section id="{i}"><h2>{a}:{b} <span dir="rtl" lang="ar" style="font-size:28px;font-weight:400">{ar}</span></h2><p class="v">{md(v)}</p><div class="g"><div class="o"><h3>Before: “{html.escape(og)}”</h3><p>{md(r[1])}</p><p class="w">Then four more notes under it, {more:,} characters.</p></div>'
-                   f'<div class="n"><h3>After: “{html.escape(r[0])}”</h3><p>{md(s["text"])}</p><p class="w">{form_line(c, k)}</p></div></div></section>')
-    open(OUT, 'w').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Word definitions: before and after samples</title><style>{CSS}</style></head><body><main><h1>Word definitions: before and after samples</h1><p class="i">{len(S)} words. Nothing has been changed in the database or on the site.</p><nav>{" ".join(nav)}</nav>{"".join(out)}</main></body></html>')
+        out.append(f'<section id="{i}"><h2>{a}:{b} <span dir="rtl" lang="ar" style="font-size:28px;font-weight:400">{ar}</span></h2><p class="v">{md(v)}</p><div class="g"><div class="o"><h3>Before: “{html.escape(og)}”</h3><p>{md(r[1])}</p>{"".join(f"<h4>{t}</h4><p>{md(x)}</p>" for t, x in zip(("Cross-reference notes", "Cognate notes", "Morphology notes", "Departure from the conventional gloss"), r[2:6]) if x)}</div>'
+                   f'<div class="n"><h3>After: “{html.escape(r[0])}”</h3><p>{md(s["text"])}</p>{"".join(f"<h4>{t}</h4><p>{md(s[x])}</p>" for x, t in PARTS if s.get(x))}<p class="w">{form_line(c, k)}</p></div></div></section>')
+    open(OUT, 'w').write(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Word definitions: before and after samples</title><style>{CSS}h4{{font:600 13px/1.4 system-ui,sans-serif;margin:14px 0 4px}}</style></head><body><main><h1>Word definitions: before and after samples</h1><p class="i">{len(S)} words. Nothing has been changed in the database or on the site.</p><nav>{" ".join(nav)}</nav>{"".join(out)}</main></body></html>')
     print(len(S), 'samples; average length before', tb // len(S), 'after', ta // len(S))
 
 if __name__ == '__main__':
