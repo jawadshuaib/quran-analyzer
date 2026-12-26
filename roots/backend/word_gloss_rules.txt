@@ -443,3 +443,215 @@ zak~aY` | {refine}* > purify* ; yuzakkīhim > purify them ; yuzakkī > purify ; 
 12:67:26 | let them rely
 71:17:5 | as a plant
 41:18:5 | were wary
+// the rarer forms, read one by one (2026-12-26); whatever has no line here is a synonym or a literal form and stays
+<isola`m | the islam|self-surrender|the self-surrender >> submission
+nafos | (his|my) self >> \g<1> own self ; life >> soul
+kafara | covered over / rejected >> cover over ; covered up >> covered over ; have denied >> cover over ; in denial >> covering over ; yet it >> but it covered over
+kufor | denial|covering \[the truth\]|covering >> covering over
+qawom | standing-together group|standing-group|standing communities|those who stand(?: with him| together)? >> people ; the group >> the people
+*anb | trailing consequences|liabilities >> offenses ; tail-offense|tailing-off|liability|guilt >> offense
+m~uka*~ibiyn | (?:the )?(?:falsifiers|liars) >> those who deny
+ka*~aba | cried lies to|cried lies >> denied
+{mora>at | the woman >> the wife ; his woman >> his wife
+>aroHaAm | womb-relations|womb-bonds >> womb-ties
+>awoHaY`^ | transmit (?:inspiration|revelation) >> reveal ; is conveyed >> is revealed
+EaAd2 | aad|'ād >> ʿĀd
+SaAEiqap | (?:stunning |shattering )?blast >> thunderbolt
+Sa`giruwn | made insignificant|diminished|belittled >> humbled
+S~a`liHa`t | sound, good deeds|good deeds|sound/righteous deeds|righteous deeds >> sound deeds
+ba$ar | a mortal >> a human being
+bu$oraY` | (?:an? )?glad (?:announcement|tidings) >> good news
+fasaqa | deviate \[from bounds\]|deviate >> break away ; defiantly departing from bounds >> breaking away
+ga`wiyn | (?:the )?(?:deviators|errant ones|deviant ones) >> those who go astray
+jaram | escaping|escape|indeed certain|indeed >> doubt
+kaf~aAr | intensely ungrateful|excessive concealer|excessively-covering|extreme concealer >> one who keeps covering over the truth
+maroDaAt | approval >> pleasure
+mutorafiyn | its luxuriant ones >> those in it who live in luxury ; their luxuriant ones >> those of them who live in luxury ; luxuriant ones >> those who live in luxury ; luxuriating >> living in luxury
+m~u&omina`t | the secure-in-faith women >> the women who trust ; trusting women >> women who trust ; secure in faith|believing >> who trust
+naSiyb | what is inscribed >> their share
+rayob | dispute|uncertainty >> doubt
+waSiy~ap | directive >> bequest
+xa`Ti_#iyn | (?:the )?sinners >> those at fault
+<imaAm | an imam >> a leader
+>aHoyaA | enlivened you >> gave you life ; will enliven you >> will give you life
+>andaAd | those who stray >> rivals
+DaA^l~ | the strayers|the lost|those who are lost >> those who go astray ; misguided >> astray
+EaZiym | success >> tremendous
+Ta`giyn | (?:the )?(?:transgressors|overstepping ones) >> those who exceed all bounds ; overstepping|outrageous >> exceeding all bounds
+bar~ | (?:the )?devotedly(?:-righteous| pure) >> the good ; devoted >> good
+bir~ | the righteousness|the virtue|virtue >> goodness
+faS~ala | we have indeed >> We have detailed
+faroj | openings > private parts
+fusuwq | defiant departure|deviance|the defiantly departing|deviant outrage >> breaking away
+jin~ | unseen beings >> jinn
+kaf~ara | efface >> cover over ; he will remove >> He will cover over
+malik | possessors >> kings ; the sovereign >> the King
+muboTiluwn | the nullifiers|those who nullify|make things void >> those who follow falsehood
+rajiym | accursed >> outcast
+r~ibaw`A | the increase|the usurious excess|increase >> ribā
+saAq | shanks >> legs ; shank >> leg
+safiyh | the frivolous >> the fools ; frivolous >> foolish
+sawo'a`t | badnesses|bad things >> shame
+taqiy~ | ever-conscious|mindful \(of god\)|mindful|ever-cautious >> wary
+yasuwmu | makes them taste >> inflict on them
+zak~aY` | refining them >> purifying them ; yuzakkīhim >> purify them ; yuzakkī >> purify
+{sotakobara | they acted as great ones >> they were arrogant ; sought greatness|waxed proud >> were arrogant
+$~ahawa`t | the lusts >> the desires
+>aHoSanato | fortified >> guarded
+>asobaAT | the descendants|the lineages >> the tribes
+2:8:11 | of those who trust
+2:55:5 | trust
+2:85:23 | so do you trust
+2:100:10 | trust
+2:121:8 | trust
+2:207:5 | himself
+2:260:11 | trust
+3:72:6 | Trust
+3:110:11 | and you trust
+3:110:21 | those who trust
+3:119:6 | and you trust
+3:119:12 | We have trusted
+3:200:3 | have trusted
+4:65:14 | themselves
+4:136:4 | trust
+6:54:4 | trust
+7:153:8 | and trusted
+7:171:7 | and they thought
+8:72:33 | the dīn
+9:61:14 | and has trust in
+10:22:26 | and they think
+12:42:3 | he thought
+12:76:19 | the dīn of
+12:111:23 | who trust
+17:82:8 | for those who trust
+17:93:12 | trust
+24:2:18 | trust
+28:10:17 | those who trust
+33:5:13 | the dīn
+33:22:17 | in trust
+33:35:4 | and the men who trust
+37:20:5 | of Judgment
+37:122:4 | who trust
+40:12:11 | you trust
+46:10:8 | and you cover it over
+56:56:4 | of Judgment
+71:28:9 | and for the men who trust
+72:12:2 | have realized
+S~a`bi_#iyn | war-bands|sabians >> ṣābiʾūn
+baSiyr | \(is\) all-seer >> is All-Seeing
+bala`g | the conveyance >> the message ; reaching-deliverance >> a message
+baqiy~at | remaining \(moral\) residue >> what remains
+fisoq | (?:a )?(?:grave )?deviancy|deviance >> breaking away
+gafara | cover-forgive >> forgive
+gaf~aAr | the covering-forgiver|the ever-covering forgiver >> the All-Forgiving
+hadoy | guidance-offering >> offering
+jaA^n~ | the jān >> the jinn
+ja`hiliy~ap2 | the age of ignorance >> ignorance
+jazaA^' | repayment|reward >> recompense
+ma`lik | possessors >> masters ; possessor >> Master
+malakuwt | kingship-realm >> dominion
+muSal~iyn | the muṣallīn >> those who pray the ṣalāh
+muhaAjir | the emigrants \(muhajireen\) >> the emigrants
+m~aboEuwvuwn | ones (?:resurrected|brought forth) >> raised
+n~ukor | intensely repudiated|utterly disapproved >> terrible
+rab~ | our master >> our Lord ; are masters >> are lords
+r~aHoma`n | the most gracious >> the All-Merciful
+s~aAmiriY~ | samiri >> Sāmirī
+wa`Hidap | inclination|one whole|self >> single
+waliY~ | close associates >> allies ; protecting >> ally
+yam~ | the sea > the river
+$irok | joining \(others\)|joining >> setting up partners
+'aAzifap | the imminent-one >> the imminent event
+>aHosana | and excelled >> and did good ; has excelled >> has done good
+>aZohara | the religion >> to make it prevail
+>utorifu | made to luxuriate >> given a life of luxury ; made them luxuriant >> gave them a life of luxury
+Eafuw~ | exceedingly-remitting >> ever pardoning
+Eil~iy~iyn | highest elevations >> ʿilliyyīn ; \(is\) illiyun >> ʿilliyyūn
+Eurowap | bond >> handhold
+Haniyf | devoting yourselves exclusively|as hanīfs >> as ḥunafāʾ
+Sa`liH2 | salih >> Ṣāliḥ
+Sadaqap | ṣadaqah >> a charity
+TuwFY | tuwa >> Ṭuwā
+bagiy~ | one who seeks \(sexual\) desire|one who sought misconduct >> unchaste
+jan~ap | the paradise >> the Garden ; \(to\) paradise >> to the Garden
+ka`firuwn | the denying >> those who cover over the truth ; are denying >> cover over
+kufuwr | extreme (?:denial|ingratitude) >> covering over
+maqaAliyd | the controls|the control-handles >> the keys
+mu$orikap | female joiner|an associator >> a woman who sets up partners
+muSoliH | (?:the )?reformers >> those who set things right
+mut~aqiyn | those mindful \(of protection\)|the ever-cautious >> those who are wary
+m~aEoruwf | the acknowledged >> what is recognized as right ; in accordance with >> in the recognized way
+naSoraAniy~ | the nazarenes >> the Christians
+subaAt | cutting-off \(from activity\)|cutting-off >> rest
+taqowaY | conscientious wariness|conscientiousness >> wariness
+yuvobitu | make you firm-detained >> imprison you
+yaTomivo | has ever deflowered >> has touched
+$~afaq | the shafaq >> the glow
+$~iEoraY` | al-shiʿrā >> Sirius
+'aAyap | his verses >> His signs
+*akar | dhakkarayni >> the two males
+>aZolam | darker in wrongdoing >> a greater wrongdoer
+>atoqaY | the righteous >> the one who is most wary
+Haj~a | ḥajja >> makes the ḥajj
+HuTamap | al-ḥuṭamah >> the Crusher
+Sadaqa`t | the truth-dues >> the charity
+Sawom | ṣawman >> a ṣawm
+baHiyrap | bahīrah >> baḥīrah
+bu$or | a glad announcement >> good news
+budon | sacrificial bodies >> large animals
+d~unoyaA | the world >> this nearer life
+faTara | split-originated >> originated
+fasaAd | degeneration >> corruption
+fu&aAd | feelings >> hearts
+gaAfir | those who cover >> those who forgive
+musa`fiHiyn | pour out indiscriminately|pour out >> living loosely
+m~asonuwn | patterned >> molded
+hadaY | lead us >> Guide us ; become a guidance >> guide
+5:63:4 | and the scholars
+3:97:13 | the ḥajj of
+Sal~aY` | ṣallū >> make ṣalāh
+Salaw`p | ṣalawāt >> ṣalāh
+S~amad | the self-sufficient one >> the One on whom all depend
+HaAfirap | the excavation >> the way we came
+gisoliyn | ghisleen >> ghislīn
+guforaAn | covering \(of faults\) >> forgiveness
+haAdu | have turned to judaism >> are Jews
+huwd | hud >> Hūd
+ja`hiliy~ap | the age of ignorance >> ignorance
+jaAr | neighbour/ally >> neighbor
+ka*~aAb | the false >> the liar
+kaAfirap | denying >> covering over the truth
+kaAhin | kahin >> a soothsayer
+kafuwr | a concealer >> one who covers over
+laEana | repudiated them >> has banished them
+l~ay~in | soft, yielding, non-harsh >> gentle
+maEomuwr | maʿmūr >> much-visited
+malak | messenger-being >> angel
+miSor | in misr >> in Egypt
+mu$orika`t | female joiners >> women who set up partners
+muHoSana`t | the fortified >> the protected women
+muSal~FY | muṣallā >> a place of ṣalāh
+musa`fiHa`t | pour out promiscuously >> living loosely
+m~usolimap | wholly devoted >> that submits
+nusuk | nusukī >> my nusuk
+qiTomiyr | qitmeer >> qiṭmīr
+qiya`map | resurrection >> standing
+saA^}ibap | sā'ibah >> sāʾibah
+sij~iyn | sijjin >> sijjīn
+s~a`biHa`t | those devoted to glorification >> those that swim
+ta>owiyl | the returning >> the outcome
+tasoniym | tasneem >> Tasnīm
+xaraAj | the outgoing-due >> the payment
+xaroj | an outgoing payment >> a payment
+zaq~uwm | zaqqum >> zaqqūm
+zakaY` | zakā >> become pure
+{Eotamara | iʿtamara >> makes the ʿumrah
+2:255:42 | His kursī
+6:100:6 | and they have falsely assigned
+9:33:13 | hate it
+16:112:16 | of God
+sala`m | wholeness >> safety
+107:7:2 | small kindnesses
+12:48:15 | you store away
+5:2:10 | the inviolable
+3:49:27 | and I give life to

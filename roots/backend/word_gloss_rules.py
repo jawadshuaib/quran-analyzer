@@ -2,7 +2,8 @@
 """Reviewed wording rules for the glosses that disagree with the verse (see word_gloss_align.py for how they are found).
 
 word_gloss_rules.txt, one line per dictionary form (Buckwalter lemma):
-  lemma | old > new ; old* > new* ; old > new1 / new2 ; keep x ; keep all
+  lemma | old > new ; old* > new* ; old > new1 / new2 ; old >> new ; keep x ; keep all
+`>>` = taken even if the verse words it differently (decided by reading).
 `*` after a verb carries its ending over (believed -> trusted). With several choices the first one whose words stand in the
 verse is taken; if none does, the word stays open. `keep` = a literal gloss that is fine beside a freer sentence.
 `1:2:3 | new gloss` settles a single word.
@@ -146,9 +147,10 @@ def rules():
             elif re.match(r"[vnar] ", part) and " > " not in part:
                 L.append(("sub", lambda t, k=part[0], N=[x.strip() for x in part[2:].split(" / ")]: [y for y in (swap(k, t, n) for n in N) if y] or None))
             elif part:
-                o, n = part.split(" > "); m = re.search(r"\{([a-z, ]+)\}\*", o)
+                force = " >> " in part          # wording decided by reading: need not stand in the verse
+                o, n = part.replace(" >> ", " > ").split(" > "); m = re.search(r"\{([a-z, ]+)\}\*", o)
                 for v in (m[1].split(",") if m else [None]):          # {deny,reject}* = one rule per verb
-                    L.append(("sub", compile_rule((o.replace(m[0], v.strip() + "*") if m else o).strip(), [x.strip() for x in n.split(" / ")])))
+                    L.append(("force" if force else "sub", compile_rule((o.replace(m[0], v.strip() + "*") if m else o).strip(), [x.strip() for x in n.split(" / ")])))
     return R, one
 
 
@@ -236,7 +238,7 @@ def run(c):
                 else:
                     c_ = f(g2)
                     if c_:
-                        ok = [n for n in c_ if fits(n, vs[k[:2]]) and not BROKEN.search(n)]
+                        ok = [n for n in c_ if (kind == "force" or fits(n, vs[k[:2]])) and not BROKEN.search(n)]
                         if ok:
                             g2 = re.sub(r"\ba (?=[aeiou])", "an ", re.sub(r"\ban (?=[^aeiou])", "a ", ok[0])); done = True; break
             sug = None if done or p < .12 else auto(g2, pos.get(k), x)
