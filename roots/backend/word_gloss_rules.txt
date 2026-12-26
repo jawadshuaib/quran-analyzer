@@ -655,3 +655,173 @@ sala`m | wholeness >> safety
 12:48:15 | you store away
 5:2:10 | the inviolable
 3:49:27 | and I give life to
+// glosses that stood under the wrong word (an earlier automatic pass had shifted them), 2026-12-26
+9:33:2 | the One who
+9:33:5 | with the guidance
+9:33:6 | and the dīn
+9:33:7 | of truth
+9:33:9 | over
+9:33:10 | the dīn
+9:33:11 | all of it
+9:33:12 | even if
+9:33:14 | those who set up partners
+10:23:3 | then
+10:23:4 | they
+10:23:5 | are aggressive
+10:23:6 | in
+10:23:7 | the land
+10:23:8 | without
+10:23:9 | right
+10:23:10 | O
+10:23:11 | people
+10:23:14 | is against
+10:23:15 | your own selves
+10:23:16 | the enjoyment
+10:23:17 | of the life
+10:23:18 | nearer
+10:23:19 | then
+10:23:20 | to Us
+10:23:21 | is your return
+10:23:22 | and We will inform you
+10:23:23 | of what
+6:98:5 | a ... soul
+6:98:11 | the signs
+6:98:12 | for a people
+6:98:13 | who understand
+2:272:13 | it is for your own selves
+3:126:7 | and so that ... may find rest
+4:11:36 | there is
+6:70:17 | there is not
+6:99:11 | thing
+7:80:11 | anyone
+8:17:16 | with a ... trial
+8:17:17 | good
+8:42:22 | so that ... might perish
+8:42:24 | perished
+11:20:23 | they were
+11:34:10 | is
+12:38:13 | any
+12:38:14 | thing
+12:68:13 | any
+12:68:14 | thing
+15:21:2 | any
+15:21:3 | thing
+15:65:11 | anyone
+16:21:3 | living
+16:77:10 | of the eye
+16:112:15 | the favors
+17:111:9 | there is
+18:48:14 | We would set
+18:110:10 | a God
+18:110:11 | one
+19:35:2 | is
+19:93:1 | There is not
+19:93:2 | anyone
+19:93:3 | who is
+23:105:2 | were
+26:13:4 | move freely
+32:25:4 | will decide
+32:25:5 | between them
+36:53:1 | It was not
+36:53:2 | anything
+36:62:7 | you
+40:83:8 | of
+40:83:9 | the knowledge
+45:25:6 | not
+45:25:7 | is
+52:37:2 | with them are
+53:47:4 | other
+57:13:25 | from
+57:13:26 | its direction
+69:47:3 | any
+69:47:4 | one
+71:4:15 | is deferred
+74:44:2 | we were
+87:14:2 | has succeeded
+89:17:4 | honor
+2:249:6 | surely
+3:75:19 | as long as
+3:112:5 | ever
+6:143:16 | in them
+6:144:14 | in them
+6:144:23 | with this
+7:48:10 | for you
+7:89:16 | it is
+8:67:2 | it was
+9:43:1 | has pardoned
+9:99:12 | with
+17:110:8 | ever
+37:56:3 | surely
+37:104:2 | that
+33:19:13 | over him
+58:2:4 | of
+28:83:3 | later
+33:29:6 | and the abode
+33:29:7 | later
+79:18:4 | to
+79:18:5 | that
+11:29:6 | not
+5:41:38 | not
+4:149:12 | has always been
+4:168:4 | and do wrong
+4:43:16 | passing
+4:44:3 | at
+5:52:21 | Him
+19:60:11 | be wronged
+25:19:11 | does wrong
+22:25:9 | the inviolable
+29:26:1 | So ... trusted
+30:13:9 | ones who cover over the truth
+31:16:9 | and it is
+86:4:6 | a guardian
+9:119:4 | be wary of
+2:17:16 | not
+2:36:7 | in it
+2:89:11 | from
+2:96:20 | that
+2:102:61 | not
+2:109:18 | what
+2:159:11 | what
+2:167:5 | that
+2:253:22 | and if
+2:259:41 | not
+2:266:16 | of
+2:273:7 | not
+3:20:22 | upon you
+3:62:7 | any
+3:64:12 | except
+3:152:17 | what
+3:199:15 | before God
+5:65:2 | that
+6:42:5 | from
+6:57:14 | not
+6:80:15 | that
+6:81:10 | what
+9:94:2 | to you
+9:127:11 | any
+10:15:23 | from
+11:79:8 | any
+12:35:6 | what
+13:4:18 | over
+14:22:17 | any
+16:35:11 | any
+16:41:7 | that
+17:70:15 | of those whom
+21:36:5 | not
+26:113:1 | not
+26:221:3 | upon
+28:19:19 | not
+34:23:9 | until
+42:16:7 | that
+43:20:12 | not
+45:32:16 | not
+45:32:20 | and not
+46:9:2 | not
+46:9:7 | and not
+47:25:8 | that
+53:28:6 | not
+55:20:2 | a barrier
+57:7:8 | in it
+59:15:3 | from
+60:13:10 | indeed
+85:20:2 | from
