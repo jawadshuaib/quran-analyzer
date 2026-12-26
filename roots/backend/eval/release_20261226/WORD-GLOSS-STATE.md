@@ -14,3 +14,6 @@ Tools (roots/backend, QURAN_DB = the main checkout's DB): `word_gloss_align.py` 
 
 ## Search index (2026-12-26): NOT published
 English vectors rebuilt from the new wording were tested against the old ones on the 65 gold queries: 2 better, 5 worse, 58 same (MRR 0.363 against 0.370). The losses are traditional words ("gratitude increases blessing" 4 -> not found). The old vectors stay, locally and live; the new ones are in data/quran-embeddings-new-wording.db. If this is taken up again: embed our wording TOGETHER with the traditional one, and publish only if it scores better.
+
+## Side job, finished
+Pickthall / Yusuf Ali comparison notes: applied and LIVE 2026-12-26 13:21 (46 sentences by hand in alt_notes_hand.py). Nothing left to do; the scheduled prompt's line about alt_notes.log can be ignored.

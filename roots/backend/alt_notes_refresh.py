@@ -155,6 +155,18 @@ def apply_notes(conn, old_texts, jsonl):
             t = refreshed(note, alt, o, w, ans.get((ch, v), {}))
             n["blank" if not t else "full" if re.search(r"\bours?\b", t) else "shortened"] += 1
         conn.execute("UPDATE verse_alt_translations SET reader_note=? WHERE chapter=? AND verse=?", (t, ch, v))
+    from alt_notes_hand import HAND
+    n["by hand"], n["by hand, not found"] = 0, []
+    for ref, start, new in HAND:
+        ch, v = map(int, ref.split(":"))
+        t = conn.execute("SELECT reader_note FROM verse_alt_translations WHERE chapter=? AND verse=?", (ch, v)).fetchone()[0] or ""
+        S = re.split(r'(?<!\.\.\.)(?<=[.”"])\s+(?=[A-Z])', t)      # not after an ellipsis
+        k = [i for i, x in enumerate(S) if x.startswith(start)]
+        if not k:
+            n["by hand, not found"].append((ref, start)); continue
+        S[k[0]] = new
+        conn.execute("UPDATE verse_alt_translations SET reader_note=? WHERE chapter=? AND verse=?", (" ".join(x for x in S if x), ch, v)); n["by hand"] += 1
+    conn.execute("UPDATE verse_alt_translations SET reader_note=REPLACE(reader_note, ?, ?) WHERE chapter=25 AND verse=63", ('\\"', "'"))
     return n
 
 
